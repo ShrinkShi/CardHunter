@@ -159,3 +159,29 @@
 
 ### 后续事项
 - 链动小铺（shopApi）需要有效 token；定时采集 workflow（文档已给思路）；更多拼音（可选：首字母缩写）；Docker 构建验证。
+
+## 2026-12-29 19:50 - 第六轮：档位商品标准化（跨店聚合）
+
+### 用户目标
+- 同前：仿照 PriceAI 的产品形态，做一个按搜索框搜商品与卡网信息的搜索引擎。
+
+### 本轮处理
+- 新增 12 个档位标准商品（写入 `src/data/products.json`）：`grok-plus / grok-super / grok-ultra / grok-premium`、`chatgpt-pro-5x / 20x / 50x`、`chatgpt-codex-credits`、`gemini-plus`、`gemini-ultra-5x / 20x`、`claude-ultra`；
+- `PRODUCT_RULES` 增加档位规则（排在基础档位之前；用后行断言 `(?<!team\s)(?<!business\s)` 避免 `BusinessTeam Pro5x` 误归；Codex 额度规则不匹配「Codex 接码」「codex-api 号池」）；
+- `resolve-product.ts` 重构：新增 `resolveStandardProduct`（证据顺序：规格唯一命中 > 专属多倍档位标准商品 > 标题唯一命中 > 规格档位词消歧），`scoreTierWords / pickByTierWords` 用档位词打分解决「多档位标题 + 多 SKU」的消歧（BurstPro 的 正价PLUS → chatgpt-plus、正价PRO5X → chatgpt-pro-5x、新帳號 → 自定义）；
+- 重新采集 + 导入 9 家：42 个档位类自定义商品并入标准商品；数据集 21 家卡网 / 108 款商品（63 标准 + 45 自定义）/ 386 条报价（298 有货）；
+- 测试：80 个（collector 增「档位标准商品」用例：18 个标题归并 + 3 个不误归）；
+- 文档与截图更新。
+
+### 关键结论
+- 聚合效果：`Grok Super` 1 个商品 / 3 家卡网；`Grok Plus` 5 条报价 / 3 家；`ChatGPT Codex 额度` 13 条 / 3 家；`ChatGPT Pro 5X` 5 条 / 4 家；`Gemini Ultra 5x` 4 条 / 4 家；
+- 多档位标题（"ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X"）命中多个标准商品时，必须用规格里的档位词打分消歧，不能简单取第一个或放弃；
+- 规则里要防止把「服务类」标题误归到「额度类」商品（Codex 接码 ≠ Codex 额度；BusinessTeam Pro5x ≠ ChatGPT Pro 5X）。
+
+### 影响文件
+- `src/data/products.json`、`src/data/{offers,shops,products}.json`、`data/feeds/*`、`data/history/*`
+- `scripts/collect/taxonomy.ts`、`scripts/collect/resolve-product.ts`
+- `tests/collector.test.ts`、`README.md`、`docs/{COLLECTORS,DEVELOPMENT,API}.md`、`src/app/guide/page.tsx`、`assets/screenshots/*`
+
+### 后续事项
+- 其余长尾自定义商品可继续合并（`merge:product`）；链动小铺 shopApi 需要有效 token；定时采集 workflow；Docker 实测。

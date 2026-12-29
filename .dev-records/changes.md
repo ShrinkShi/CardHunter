@@ -139,3 +139,25 @@
 ### 风险
 - Dockerfile 未在本机验证（无 Docker）；
 - 拼音只覆盖常用词（不是全量拼音词典），生僻品牌拼音可能不命中。
+
+## 2026-12-29 - 第六轮：档位商品标准化与聚合
+
+### 变更范围
+- 标准商品库、采集匹配规则、解析算法、数据重采、测试与文档。
+
+### 具体改动
+- `src/data/products.json`：新增 12 个档位标准商品（grok-plus / grok-super / grok-ultra / grok-premium、chatgpt-pro-5x / 20x / 50x、chatgpt-codex-credits、gemini-plus、gemini-ultra-5x / 20x、claude-ultra），isDemo=false；
+- `scripts/collect/taxonomy.ts`：PRODUCT_RULES 新增档位规则（50x/20x/5x 在基础档位之前、team/business 后行断言排除、Codex 额度规则、grok 四档、gemini 档位、claude-ultra）；
+- `scripts/collect/resolve-product.ts`：新增 `resolveStandardProduct`、`buildNameIndex`、`tierWordsOf`、`scoreTierWords`、`pickByTierWords`；`resolveProductForOffer` 调用之，自定义商品名改用 `hasTierMultiplier(rawTitle) || hasTierMultiplier(spec) || specImpliesDifferentTier(spec)` 判断是否用完整标题；
+- 数据：9 家重新采集 + 导入（full feed 替换），42 个自定义商品被并入标准商品；21 店铺 / 108 商品（63 标准 + 45 自定义）/ 386 报价；
+- 测试：`tests/collector.test.ts` 更新多档位期望（4 个标准商品命中）+ 新增档位归并/不误归用例，共 80 个；
+- 文档：README（数量、采集器说明、测试数）、COLLECTORS（档位标准商品表、匹配规则第 3 条）、DEVELOPMENT（测试数、collector 19 项）、API 概览数字、指南页；截图更新。
+
+### 验证情况
+- `npm test`：80 个（64 pass / 16 skipped demo-only / 0 fail）；lint、tsc 通过；
+- `npm run build` 成功（137 个静态页面）；`smoke:ui` 20/20；`data:validate` 通过；
+- 线上页面/接口复核：Grok Super → 1 商品 / 3 店 / ¥660 起；ChatGPT Codex 额度 → 13 条 / 3 店 / ¥72 起；Gemini Ultra 5x → 4 条 / 4 店；/products/grok-super 含去原站链接。
+
+### 风险
+- 档位规则基于标题正则，长尾变体可能仍落为自定义商品；可用 merge:product 兜底；
+- 「ChatGPT Pro 20x 即買即用」这类按剩余时长定价的报价会拉低该档位最低价（标题已注明）。

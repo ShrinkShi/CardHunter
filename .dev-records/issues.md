@@ -316,3 +316,21 @@ merge 工具端到端测试后执行 `git checkout -- src/data` 回滚数据，�
 
 ### 验证方式
 `npm test` 79 个通过（63 pass / 16 skipped）。
+
+## 2026-12-29 - 新增档位规则后，多档位标题不再唯一命中（BurstPro 正价PLUS 变自定义）
+
+### 现象
+加入 chatgpt-pro-5x/20x/50x 规则后，BurstPro 的标题 "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X …" 同时命中 4 个标准商品（3 个 Pro 档位 + chatgpt-plus），原「标题唯一命中」逻辑失效；规格 "正价PLUS" 又匹配不到任何规则，结果 正价PLUS 变成自定义商品。
+
+### 根因
+多档位标题天然命中多个标准商品，必须用 SKU 规格做消歧。
+
+### 解决方案
+新增 `resolveStandardProduct`：
+- 规格唯一命中 → 直接采用；
+- 标题含多倍档位 → 先匹配"专属多倍档位标准商品"（名称含倍率），多个候选用规格档位词打分消歧；
+- 标题多命中 → 用 `scoreTierWords`（规格里出现该商品名档位词的个数）取唯一最高分；并列或无命中 → 自定义。
+"正价PLUS" 在 4 个候选中只有 chatgpt-plus 的档位词 plus 命中 → 归入 chatgpt-plus；"正价PRO5X" 对 pro-5x 得 2 分（pro+5x）、pro-20x 得 1 分（pro）→ 唯一最高 → chatgpt-pro-5x。
+
+### 验证方式
+`tests/collector.test.ts` 的「多档位 SKU」「档位标准商品」用例；重新采集导入后数据集校验通过。
