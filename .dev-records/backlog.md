@@ -3,11 +3,10 @@
 ## 待处理
 - [ ] 更多发卡网系统适配：链动小铺（shopApi，需有效 shop token）/ Kami / 其他自建站（已支持：独角数卡、public-products 公开商品接口）
 - [ ] 定时采集与变更检测（cron / GitHub Actions + 采集频率控制）
-- [ ] 自定义商品人工合并工具（把 x- 开头的商品并入标准商品）
 - [ ] 用户提交：卡网 / 商品提交与审核流程（参考 PriceAI 的提交流程）
 - [ ] 数据持久化：迁移到数据库（Supabase / SQLite）以支持更大规模与在线编辑
 - [ ] 后台管理：报价隐藏、来源审核、采集日志
-- [ ] 部署示例：Vercel / Docker / Cloudflare 部署说明
+- [ ] Docker 构建实测与 Cloudflare 部署示例（文档已给 Node/Docker/Vercel 方案）
 - [ ] 英文界面 / i18n
 - [ ] 更多品类图标与品牌图标（当前用通用图标）
 - [ ] 搜索排序的离线评测集（query → 期望首位商品），用于回归
@@ -26,6 +25,9 @@
 - [x] README、docs、开发记录、README 截图
 - [x] 独角数卡采集器 + 8 家真实卡网接入
 - [x] public-products 适配器 + 猫咔 CatCard 接入（共 9 家真实卡网）
+- [x] 拼音搜索（别名组拼音词）
+- [x] 自定义商品合并工具（merge:product + product-overrides.json）
+- [x] 部署文档 + Dockerfile（Docker 未实测）
 - [x] 价格历史（导入快照 + 商品页走势 + 历史最低）
 - [x] 报价提示徽标（需资格/搭配、无质保、下单前看说明）
 - [x] 多 SKU 档位匹配 + 完整 feed 替换旧报价

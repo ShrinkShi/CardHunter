@@ -131,3 +131,15 @@ catcard.uk 的 Cloudflare WAF 拦截了 `CardHunterBot/0.2 (+url)` 与不带 Moz
 
 ### 下次建议
 接入新来源前先验证：接口是否公开（不需要登录 / 签名）、响应是否 JSON、UA 是否可用；三项都满足再写适配器。
+
+## 2026-12-29 - 用 git checkout 回滚"实验数据"之前，先确认工作区里没有未提交的相关改动
+
+### 场景
+为了验证 merge 工具，临时改了 `src/data/products.json` / `offers.json`，用 `git checkout -- src/data` 回滚，结果把同目录下尚未提交的 `aliases.json`（拼音词）也回滚掉了。
+
+### 经验
+- 目录级回滚的爆炸半径比想象的大；优先 `git checkout -- <具体文件>`，或先把不相关改动提交；
+- 回滚后跑一遍测试能立刻发现被误伤的文件（这次是拼音测试兜住的）。
+
+### 下次建议
+做"改动数据 → 验证 → 还原"的实验时，先 `git add` 或 commit 当前状态，再开始实验；还原时按文件清单精确 checkout。

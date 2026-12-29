@@ -133,3 +133,29 @@
 
 ### 后续事项
 - 链动小铺（shopApi，需要有效 shop token）、Kami、其他自建站适配；定时采集；自定义商品合并工具；部署示例。
+
+## 2026-12-29 19:30 - 第五轮：拼音搜索 + 自定义商品合并工具 + 部署文档
+
+### 用户目标
+- 同前：仿照 PriceAI 的产品形态，做一个按搜索框搜商品与卡网信息的搜索引擎。
+
+### 本轮处理
+- 拼音搜索：`src/data/aliases.json` 的别名组新增常用拼音词（weiruan→微软、naifei→奈飞、wangpan→网盘、youxi→游戏、huiyuan→会员、daichong→代充、kelaode→克劳德、jichang→机场 等），`scripts/seed-demo-data.mjs` 同步；搜索框无需改动即支持拼音查询；
+- 自定义商品合并工具：新增 `scripts/merge-products.ts`（`npm run merge:product -- --list` / `--from x-… --to 标准商品id` / `--dry-run`）；映射写入 `config/product-overrides.json`（byTitle + byCustomId）；`loadDatasetContext` 读取映射，`resolveProductForOffer` 最先检查映射（人工合并优先于自动规则）；端到端验证（合并 → validate → 解析验证 → 回滚）；
+- 部署：新增 `Dockerfile`、`.dockerignore` 与 `docs/DEPLOYMENT.md`（Node / Docker / Vercel / 定时采集思路 / 上线检查清单）；本机无 Docker，Dockerfile 未实际构建验证；
+- 测试：79 个（新增拼音搜索、别名拼音数据、productOverrides 映射 3 项）；
+- 文档与指南页同步（搜索原理补充拼音、接入方式补充合并工具）。
+
+### 关键结论
+- 拼音不需要改引擎：把拼音词加入别名组（token 级同义扩展）即可，`weiruan` 命中 `microsoft/微软/m365`；
+- 人工合并映射要在解析流程最前面检查（人工判断优先于自动规则），并同时记录 byTitle 与 byCustomId；
+- 数据级回滚（git checkout -- src/data）会连带冲掉未提交的 aliases.json 改动 —— 回滚前先提交，或只回滚目标文件。
+
+### 影响文件
+- `src/data/aliases.json`、`scripts/seed-demo-data.mjs`
+- `scripts/collect/{dujiao,resolve-product}.ts`、`config/product-overrides.json`、`scripts/merge-products.ts`
+- `Dockerfile`、`.dockerignore`、`docs/DEPLOYMENT.md`
+- `tests/{search,data,collector}.test.ts`、`README.md`、`docs/{COLLECTORS,DEVELOPMENT,PROJECT_STRUCTURE}.md`、`src/app/guide/page.tsx`
+
+### 后续事项
+- 链动小铺（shopApi）需要有效 token；定时采集 workflow（文档已给思路）；更多拼音（可选：首字母缩写）；Docker 构建验证。

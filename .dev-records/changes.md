@@ -112,3 +112,30 @@
 ### 风险
 - public-products 字段以公开接口为准，其它自建站字段名可能不同（适配器做了常见变体兼容，未穷举）；
 - ldxp shopApi 需要有效 shop token，当前 registry 中无可用 token。
+
+## 2026-12-29 - 第五轮：拼音搜索 / 合并工具 / 部署文档
+
+### 变更范围
+- 搜索别名（拼音）、数据维护工具（合并自定义商品 + 人工映射）、部署文件与文档。
+
+### 具体改动
+- `src/data/aliases.json` + `scripts/seed-demo-data.mjs`：19 个别名组追加拼音词，新增 music / game 拼音组；
+- `scripts/collect/dujiao.ts`：`DatasetContext.productOverrides`、`loadProductOverrides()`（读 `config/product-overrides.json`）、`loadDatasetContext` 注入；
+- `scripts/collect/resolve-product.ts`：解析最前面检查 byTitle / byCustomId 映射；
+- `scripts/merge-products.ts`（新）+ `npm run merge:product`：`--list` / `--from --to` / `--dry-run`，改 offers、删自定义商品、写映射；
+- `config/product-overrides.json`（新，空映射）；
+- `Dockerfile`、`.dockerignore`、`docs/DEPLOYMENT.md`（新）；
+- 测试：`tests/search.test.ts` +1（拼音）、`tests/data.test.ts` +1（拼音别名数据）、`tests/collector.test.ts` +1（overrides）；
+- 文档：README、COLLECTORS（合并工具章节）、DEVELOPMENT（测试清单 / 命令 / 拼音别名）、PROJECT_STRUCTURE、指南页。
+
+### 验证情况
+- `npm test`：79 个（63 pass / 16 skipped demo-only / 0 fail）；
+- lint、tsc 通过；`npm run build` 成功（167 个静态页面）；
+- `npm run smoke:ui` 20/20；
+- 拼音端到端：API `naifei` → Netflix 会员 ¥49.9；`weiruan` → Microsoft 365 首位；搜索页 HTML 命中；
+- merge 工具端到端：dry-run → 合并 x-gpt-5x-pro → chatgpt-pro（1 条报价、删除自定义商品、写映射）→ validate 通过 → 解析 "GPT 5x pro" 返回 chatgpt-pro → 回滚恢复；
+- `data:validate` 通过（21 店铺 / 138 商品 / 386 报价）。
+
+### 风险
+- Dockerfile 未在本机验证（无 Docker）；
+- 拼音只覆盖常用词（不是全量拼音词典），生僻品牌拼音可能不命中。

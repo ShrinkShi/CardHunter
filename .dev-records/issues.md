@@ -302,3 +302,17 @@ UA 统一改为 `Mozilla/5.0 (compatible; CardHunterBot/0.2; +https://github.com
 
 ### 验证方式
 curl 与采集器均返回 200；9/9 来源采集成功。
+
+## 2026-12-29 - 回滚测试数据时把未提交的 aliases.json 改动一起冲掉
+
+### 现象
+merge 工具端到端测试后执行 `git checkout -- src/data` 回滚数据，随后 `npm test` 出现 1 个失败：`别名配置包含常用拼音词`（weiruan 不在 microsoft 组里）。
+
+### 根因
+拼音词只加在了工作区的 `src/data/aliases.json`（尚未提交），`git checkout -- src/data` 把整个目录恢复到上次提交（第四轮）的状态，拼音改动被覆盖。
+
+### 解决方案
+重新把拼音词写入 aliases.json 并确认测试通过；后续先提交数据改动，再做数据级实验 / 回滚，或只 `git checkout -- <具体文件>`。
+
+### 验证方式
+`npm test` 79 个通过（63 pass / 16 skipped）。
