@@ -27,62 +27,9 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T12:54:59.460Z"
+    "lastCheckedAt": "2026-12-29T13:11:54.984Z"
   },
-  "products": [
-    {
-      "id": "x-chatgpt-plus-5-150-grok",
-      "name": "国内直连号池站 ChatGPT Plus 月会员($5/天·月享$150·在期赠Grok)兑换码",
-      "category": "ai-subscription",
-      "aliases": [
-        "国内直连号池站 ChatGPT Plus 月会员($5/天·月享$150·在期赠Grok)兑换码",
-        "【国内直连号池站】ChatGPT Plus 月会员（$5/天·月享$150·在期赠Grok）兑换码【质保30天】"
-      ],
-      "description": "ChatGPT · 自动采集自 实惠AI批发网",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-chatgpt-plus-5-7-35",
-      "name": "国内直连号池站 ChatGPT Plus 周会员($5/天·7天享$35)兑换码",
-      "category": "ai-subscription",
-      "aliases": [
-        "国内直连号池站 ChatGPT Plus 周会员($5/天·7天享$35)兑换码",
-        "【国内直连号池站】ChatGPT Plus 周会员（$5/天·7天享$35）兑换码【质保7天】"
-      ],
-      "description": "ChatGPT · 自动采集自 实惠AI批发网",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-chatgpt-plus-10-7",
-      "name": "国内直连号池站 ChatGPT Plus 一次性额度加量包($10总流量·用完即止·7天有效)兑换码",
-      "category": "ai-api",
-      "aliases": [
-        "国内直连号池站 ChatGPT Plus 一次性额度加量包($10总流量·用完即止·7天有效)兑换码",
-        "【国内直连号池站】ChatGPT Plus 一次性额度加量包（$10总流量·用完即止·7天有效）兑换码"
-      ],
-      "description": "ChatGPT · 自动采集自 实惠AI批发网",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-gemini-pro-10-300-grok",
-      "name": "国内直连号池站 Gemini Pro 月会员($10/天·月享$300·在期赠Grok)兑换码",
-      "category": "ai-subscription",
-      "aliases": [
-        "国内直连号池站 Gemini Pro 月会员($10/天·月享$300·在期赠Grok)兑换码",
-        "【国内直连号池站】Gemini Pro 月会员（$10/天·月享$300·在期赠Grok）兑换码【质保30天】"
-      ],
-      "description": "Gemini · 自动采集自 实惠AI批发网",
-      "tags": [
-        "自动采集"
-      ]
-    }
-  ],
+  "products": [],
   "offers": [
     {
       "id": "offer-shihuiai-bb5c84da",
@@ -97,7 +44,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-a1049500",
@@ -112,7 +59,7 @@
         "多合一会员",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-27c91c27",
@@ -127,7 +74,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-fe607655",
@@ -142,7 +89,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-537795bf",
@@ -157,7 +104,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-b8afb55b",
@@ -172,7 +119,7 @@
         "Claude",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-1ef8da8e",
@@ -187,7 +134,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-4e2a3fc1",
@@ -202,7 +149,7 @@
         "邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-ffda2743",
@@ -217,7 +164,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-3b8c0f27",
@@ -232,7 +179,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-020b8df2",
@@ -247,7 +194,7 @@
         "邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-a0020595",
@@ -262,7 +209,7 @@
         "邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-dbfb8364",
@@ -277,7 +224,7 @@
         "邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-72431129",
@@ -292,7 +239,7 @@
         "邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-d45202b2",
@@ -307,7 +254,7 @@
         "API中转key",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-2ab1027e",
@@ -322,7 +269,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-ac648eb7",
@@ -337,7 +284,7 @@
         "API中转key",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-3d541d44",
@@ -352,7 +299,7 @@
         "API中转key",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     },
     {
       "id": "offer-shihuiai-45a03f53",
@@ -367,7 +314,7 @@
         "API中转key",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:59.460Z"
+      "updatedAt": "2026-12-29T13:11:54.984Z"
     }
   ],
   "full": true

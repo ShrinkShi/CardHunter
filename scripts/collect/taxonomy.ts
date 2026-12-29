@@ -40,11 +40,14 @@ function stripLeadingTags(text: string): string {
 export function cleanTitle(input: string): string {
   let text = String(input ?? "").normalize("NFKC").replace(/\s+/g, " ").trim();
   text = stripLeadingTags(text);
-  // 去掉括号里的联系方式 / 开票 / 下单须知 / 账号说明等营销与说明
-  text = text.replace(
-    /[（(][^（）()]{0,60}(?:联系|客服|QQ|qq|微信|VX|vx|开票|备注|下单前|下单后|必看|自动发货|秒发|无订阅|微软邮箱|邮箱)[^（）()]{0,60}[）)]/gu,
-    " ",
-  );
+  // 去掉括号里的联系方式 / 开票 / 下单须知 / 账号说明等营销与说明；
+  // 但保留含价格说明（补差价 / 定金 / 补款）的括号，避免丢失"需补差价"这类关键信息
+  text = text.replace(/[（(][^（）()]{0,90}[）)]/gu, (match) => {
+    if (/补差|補差|定金|訂金|订金|补款|補款/.test(match)) return match;
+    return /联系|客服|QQ|qq|微信|VX|vx|开票|备注|下单前|下单后|必看|自动发货|秒发|无订阅|微软邮箱|邮箱/.test(match)
+      ? " "
+      : match;
+  });
   // 去掉尾部的联系方式从句（如"下单后联系首页上方客服QQ交付"）
   text = text.replace(
     /(?:[，,、\s]+)?(?:下单后|下单前|购买前|有问题|如需|请)?\s*(?:联系|咨询)\s*[^，,。]{0,30}(?:客服|店主|站长|QQ|qq|微信)[^，,。]{0,30}.*$/u,
@@ -162,7 +165,7 @@ const PRODUCT_RULES: Array<{ id: string; test: RegExp }> = [
   { id: "grok-premium", test: /grok\s*premium/i },
   { id: "cursor-pro", test: /cursor/i },
   { id: "perplexity-pro", test: /perplexity/i },
-  { id: "github-copilot-pro", test: /copilot/i },
+  { id: "github-copilot-pro", test: /copilot(?!\s*max)/i },
   { id: "midjourney", test: /midjourney|\bmj\b/i },
   { id: "netflix", test: /netflix|奈飞|网飞/i },
   { id: "spotify", test: /spotify|声田/i },

@@ -32,9 +32,71 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T12:55:08.055Z"
+    "lastCheckedAt": "2026-12-29T13:12:03.392Z"
   },
-  "products": [],
+  "products": [
+    {
+      "id": "x-grok-x-cursor-8-plus",
+      "name": "Grok·X推特·Cursor 8 美刀三合一订阅 Plus 月卡",
+      "category": "ai-subscription",
+      "aliases": [
+        "Grok·X推特·Cursor 8 美刀三合一订阅 Plus 月卡"
+      ],
+      "description": "GROK-推特X-cursor · 自动采集自 账号66 批发店",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-grok-x-cursor-30-premium",
+      "name": "Grok·X·Cursor 三合一订阅 30美刀 Premium 月卡",
+      "category": "ai-subscription",
+      "aliases": [
+        "Grok·X·Cursor 三合一订阅 30美刀 Premium 月卡"
+      ],
+      "description": "GROK-推特X-cursor · 自动采集自 账号66 批发店",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-grok-x-cursor-100-super",
+      "name": "Grok·X·Cursor 三合一订阅 100美刀 Super 月卡",
+      "category": "ai-subscription",
+      "aliases": [
+        "Grok·X·Cursor 三合一订阅 100美刀 Super 月卡"
+      ],
+      "description": "GROK-推特X-cursor · 自动采集自 账号66 批发店",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-grok-x-cursor-200-ultra",
+      "name": "Grok·X·Cursor 三合一订阅 200美刀 Ultra 月卡",
+      "category": "ai-subscription",
+      "aliases": [
+        "Grok·X·Cursor 三合一订阅 200美刀 Ultra 月卡"
+      ],
+      "description": "GROK-推特X-cursor · 自动采集自 账号66 批发店",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-x-premiun-v-grok-cursor",
+      "name": "X premiun 一年 (旧版不是最新三合一)纯粹蓝v会员和权益(用不了 grok和cursor)",
+      "category": "ai-subscription",
+      "aliases": [
+        "X premiun 一年 (旧版不是最新三合一)纯粹蓝v会员和权益(用不了 grok和cursor)",
+        "X premiun 一年 （旧版不是最新三合一）纯粹蓝v会员和权益（用不了 grok和cursor）"
+      ],
+      "description": "GROK-推特X-cursor · 自动采集自 账号66 批发店",
+      "tags": [
+        "自动采集"
+      ]
+    }
+  ],
   "offers": [
     {
       "id": "offer-zhanghao66-622c5c49",
@@ -49,7 +111,7 @@
         "谷歌会员",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-6213dfeb",
@@ -64,7 +126,7 @@
         "CapCut",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-f86f2768",
@@ -79,7 +141,7 @@
         "GROK-推特X-cursor",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-e4283e85",
@@ -94,7 +156,7 @@
         "Claude",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-702fc9db",
@@ -109,7 +171,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-d851f6b4",
@@ -124,7 +186,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-69bcab9c",
@@ -139,7 +201,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-4b41df8c",
@@ -154,7 +216,7 @@
         "GPT（pro额度全体翻倍）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-f08da1c6",
@@ -169,7 +231,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-27be34af",
@@ -184,7 +246,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-5b66e0f0",
@@ -199,7 +261,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-9494b8b9",
@@ -214,7 +276,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-499b78b3",
@@ -229,7 +291,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-b2aca61f",
@@ -244,7 +306,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-e2c62fb1",
@@ -259,7 +321,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-c57d03a7",
@@ -274,7 +336,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-7c04d6db",
@@ -289,7 +351,7 @@
         "GROK-推特X-cursor",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-881c7865",
@@ -304,7 +366,7 @@
         "GPT（pro额度全体翻倍）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-7821eb65",
@@ -319,7 +381,7 @@
         "Claude",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-d668c2b8",
@@ -334,7 +396,7 @@
         "GPT（pro额度全体翻倍）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-3ed38fee",
@@ -349,7 +411,7 @@
         "GROK-推特X-cursor",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-2f8a5475",
@@ -364,7 +426,7 @@
         "谷歌会员",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-9c378278",
@@ -379,7 +441,7 @@
         "youtube-油管",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-118c699c",
@@ -394,7 +456,7 @@
         "muse AI",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-e8bb5842",
@@ -409,7 +471,7 @@
         "谷歌会员",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-b6414e2f",
@@ -423,7 +485,7 @@
       "tags": [
         "测试"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-15755741",
@@ -438,7 +500,7 @@
         "GPT（pro额度全体翻倍）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-a301b22a",
@@ -453,11 +515,11 @@
         "测试",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
-      "id": "offer-zhanghao66-35c903a0",
-      "productId": "cursor-pro",
+      "id": "offer-zhanghao66-4286b0a2",
+      "productId": "x-grok-x-cursor-8-plus",
       "title": "Grok·X推特·Cursor 8 美刀三合一订阅 Plus 月卡",
       "price": 49,
       "stock": null,
@@ -468,11 +530,11 @@
         "GROK-推特X-cursor",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
-      "id": "offer-zhanghao66-fe7b8ac5",
-      "productId": "cursor-pro",
+      "id": "offer-zhanghao66-91b810cd",
+      "productId": "x-grok-x-cursor-30-premium",
       "title": "Grok·X·Cursor 三合一订阅 30美刀 Premium 月卡",
       "price": 200,
       "stock": null,
@@ -483,7 +545,7 @@
         "GROK-推特X-cursor",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-72e63c02",
@@ -498,7 +560,7 @@
         "Claude",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-3dd5d0ad",
@@ -513,7 +575,7 @@
         "GPT（pro额度全体翻倍）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-9bd4c244",
@@ -528,7 +590,7 @@
         "谷歌会员",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-e3ca5440",
@@ -543,7 +605,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-276fa128",
@@ -558,7 +620,7 @@
         "谷歌会员",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-40f46720",
@@ -573,7 +635,7 @@
         "Claude",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-1acb4634",
@@ -588,7 +650,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-8f0dc17b",
@@ -602,7 +664,7 @@
       "tags": [
         "设计类AI"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-9f0673c2",
@@ -617,7 +679,7 @@
         "可灵",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-7fd6a6cd",
@@ -632,11 +694,11 @@
         "GPT（pro额度全体翻倍）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
-      "id": "offer-zhanghao66-8cda9403",
-      "productId": "cursor-pro",
+      "id": "offer-zhanghao66-331e2949",
+      "productId": "x-grok-x-cursor-100-super",
       "title": "Grok·X·Cursor 三合一订阅 100美刀 Super 月卡",
       "price": 688,
       "stock": null,
@@ -647,7 +709,7 @@
         "GROK-推特X-cursor",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-9d9dedc1",
@@ -661,11 +723,11 @@
       "tags": [
         "GPT（pro额度全体翻倍）"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
-      "id": "offer-zhanghao66-f608e33d",
-      "productId": "cursor-pro",
+      "id": "offer-zhanghao66-e4eb537d",
+      "productId": "x-grok-x-cursor-200-ultra",
       "title": "Grok·X·Cursor 三合一订阅 200美刀 Ultra 月卡",
       "price": 1350,
       "stock": null,
@@ -676,7 +738,7 @@
         "GROK-推特X-cursor",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-05432243",
@@ -691,7 +753,7 @@
         "GPT（pro额度全体翻倍）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-70aba507",
@@ -706,7 +768,7 @@
         "GPT（pro额度全体翻倍）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-3f3e6712",
@@ -721,7 +783,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-055d361e",
@@ -736,7 +798,7 @@
         "谷歌会员",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-0553b61a",
@@ -751,11 +813,11 @@
         "GPT（pro额度全体翻倍）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
-      "id": "offer-zhanghao66-e7fb1c35",
-      "productId": "cursor-pro",
+      "id": "offer-zhanghao66-956d7fd1",
+      "productId": "x-x-premiun-v-grok-cursor",
       "title": "X premiun 一年 (旧版不是最新三合一)纯粹蓝v会员和权益(用不了 grok和cursor)",
       "price": 400,
       "stock": null,
@@ -766,7 +828,7 @@
         "GROK-推特X-cursor",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-e9bb8b3e",
@@ -781,7 +843,7 @@
         "谷歌会员",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-4f3aa533",
@@ -796,7 +858,7 @@
         "GPT（pro额度全体翻倍）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     },
     {
       "id": "offer-zhanghao66-ac90b956",
@@ -811,7 +873,7 @@
         "Microsoft",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:08.055Z"
+      "updatedAt": "2026-12-29T13:12:03.392Z"
     }
   ],
   "full": true

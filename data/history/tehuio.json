@@ -347,6 +347,179 @@
           "delivery": "auto"
         }
       ]
+    },
+    {
+      "at": "2026-12-29T13:12:14.519Z",
+      "offers": [
+        {
+          "productId": "chatgpt-go",
+          "title": "ChatGPT Go一个月 CDK 自助激活",
+          "price": 33,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "1个月GPT Plus 成品账号(质保首登)",
+          "price": 55,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "claude-max",
+          "title": "Claude Max 100刀 手工代充1个月",
+          "price": 1600,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-max",
+          "title": "Claude Max 200刀 手工代充1个月",
+          "price": 3000,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-pro",
+          "title": "Claude Pro1个月成品号(已过kyc)质保交付30分钟内首登",
+          "price": 228,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "(仅质保首登)GeminiPro 3个月成品 使用us ip登录",
+          "price": 40,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini Pro 1个月自助卡密 iOS渠道 充值自己账号",
+          "price": 135,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-ultra-20x",
+          "title": "Gemini Ultra 20X自助卡密 1 个月 iOS 充自己账号",
+          "price": 1200,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-ultra-5x",
+          "title": "Gemini Ultra 5X iOS自助卡密 1个月 开通自己账号",
+          "price": 700,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "grok-supergrok",
+          "title": "SuperGrok成品号(质保订阅)7天会员",
+          "price": 23,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-0-451311",
+          "title": "0刀虚拟卡(451311,不包任何业务,请测试后批量购买,开卡有成本,激活后无售后)",
+          "price": 6,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-100-codex-api-pro",
+          "title": "100刀Codex API中转额度(纯Pro号池)",
+          "price": 100,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-github-copilot-max-cdk",
+          "title": "GitHub Copilot Max CDK",
+          "price": 718,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-google-2",
+          "title": "Google验证码(2个月内任意接)",
+          "price": 4,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gpt",
+          "title": "GPT续费一个月卡密不可囤(卡付)仅适用免费状态升级,不能覆盖会员",
+          "price": 125,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-gpt-ios",
+          "title": "秒冲 GPT续费一个月卡密《质保订阅不质保封号》可囤 安卓ios均支持",
+          "price": 140,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-gpt-pro-1-5x",
+          "title": "GPT Pro 自助开通/续费 1个月(内购订阅)5x 版本 可覆盖",
+          "price": 750,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-gpt-pro-200-20x",
+          "title": "GPT Pro 200刀自助卡密20x(质保订阅)",
+          "price": 1300,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-muse-10",
+          "title": "Muse 成品号(10亿额度)",
+          "price": 10,
+          "stockStatus": "in_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-muse-40",
+          "title": "Muse 成品号(40亿额度)",
+          "price": 28,
+          "stockStatus": "in_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-suno-premier-cdk",
+          "title": "Suno Premier CDK",
+          "price": 168,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-super-grok-1-ios",
+          "title": "Super Grok 自助开通卡密/支持续费 1个月iOS内购",
+          "price": 188,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-super-grok-3-cdk-3-1",
+          "title": "Super Grok 3月 CDK (旧版丨非3合1)",
+          "price": 298,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-x-premiun",
+          "title": "X Premiun 一年 (旧版)",
+          "price": 358,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        }
+      ]
     }
   ]
 }

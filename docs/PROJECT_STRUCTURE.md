@@ -12,6 +12,7 @@ CardHunter/
 │  │  ├─ shops/page.tsx            # 卡网大全（按品类筛选）
 │  │  ├─ shops/[id]/page.tsx       # 卡网页（SSG）
 │  │  ├─ guide/page.tsx            # 使用指南（静态）
+│  │  ├─ status/page.tsx           # 数据看板（数据集 / 卡网 / 来源登记表）
 │  │  ├─ api/
 │  │  │  ├─ search/route.ts        # GET /api/search
 │  │  │  ├─ suggest/route.ts       # GET /api/suggest
@@ -39,6 +40,7 @@ CardHunter/
 │  │  │  └─ params.ts              # URL 状态解析与构建
 │  │  ├─ data.ts                   # 数据集加载、查找表、统计、聚合辅助（服务端 / 脚本使用）
 │  │  ├─ history.ts                # 价格历史：每日有货最低价、历史统计、读取 data/history
+│  │  ├─ sources.ts                # 读取 config/collector-sources.json（数据看板用）
 │  │  ├─ caveats.ts                # 报价限制条件识别（需资格/搭配、无质保、看说明）
 │  │  ├─ labels.ts                 # 展示文案常量（客户端可安全引用）
 │  │  ├─ format.ts                 # 价格 / 时间格式化、cn
@@ -52,6 +54,7 @@ CardHunter/
 │  ├─ data-stats.ts                # 数据统计
 │  ├─ import-feed.ts               # Feed 导入（full feed 替换旧报价 + 价格历史快照）
 │  ├─ merge-products.ts            # 自定义商品合并工具（--list / --from --to → product-overrides.json）
+│  ├─ audit-prices.ts              # 标准商品最低价审计（疑似误归类 / 条件标记）
 │  ├─ smoke-ui.mjs                 # 浏览器交互冒烟测试（playwright-core + 本机 Chrome）
 │  └─ collect/
 │     ├─ taxonomy.ts               # 标题清洗、品类推断、交付方式推断、标准商品匹配规则、档位/多倍档位判断

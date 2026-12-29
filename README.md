@@ -53,8 +53,9 @@ CardHunter 想解决的是「**我想买某个东西，哪家卡网在卖、多�
 | 商品页 | 全部卡网报价（原站标题、交付方式、价格、划线价、库存、质保、更新时间）、价格概况、同类商品 |
 | 卡网大全 / 卡网页 | 按品类浏览卡网；店铺概况、在售商品、最近更新报价、风险提示、联系方式与支付方式 |
 | 使用指南 | 搜索原理、数据接入方式、风险边界的可读说明（`/guide`） |
+| 数据看板 | `/status`：数据集规模、每家卡网的报价 / 有货 / 最近核验 / 历史快照数、采集来源登记表与启用状态 |
 | 检索 API | `/api/search`、`/api/suggest`、`/api/overview`，见 [docs/API.md](docs/API.md) |
-| 数据工具 | 数据校验、统计、演示数据生成器、Feed 导入脚本（`npm run data:validate` 等）；自定义商品合并工具（`npm run merge:product`，映射写入 `config/product-overrides.json`，后续采集自动归入标准商品） |
+| 数据工具 | 数据校验、统计、演示数据生成器、Feed 导入脚本（`npm run data:validate` 等）；自定义商品合并工具（`npm run merge:product`）；最低价审计（`npm run audit:prices`，列出每个标准商品最便宜的有货报价并标记疑似误归类 / 附带条件） |
 | 采集器 | 三种公开接口采集器（`npm run collect:all`，共 23 家来源）：独角数卡 `/api/v1/public/products`（8 家）、公开商品接口 `/api/products`（猫咔 CatCard）、Kami 风格卡密站 `/user/api/index/commodity`（14 家）；自动匹配标准商品（规格优先；多倍档位 5X/20X/50X 有专属标准商品，如 ChatGPT Pro 20X、Gemini Ultra 5x，没有专属商品时不归入基础档位；第三方号池 / 额度包 / ChatGPT Free 普号 / Codex 授权类不误归为标准订阅）、为无法匹配的商品生成自定义条目、推断品类与交付方式，输出 feed JSON 后导入；完整 feed 导入时替换该店旧报价并清理孤儿商品 |
 | 价格历史 | 每次导入记录快照到 `data/history/<shopId>.json`；商品页展示近 30 天「有货最低价」走势、历史最低价与较首次变化（快照 ≥2 个采集日后出曲线） |
 | 报价提示 | 从原站标题自动识别「需资格/搭配」「无质保」「下单前看说明」等限制条件，在报价行以提示徽标展示 |
@@ -144,6 +145,7 @@ CardHunter/
 │  │  ├─ products/[id]/       # 商品详情
 │  │  ├─ shops/               # 卡网大全 + 卡网页
 │  │  ├─ guide/page.tsx       # 使用指南
+│  │  ├─ status/page.tsx      # 数据看板（数据集 / 卡网 / 来源登记表）
 │  │  ├─ api/search|suggest|overview/  # Route Handlers
 │  │  ├─ layout.tsx / globals.css      # 布局、主题脚本、设计 token
 │  │  ├─ sitemap.ts / robots.ts / error.tsx / not-found.tsx
@@ -152,11 +154,13 @@ CardHunter/
 │  │  ├─ search/              # text.ts 分词、engine.ts 索引与打分（createSearchEngine 工厂）、params.ts URL 状态
 │  │  ├─ data.ts              # 数据集加载、聚合与展示辅助
 │  │  ├─ history.ts           # 价格历史：每日有货最低价聚合、历史统计
+│  │  ├─ sources.ts           # 读取 config/collector-sources.json（数据看板用）
 │  │  ├─ caveats.ts           # 报价限制条件识别（需资格/无质保/看说明）
 │  │  ├─ labels.ts / format.ts / types.ts
 │  └─ data/                   # JSON 数据集（见上）
 ├─ scripts/                   # 演示数据生成、校验、统计、Feed 导入、UI 冒烟
 │  ├─ merge-products.ts       # 自定义商品合并工具（--list / --from --to）
+│  ├─ audit-prices.ts         # 标准商品最低价审计（疑似误归类 / 条件标记）
 │  └─ collect/                # 采集器：taxonomy.ts / resolve-product.ts / dujiao.ts / public-products.ts / kami.ts / run-collectors.ts
 ├─ config/collector-sources.json  # 采集来源登记表（id / 名称 / baseUrl / platform / enabled）
 ├─ config/product-overrides.json   # 自定义商品 → 标准商品的人工合并映射（merge:product 维护）
@@ -188,6 +192,7 @@ CardHunter/
 | `npm run collect:public -- --source <id>` | 采集单个 public-products 来源（`/api/products`） |
 | `npm run collect:kami -- --source <id>` | 采集单个 Kami 风格来源（`/user/api/index/commodity`） |
 | `npm run merge:product -- --list` / `--from <x-...> --to <标准商品>` | 查看 / 合并自定义商品到标准商品（写入 `config/product-overrides.json`） |
+| `npm run audit:prices [-- --strict]` | 标准商品最低价审计：Top-N 有货报价 + 疑似误归类 / 条件标记（`--strict` 有疑似时非零退出） |
 | `npm run smoke:ui` | 浏览器交互冒烟测试（需先启动服务与本机 Chrome/Edge） |
 
 ## 文档

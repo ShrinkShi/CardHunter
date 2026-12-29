@@ -189,7 +189,7 @@ npm run data:validate && npm test
 | `gemini-ultra-20x` | Gemini Ultra 20x | Gemini Ultra 20x 30TB、gemini 20x ultra |
 | `claude-ultra` | Claude Ultra | Claude 一个月 Claude Ultra 充值 |
 
-> **非标准商品排除**：标题含 `号池 / 号池站 / 加量包 / 额度包 / 流量包 / 一次性额度 / 镜像站 / ChatGPT Free 普号 / free plan / Codex 授权(RT·JSON)` 等词时，不归入任何标准商品（生成自定义商品）。例如「国内直连号池站 ChatGPT Plus 月会员」是第三方号池服务、「ChatGPT Plus 一次性额度加量包」是额度包，都不是官方 Plus 订阅，不能拉低 `chatgpt-plus` 的「有货最低价」。
+> **非标准商品排除**：标题含 `号池 / 号池站 / 加量包 / 额度包 / 流量包 / 一次性额度 / 镜像站 / ChatGPT Free 普号 / free plan / Codex 授权(RT·JSON) / 补差价 / 定金 / 补款 / 三合一 / 二合一 / 合集 / 组合套餐` 等词时，不归入任何标准商品（生成自定义商品）。`GitHub Copilot Max` 不会归入 `github-copilot-pro`（规则用 `copilot(?!\s*max)`）。例如「国内直连号池站 ChatGPT Plus 月会员」是第三方号池服务、「ChatGPT Plus 一次性额度加量包」是额度包，都不是官方 Plus 订阅，不能拉低 `chatgpt-plus` 的「有货最低价」。
 >
 > 这 12 个商品直接写在 `src/data/products.json`（不在演示数据生成器里）；`scripts/seed-demo-data.mjs` 只负责恢复纯演示数据，重新运行它会覆盖这些标准商品与已采集的数据，请先提交或备份。
 >
@@ -333,6 +333,19 @@ npm run data:validate && npm test
 - 报价 id 必须稳定（`offer-<shopId>-<hash8(productId|title)>`）；
 - 在 `run-collectors.ts` 的 `SUPPORTED_PLATFORMS` 里登记 `source.platform` 并分发；
 - 店铺 `platform` 字段必须是 `src/lib/types.ts` 中 `ShopPlatform` 的合法值（`dujiaoka` / `ldxp` / `kami` / `self-hosted` / `public-api` / `other`）。
+
+## 扩源后的质量检查
+
+```bash
+npm run audit:prices             # 列出每个标准商品最便宜的有货报价（默认 3 条）
+npm run audit:prices -- --strict # 出现"疑似误归类"报价时以非零状态退出
+```
+
+- `[疑似]`：标题含 号池 / 加量包 / 额度包 / 流量包 / 一次性 / 试用 / 免费 / 补差价 / 定金 / 三合一 / 合集 等 —— 很可能不是该标准商品本身，需要补排除词或修正规则；
+- `[条件]`：半价 / 资格 / 无质保 / 无售后 / 拼车 / 共享 / 新号 / 接码 / 旧版 —— 低价但附带条件（展示时会带提示徽标）；
+- 审计脚本读取 `src/data` 当前数据集；每次扩源或改规则后跑一遍，再配合 `npm run data:validate && npm test`。
+
+> 注：`cleanTitle` 会保留含"补差价 / 定金 / 补款"的括号说明（即使括号里有"客服"），避免丢失"需补差价"这类价格条件；对应的报价行会显示「需补差价」徽标。
 
 ## 合规与频率
 

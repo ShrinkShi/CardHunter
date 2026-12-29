@@ -39,6 +39,7 @@ npm run start        # 默认 3000 端口，可用 -- -p 3100 指定
 | `npm run collect:public -- --source <id>` | 采集单个 public-products 来源（`/api/products`） |
 | `npm run collect:kami -- --source <id>` | 采集单个 Kami 风格来源（`/user/api/index/commodity`） |
 | `npm run merge:product -- --list` / `--from <x-...> --to <标准商品>` | 查看 / 合并自定义商品（写入 `config/product-overrides.json`） |
+| `npm run audit:prices [-- --strict]` | 标准商品最低价审计（Top-N 有货报价 + 疑似误归类 / 条件标记） |
 | `npm run smoke:ui` | 浏览器交互冒烟测试（需先启动服务） |
 | `node scripts/seed-demo-data.mjs` | 重新生成演示数据 |
 
@@ -156,6 +157,11 @@ score_doc = BM25(expanded query terms) × (0.4 + 0.6 × coverage)
 - 组件类：`ch-shell`（容器）、`ch-card` / `ch-card-hover`、`ch-btn` / `ch-btn-primary` / `ch-btn-ghost`、`ch-input` / `ch-select`、`ch-chip`、`ch-badge-*`、`ch-kicker`、`ch-display`、`ch-mono`、`ch-prose`、`ch-hero-grid`；
 - 主题初始化：`layout.tsx` 中的内联脚本在首屏渲染前读取 `localStorage['cardhunter-theme']` 或系统偏好，写入 `html[data-theme]`；`ThemeToggle` 不依赖 React 状态，图标由 CSS `dark:` 切换，避免水合不一致；
 - 时间统一用 `src/lib/format.ts` 按 `Asia/Shanghai` 格式化为绝对时间（`formatShortDate` 等），避免服务端 / 客户端相对时间不一致。
+
+## 数据看板与最低价审计
+
+- `/status`（`src/app/status/page.tsx`）：构建期静态页面，展示数据集规模、每家卡网的报价 / 有货 / 最近核验 / 历史快照数、采集来源登记表（`src/lib/sources.ts` 读取 `config/collector-sources.json`）。重新采集后需重新构建。
+- `scripts/audit-prices.ts`：对每个标准商品列出最便宜的有货报价，标记 `[疑似]`（号池 / 额度包 / 补差价 / 三合一 等）与 `[条件]`（半价 / 资格 / 无质保 / 拼车 等）；`--strict` 用于扩源后的回归检查。
 
 ## 采集器
 

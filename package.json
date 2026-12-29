@@ -21,6 +21,7 @@
     "collect:kami": "tsx scripts/collect/kami.ts",
     "collect:all": "tsx scripts/collect/run-collectors.ts",
     "merge:product": "tsx scripts/merge-products.ts",
+    "audit:prices": "tsx scripts/audit-prices.ts",
     "smoke:ui": "node scripts/smoke-ui.mjs"
   },
   "dependencies": {

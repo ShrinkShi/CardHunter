@@ -64,6 +64,8 @@ const STANDARD_PRODUCTS: Record<string, { name: string; category: string }> = {
   "gemini-ultra-20x": { name: "Gemini Ultra 20x", category: "ai-subscription" },
   "claude-ultra": { name: "Claude Ultra", category: "ai-subscription" },
   "gmail-account": { name: "Gmail 账号", category: "account" },
+  "github-copilot-pro": { name: "GitHub Copilot Pro", category: "ai-subscription" },
+  "cursor-pro": { name: "Cursor Pro", category: "ai-subscription" },
 };
 
 function makeCtx(): DatasetContext {
@@ -98,6 +100,11 @@ test("cleanTitle：去标签、去联系方式括号、去 emoji", () => {
   assert.equal(cleanTitle("【中转站额度】"), "中转站额度");
   assert.equal(cleanTitle("【卡冲】美区 Grok Plus CDK · 1 个月"), "美区 Grok Plus CDK · 1 个月");
   assert.equal(cleanTitle("【卡冲官方充值】美区 Grok Plus CDK"), "美区 Grok Plus CDK");
+  // 含价格说明（补差价）的括号保留
+  assert.equal(
+    cleanTitle("GPT Pro代充一个月 200$(正规冲整月质保 1150RMB 下单后补差价找客服发送订单正规卡冲)"),
+    "GPT Pro代充一个月 200$(正规冲整月质保 1150RMB 下单后补差价找客服发送订单正规卡冲)",
+  );
 });
 
 test("stripHtml：去标签与常见实体", () => {
@@ -235,6 +242,10 @@ test("档位标准商品：Grok / GPT Pro 5X-20X-50X / Codex 额度 / Gemini Ult
     "ChatGPT Plus 一次性额度加量包($10总流量·用完即止·7天有效)兑换码",
     "Chatgpt Free 普号(hotmail 含快捷取件)",
     "free Codex 授權 RT & Json / outlook信箱 代RT Json 正常",
+    "GPT Pro代充一个月 200$(正规冲整月质保 1150RMB 下单后补差价找客服发送订单正规卡冲)",
+    "此链接为补差价专用",
+    "Grok·X·Cursor 三合一订阅 Plus 月卡",
+    "GitHub Copilot Max CDK",
   ]) {
     const { offers } = mapDujiaoProducts(
       [{ slug: "t", title: { "zh-CN": title }, price_amount: "9", stock_status: "in_stock", auto_stock_available: 1, fulfillment_type: "auto" }],
@@ -528,6 +539,8 @@ test("offerCaveat：识别需资格号 / 无质保 / 下单前看说明", () => 
   assert.equal(offerCaveat("GPT PLUS 菲区半价代充 账号必须有单月半价资格"), "需资格/搭配");
   assert.equal(offerCaveat("Plus 成品号 印尼老哥2号牌(无质保)"), "无质保");
   assert.equal(offerCaveat("GPT 普号 未接码 | 账密带2fa 包首登其他不管"), "无质保");
+  assert.equal(offerCaveat("GPT Pro代充一个月 200$(正规冲整月质保 1150RMB 下单后补差价找客服发送订单)"), "需补差价");
+  assert.equal(offerCaveat("此链接为补差价专用"), "需补差价");
   assert.equal(offerCaveat("请先阅读说明再下单"), "下单前看说明");
   assert.equal(offerCaveat("ChatGPT Plus 卡密 月卡"), null);
   assert.equal(offerCaveat(""), null);

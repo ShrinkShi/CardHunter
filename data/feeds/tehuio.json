@@ -27,9 +27,22 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T12:54:48.683Z"
+    "lastCheckedAt": "2026-12-29T13:11:45.688Z"
   },
-  "products": [],
+  "products": [
+    {
+      "id": "x-github-copilot-max-cdk",
+      "name": "GitHub Copilot Max CDK",
+      "category": "ai-subscription",
+      "aliases": [
+        "GitHub Copilot Max CDK"
+      ],
+      "description": "Grok业务 · 自动采集自 特惠购 Tehuio",
+      "tags": [
+        "自动采集"
+      ]
+    }
+  ],
   "offers": [
     {
       "id": "offer-tehuio-80a2ad22",
@@ -44,7 +57,7 @@
         "ChatGPT业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-ccca1596",
@@ -59,7 +72,7 @@
         "Grok业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-eb06b593",
@@ -74,7 +87,7 @@
         "Grok业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-b70b03b7",
@@ -89,11 +102,11 @@
         "Grok业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
-      "id": "offer-tehuio-388c419e",
-      "productId": "github-copilot-pro",
+      "id": "offer-tehuio-97eb91b7",
+      "productId": "x-github-copilot-max-cdk",
       "title": "GitHub Copilot Max CDK",
       "price": 718,
       "stock": null,
@@ -104,7 +117,7 @@
         "Grok业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-433d0464",
@@ -119,7 +132,7 @@
         "Grok业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-147ee4aa",
@@ -134,7 +147,7 @@
         "Grok业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-5e9bcdf3",
@@ -149,7 +162,7 @@
         "ChatGPT业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-6048c904",
@@ -164,7 +177,7 @@
         "ChatGPT业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-926a79e1",
@@ -179,7 +192,7 @@
         "Google业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-fbfa4f7e",
@@ -194,7 +207,7 @@
         "ChatGPT业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-84fac5fb",
@@ -209,7 +222,7 @@
         "Google业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-49ae6cde",
@@ -224,7 +237,7 @@
         "ChatGPT业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-91ee8b63",
@@ -239,7 +252,7 @@
         "Claude业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-60fb2e02",
@@ -254,7 +267,7 @@
         "Claude业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-0c362e16",
@@ -269,7 +282,7 @@
         "Google业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-669eccde",
@@ -284,7 +297,7 @@
         "Google业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-b738f1c3",
@@ -299,7 +312,7 @@
         "ChatGPT业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-dd274974",
@@ -314,7 +327,7 @@
         "ChatGPT业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-fb6cddb1",
@@ -329,7 +342,7 @@
         "Google业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-9210d416",
@@ -344,7 +357,7 @@
         "Google业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-2fb702bc",
@@ -359,7 +372,7 @@
         "Grok业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-98010487",
@@ -374,7 +387,7 @@
         "Claude业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     },
     {
       "id": "offer-tehuio-f528c286",
@@ -389,7 +402,7 @@
         "Grok业务",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:48.683Z"
+      "updatedAt": "2026-12-29T13:11:45.688Z"
     }
   ],
   "full": true

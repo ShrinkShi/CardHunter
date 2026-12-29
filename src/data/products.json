@@ -2717,34 +2717,6 @@
     "isDemo": false
   },
   {
-    "id": "x-gpt-plus-150",
-    "name": "GPT正规冲 plus 一个月 150",
-    "category": "ai-subscription",
-    "aliases": [
-      "GPT正规冲 plus 一个月 150",
-      "GPT正规冲 plus 一个月 150 (正规冲整月质保 150RMB 下单后补差价找客服发送订单正规冲)"
-    ],
-    "description": "AI类会员 · 自动采集自 NikoCard",
-    "tags": [
-      "自动采集"
-    ],
-    "isDemo": false
-  },
-  {
-    "id": "x-gpt-pro-100-5x",
-    "name": "GPT Pro 100刀 5x",
-    "category": "ai-subscription",
-    "aliases": [
-      "GPT Pro 100刀 5x",
-      "GPT Pro 100刀 5x （正规卡冲整月质保 680RMB,下单后找客服补差价发送订单 )"
-    ],
-    "description": "AI类会员 · 自动采集自 NikoCard",
-    "tags": [
-      "自动采集"
-    ],
-    "isDemo": false
-  },
-  {
     "id": "x-chat-gpt-1-1u",
     "name": "Chat GPT套餐升级额度(1张卡密对应1U额度,亲先查询升级所需额度后进行购买)",
     "category": "ai-api",
@@ -4945,6 +4917,190 @@
       "【国内直连号池站】Gemini Pro 月会员（$10/天·月享$300·在期赠Grok）兑换码【质保30天】"
     ],
     "description": "Gemini · 自动采集自 实惠AI批发网",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-x-cursor-plus",
+    "name": "Grok·X·Cursor 三合一订阅 Plus 月卡",
+    "category": "ai-subscription",
+    "aliases": [
+      "Grok·X·Cursor 三合一订阅 Plus 月卡"
+    ],
+    "description": "Grok·X·Cursor 三合一订阅 · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-x-cursor-premium-33",
+    "name": "Grok·X·Cursor 三合一订阅 Premium 减免33%优惠月卡",
+    "category": "ai-subscription",
+    "aliases": [
+      "Grok·X·Cursor 三合一订阅 Premium 减免33%优惠月卡"
+    ],
+    "description": "Grok·X·Cursor 三合一订阅 · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-x-cursor-premium",
+    "name": "Grok·X·Cursor 三合一订阅 Premium 月卡",
+    "category": "ai-subscription",
+    "aliases": [
+      "Grok·X·Cursor 三合一订阅 Premium 月卡"
+    ],
+    "description": "Grok·X·Cursor 三合一订阅 · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-x-cursor-super",
+    "name": "Grok·X·Cursor 三合一订阅 Super 月卡",
+    "category": "ai-subscription",
+    "aliases": [
+      "Grok·X·Cursor 三合一订阅 Super 月卡"
+    ],
+    "description": "Grok·X·Cursor 三合一订阅 · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-x-cursor-ultra",
+    "name": "Grok·X·Cursor 三合一订阅 Ultra 月卡",
+    "category": "ai-subscription",
+    "aliases": [
+      "Grok·X·Cursor 三合一订阅 Ultra 月卡"
+    ],
+    "description": "Grok·X·Cursor 三合一订阅 · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gpt-plus-150-150rmb",
+    "name": "GPT正规冲 plus 一个月 150 (正规冲整月质保 150RMB 下单后补差价找客服发送订单正规冲)",
+    "category": "ai-subscription",
+    "aliases": [
+      "GPT正规冲 plus 一个月 150 (正规冲整月质保 150RMB 下单后补差价找客服发送订单正规冲)"
+    ],
+    "description": "AI类会员 · 自动采集自 NikoCard",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gpt-pro-100-5x-680rmb",
+    "name": "GPT Pro 100刀 5x (正规卡冲整月质保 680RMB,下单后找客服补差价发送订单 )",
+    "category": "ai-subscription",
+    "aliases": [
+      "GPT Pro 100刀 5x (正规卡冲整月质保 680RMB,下单后找客服补差价发送订单 )",
+      "GPT Pro 100刀 5x （正规卡冲整月质保 680RMB,下单后找客服补差价发送订单 )"
+    ],
+    "description": "AI类会员 · 自动采集自 NikoCard",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gpt-pro-200-1150rmb",
+    "name": "GPT Pro代充一个月 200$(正规冲整月质保 1150RMB 下单后补差价找客服发送订单正规卡冲)",
+    "category": "ai-subscription",
+    "aliases": [
+      "GPT Pro代充一个月 200$(正规冲整月质保 1150RMB 下单后补差价找客服发送订单正规卡冲)"
+    ],
+    "description": "AI类会员 · 自动采集自 NikoCard",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-github-copilot-max-cdk",
+    "name": "GitHub Copilot Max CDK",
+    "category": "ai-subscription",
+    "aliases": [
+      "GitHub Copilot Max CDK"
+    ],
+    "description": "Grok业务 · 自动采集自 特惠购 Tehuio",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-x-cursor-8-plus",
+    "name": "Grok·X推特·Cursor 8 美刀三合一订阅 Plus 月卡",
+    "category": "ai-subscription",
+    "aliases": [
+      "Grok·X推特·Cursor 8 美刀三合一订阅 Plus 月卡"
+    ],
+    "description": "GROK-推特X-cursor · 自动采集自 账号66 批发店",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-x-cursor-30-premium",
+    "name": "Grok·X·Cursor 三合一订阅 30美刀 Premium 月卡",
+    "category": "ai-subscription",
+    "aliases": [
+      "Grok·X·Cursor 三合一订阅 30美刀 Premium 月卡"
+    ],
+    "description": "GROK-推特X-cursor · 自动采集自 账号66 批发店",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-x-cursor-100-super",
+    "name": "Grok·X·Cursor 三合一订阅 100美刀 Super 月卡",
+    "category": "ai-subscription",
+    "aliases": [
+      "Grok·X·Cursor 三合一订阅 100美刀 Super 月卡"
+    ],
+    "description": "GROK-推特X-cursor · 自动采集自 账号66 批发店",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-x-cursor-200-ultra",
+    "name": "Grok·X·Cursor 三合一订阅 200美刀 Ultra 月卡",
+    "category": "ai-subscription",
+    "aliases": [
+      "Grok·X·Cursor 三合一订阅 200美刀 Ultra 月卡"
+    ],
+    "description": "GROK-推特X-cursor · 自动采集自 账号66 批发店",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-x-premiun-v-grok-cursor",
+    "name": "X premiun 一年 (旧版不是最新三合一)纯粹蓝v会员和权益(用不了 grok和cursor)",
+    "category": "ai-subscription",
+    "aliases": [
+      "X premiun 一年 (旧版不是最新三合一)纯粹蓝v会员和权益(用不了 grok和cursor)",
+      "X premiun 一年 （旧版不是最新三合一）纯粹蓝v会员和权益（用不了 grok和cursor）"
+    ],
+    "description": "GROK-推特X-cursor · 自动采集自 账号66 批发店",
     "tags": [
       "自动采集"
     ],

@@ -25,7 +25,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T12:54:26.330Z"
+    "lastCheckedAt": "2026-12-29T13:11:35.809Z"
   },
   "products": [],
   "offers": [
@@ -34,7 +34,7 @@
       "productId": "chatgpt-plus",
       "title": "gpt plus半价号官方充值(菲律宾区) / 必须要半价号一个月",
       "price": 55,
-      "stock": 59,
+      "stock": 60,
       "stockStatus": "in_stock",
       "delivery": "recharge",
       "url": "https://ccdawang.win/products/plusbanjiahao",
@@ -42,7 +42,7 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:26.330Z"
+      "updatedAt": "2026-12-29T13:11:35.809Z"
     },
     {
       "id": "offer-ccdawang-7091b796",
@@ -57,7 +57,7 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:26.330Z"
+      "updatedAt": "2026-12-29T13:11:35.809Z"
     },
     {
       "id": "offer-ccdawang-7b3c79b1",
@@ -72,7 +72,7 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:26.330Z"
+      "updatedAt": "2026-12-29T13:11:35.809Z"
     },
     {
       "id": "offer-ccdawang-7b3c06d6",
@@ -87,7 +87,7 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:26.330Z"
+      "updatedAt": "2026-12-29T13:11:35.809Z"
     },
     {
       "id": "offer-ccdawang-4fd9b193",
@@ -102,7 +102,7 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:26.330Z"
+      "updatedAt": "2026-12-29T13:11:35.809Z"
     },
     {
       "id": "offer-ccdawang-16623f21",
@@ -117,7 +117,7 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:26.330Z"
+      "updatedAt": "2026-12-29T13:11:35.809Z"
     },
     {
       "id": "offer-ccdawang-17d47993",
@@ -132,7 +132,7 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:26.330Z"
+      "updatedAt": "2026-12-29T13:11:35.809Z"
     },
     {
       "id": "offer-ccdawang-6dde929b",
@@ -147,7 +147,7 @@
         "谷歌账号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:26.330Z"
+      "updatedAt": "2026-12-29T13:11:35.809Z"
     }
   ],
   "full": true

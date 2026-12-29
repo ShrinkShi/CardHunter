@@ -9,6 +9,7 @@ const browseLinks = [
 ];
 
 const dataLinks = [
+  { href: "/status", label: "数据看板" },
   { href: "/guide#how-search-works", label: "搜索与排序说明" },
   { href: "/guide#data", label: "数据来源与更新" },
   { href: "/guide#risk", label: "风险边界" },

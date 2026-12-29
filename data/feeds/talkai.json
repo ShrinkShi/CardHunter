@@ -27,7 +27,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T12:55:00.254Z"
+    "lastCheckedAt": "2026-12-29T13:11:56.007Z"
   },
   "products": [],
   "offers": [
@@ -44,7 +44,7 @@
         "币安 Binance 教程",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-38c81d1d",
@@ -59,7 +59,7 @@
         "欧易 OKX 教程",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-1aa081f6",
@@ -74,7 +74,7 @@
         "Google Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-86a9c686",
@@ -89,7 +89,7 @@
         "Claude",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-44fa34ae",
@@ -104,14 +104,14 @@
         "Claude",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-d607d536",
       "productId": "x-codex-6",
       "title": "codex短效接码-只可接一次",
       "price": 2.5,
-      "stock": 265,
+      "stock": 264,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://talkai.cyou/item/64",
@@ -119,7 +119,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-97ce5f3b",
@@ -134,7 +134,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-75d0d2ff",
@@ -149,7 +149,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-836d52d7",
@@ -164,7 +164,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-87e385d5",
@@ -179,7 +179,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-4091c398",
@@ -194,14 +194,14 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-6c195c59",
       "productId": "x-pro-100-3",
       "title": "PRO 100刀 充值卡密(卡充智利)",
       "price": 610,
-      "stock": 506,
+      "stock": 501,
       "stockStatus": "in_stock",
       "delivery": "cdkey",
       "url": "https://talkai.cyou/item/88",
@@ -209,7 +209,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-cf62e8da",
@@ -224,7 +224,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-bc1d5b7d",
@@ -239,7 +239,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-592fa342",
@@ -254,7 +254,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-edb25e9a",
@@ -269,7 +269,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-e7400aa1",
@@ -284,14 +284,14 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     },
     {
       "id": "offer-talkai-28e11c31",
       "productId": "x-super-grok",
       "title": "Super Grok 新版订阅-卡付-美区",
       "price": 50,
-      "stock": 478,
+      "stock": 477,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://talkai.cyou/item/17",
@@ -299,7 +299,7 @@
         "Grok 与 X Premium",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:55:00.254Z"
+      "updatedAt": "2026-12-29T13:11:56.007Z"
     }
   ],
   "full": true

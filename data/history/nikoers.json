@@ -95,6 +95,53 @@
           "delivery": "unknown"
         }
       ]
+    },
+    {
+      "at": "2026-12-29T13:12:12.244Z",
+      "offers": [
+        {
+          "productId": "outlook-account",
+          "title": "Outlook邮箱(含快捷取件)",
+          "price": 0.3,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-0-451311",
+          "title": "0刀虚拟卡(451311,不包任何业务,请测试后批量购买,开卡有成本,激活后无售后)",
+          "price": 3,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-chatgpt-free-hotmail",
+          "title": "Chatgpt Free 普号(hotmail 含快捷取件)",
+          "price": 0.3,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gpt-plus-150-150rmb",
+          "title": "GPT正规冲 plus 一个月 150 (正规冲整月质保 150RMB 下单后补差价找客服发送订单正规冲)",
+          "price": 10,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "x-gpt-pro-100-5x-680rmb",
+          "title": "GPT Pro 100刀 5x (正规卡冲整月质保 680RMB,下单后找客服补差价发送订单 )",
+          "price": 10,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "x-gpt-pro-200-1150rmb",
+          "title": "GPT Pro代充一个月 200$(正规冲整月质保 1150RMB 下单后补差价找客服发送订单正规卡冲)",
+          "price": 10,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        }
+      ]
     }
   ]
 }

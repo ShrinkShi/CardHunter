@@ -25,15 +25,40 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T12:54:57.125Z"
+    "lastCheckedAt": "2026-12-29T13:11:49.745Z"
   },
   "products": [
     {
-      "id": "x-chatgpt-free-hotmail",
-      "name": "Chatgpt Free 普号(hotmail 含快捷取件)",
+      "id": "x-gpt-plus-150-150rmb",
+      "name": "GPT正规冲 plus 一个月 150 (正规冲整月质保 150RMB 下单后补差价找客服发送订单正规冲)",
       "category": "ai-subscription",
       "aliases": [
-        "Chatgpt Free 普号(hotmail 含快捷取件)"
+        "GPT正规冲 plus 一个月 150 (正规冲整月质保 150RMB 下单后补差价找客服发送订单正规冲)"
+      ],
+      "description": "AI类会员 · 自动采集自 NikoCard",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-gpt-pro-100-5x-680rmb",
+      "name": "GPT Pro 100刀 5x (正规卡冲整月质保 680RMB,下单后找客服补差价发送订单 )",
+      "category": "ai-subscription",
+      "aliases": [
+        "GPT Pro 100刀 5x (正规卡冲整月质保 680RMB,下单后找客服补差价发送订单 )",
+        "GPT Pro 100刀 5x （正规卡冲整月质保 680RMB,下单后找客服补差价发送订单 )"
+      ],
+      "description": "AI类会员 · 自动采集自 NikoCard",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-gpt-pro-200-1150rmb",
+      "name": "GPT Pro代充一个月 200$(正规冲整月质保 1150RMB 下单后补差价找客服发送订单正规卡冲)",
+      "category": "ai-subscription",
+      "aliases": [
+        "GPT Pro代充一个月 200$(正规冲整月质保 1150RMB 下单后补差价找客服发送订单正规卡冲)"
       ],
       "description": "AI类会员 · 自动采集自 NikoCard",
       "tags": [
@@ -55,7 +80,7 @@
         "虚拟卡",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:57.125Z"
+      "updatedAt": "2026-12-29T13:11:49.745Z"
     },
     {
       "id": "offer-nikoers-c88daa85",
@@ -70,12 +95,12 @@
         "AI类会员",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:57.125Z"
+      "updatedAt": "2026-12-29T13:11:49.745Z"
     },
     {
-      "id": "offer-nikoers-0f90b6f5",
-      "productId": "x-gpt-plus-150",
-      "title": "GPT正规冲 plus 一个月 150",
+      "id": "offer-nikoers-b11609c2",
+      "productId": "x-gpt-plus-150-150rmb",
+      "title": "GPT正规冲 plus 一个月 150 (正规冲整月质保 150RMB 下单后补差价找客服发送订单正规冲)",
       "price": 10,
       "stock": 762,
       "stockStatus": "in_stock",
@@ -84,12 +109,12 @@
       "tags": [
         "AI类会员"
       ],
-      "updatedAt": "2026-12-29T12:54:57.125Z"
+      "updatedAt": "2026-12-29T13:11:49.745Z"
     },
     {
-      "id": "offer-nikoers-0eed79e1",
-      "productId": "x-gpt-pro-100-5x",
-      "title": "GPT Pro 100刀 5x",
+      "id": "offer-nikoers-fac9c4b2",
+      "productId": "x-gpt-pro-100-5x-680rmb",
+      "title": "GPT Pro 100刀 5x (正规卡冲整月质保 680RMB,下单后找客服补差价发送订单 )",
       "price": 10,
       "stock": 26,
       "stockStatus": "in_stock",
@@ -98,12 +123,12 @@
       "tags": [
         "AI类会员"
       ],
-      "updatedAt": "2026-12-29T12:54:57.125Z"
+      "updatedAt": "2026-12-29T13:11:49.745Z"
     },
     {
-      "id": "offer-nikoers-ffce71f6",
-      "productId": "chatgpt-pro",
-      "title": "GPT Pro代充一个月 200$",
+      "id": "offer-nikoers-14c9916a",
+      "productId": "x-gpt-pro-200-1150rmb",
+      "title": "GPT Pro代充一个月 200$(正规冲整月质保 1150RMB 下单后补差价找客服发送订单正规卡冲)",
       "price": 10,
       "stock": 32,
       "stockStatus": "in_stock",
@@ -112,7 +137,7 @@
       "tags": [
         "AI类会员"
       ],
-      "updatedAt": "2026-12-29T12:54:57.125Z"
+      "updatedAt": "2026-12-29T13:11:49.745Z"
     },
     {
       "id": "offer-nikoers-00e91d5e",
@@ -127,7 +152,7 @@
         "邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:54:57.125Z"
+      "updatedAt": "2026-12-29T13:11:49.745Z"
     }
   ],
   "full": true
