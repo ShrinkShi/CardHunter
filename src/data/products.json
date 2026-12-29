@@ -944,5 +944,197 @@
       "会员"
     ],
     "isDemo": true
+  },
+  {
+    "id": "x-gpt-5x-pro",
+    "name": "GPT 5x pro",
+    "category": "ai-subscription",
+    "aliases": [
+      "GPT 5x pro",
+      "GPT 5x pro 【一卡一付】"
+    ],
+    "description": "ChatGPT Pro 5x — 官网 100 美金顶级订阅，解锁全部 Pro 专属功能与最新旗舰模型 Pro 5x 旗舰方案，官网 $100 订阅，菲区官方代充，正规资金、正规 VISA 卡代付、一卡一付。ChatGPT Pro 是 OpenAI 最高级别订阅方案，专为深度用户和专业场景设计，解锁全部最新旗舰模型及更",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gpt-20x-pro",
+    "name": "GPT 20x pro",
+    "category": "ai-subscription",
+    "aliases": [
+      "GPT 20x pro",
+      "GPT 20x pro 【一卡一付】"
+    ],
+    "description": "ChatGPT Pro 20x — 官网 200 美金顶级订阅，解锁全部 Pro 专属功能与最新旗舰模型 Pro 20x 旗舰方案，官网 $200 订阅，菲区官方代充，正规资金、正规 VISA 卡代付、一卡一付。ChatGPT Pro 是 OpenAI 最高级别订阅方案，专为深度用户和专业场景设计，解锁全部最新旗舰模型",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gpt-50x",
+    "name": "GPT 50x",
+    "category": "ai-subscription",
+    "aliases": [
+      "GPT 50x"
+    ],
+    "description": "gpt · 自动采集自 AC 卡网",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gemini-5x-ultra",
+    "name": "gemini 5x ultra",
+    "category": "ai-subscription",
+    "aliases": [
+      "gemini 5x ultra"
+    ],
+    "description": "Gemini · 自动采集自 AC 卡网",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gemini-20x-ultra",
+    "name": "gemini 20x ultra",
+    "category": "ai-subscription",
+    "aliases": [
+      "gemini 20x ultra"
+    ],
+    "description": "Gemini · 自动采集自 AC 卡网",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-f296b818",
+    "name": "币安买u教程",
+    "category": "other",
+    "aliases": [
+      "币安买u教程"
+    ],
+    "description": "买U教程 一、平台购买，下载币安app 安卓下载地址 https://www.binance.com/zh-TC/download 苹果下载地址（需国外ID） https://apps.apple.com/app/id1436799971 1、买u 下载app注册登录后，实名，进行c2c买币（买USDT），完成购买US",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-b50d2499",
+    "name": "接码服务",
+    "category": "other",
+    "aliases": [
+      "接码服务",
+      "【Codex 专用】接码服务"
+    ],
+    "description": "GPT Codex 接码 CDK 注意：使用 CDK 后，一小时服务有效期，接到码即算完成服务 风控严格后不是所有的号码都能接到，如发送后超过 3 分钟未收到 请及时刷新号码重新进行验证 CDK 使用地址： https://smssub.xyz",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-chatgpt-codex-cdk",
+    "name": "ChatGPT Codex 额度点 CDK",
+    "category": "ai-api",
+    "aliases": [
+      "ChatGPT Codex 额度点 CDK",
+      "【官方充值】ChatGPT Codex 额度点 CDK"
+    ],
+    "description": "需知： GPT FREE 账号无法购买额度 额度点充值， 卡付带账单(左下角头像->设置->账单) 会有各别黑号拒付，如遇到可重试，多次重试失败后，请更换账号充值 额度点即充即用，质保到账",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-team",
+    "name": "team 定制",
+    "category": "other",
+    "aliases": [
+      "team 定制",
+      "【官方充值】 team 定制"
+    ],
+    "description": "定制team，地区/席位价格不同，联系客服咨询下单",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-plus-cdk",
+    "name": "Grok Plus CDK",
+    "category": "ai-subscription",
+    "aliases": [
+      "Grok Plus CDK",
+      "【官方充值】Grok Plus CDK"
+    ],
+    "description": "正价代充，账号不可在宽限期， 会员不可以升级，不可覆盖，必须是无订阅的号，代充值，非成品号 会有各别黑号拒付，如遇到可重试，多次重试失败后，请更换账号充值 30 天质保掉订阅，封号不质保不售后 付款的时候注意加上网络手续费 否则不会自动回调",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-super-cdk",
+    "name": "Grok Super CDK",
+    "category": "ai-subscription",
+    "aliases": [
+      "Grok Super CDK",
+      "【官方充值】Grok Super CDK"
+    ],
+    "description": "正价代充，账号不可在宽限期， 会员不可以升级，不可覆盖，必须是无订阅的号，代充值，非成品号 会有各别黑号拒付，如遇到可重试，多次重试失败后，请更换账号充值 30 天质保掉订阅，封号不质保不售后 付款的时候注意加上网络手续费 否则不会自动回调",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-ultra-cdk",
+    "name": "Grok Ultra CDK",
+    "category": "ai-subscription",
+    "aliases": [
+      "Grok Ultra CDK",
+      "【官方充值】Grok Ultra CDK"
+    ],
+    "description": "正价代充，账号不可在宽限期， 会员不可以升级，不可覆盖，必须是无订阅的号，代充值，非成品号 会有各别黑号拒付，如遇到可重试，多次重试失败后，请更换账号充值 30 天质保掉订阅，封号不质保不售后 付款的时候注意加上网络手续费 否则不会自动回调",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gemini-cdk",
+    "name": "Gemini 卡冲 CDK",
+    "category": "ai-subscription",
+    "aliases": [
+      "Gemini 卡冲 CDK",
+      "【官方充值】Gemini  卡冲 CDK"
+    ],
+    "description": "📢下单前请务必了解以下商品详情，下单后即默认已了解并同意详情内容 Gemini 官方卡充 CDK，充自己的谷歌账号。 会员不可升级不可覆盖，到期可续，质保掉订阅不质保封号, 掉订阅按剩余天数退款 。不保证可以使用Antigravity，Antigravity是看号资格。 发货方式：下单后发兑换网站和卡密， 自助充值(",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-claude-kyc",
+    "name": "CLaude普号,已过KYC",
+    "category": "ai-subscription",
+    "aliases": [
+      "CLaude普号,已过KYC",
+      "CLaude普号，已过KYC，（无订阅，微软邮箱）下单后联系首页上方客服QQ交付"
+    ],
+    "description": "CLaude普号，已过KYC，（无订阅，微软邮箱）下单后联系首页上方客服QQ交付，或等后台提交订单交付~！因每人登录环境网络环境不一样，只质保首登！介意勿拍！",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
   }
 ]

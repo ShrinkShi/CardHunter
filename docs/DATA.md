@@ -141,6 +141,18 @@ CardHunter 的数据集是仓库内的 JSON 文件（`src/data/`），不需要�
 
 演示数据由 `scripts/seed-demo-data.mjs` 生成（固定随机种子 `20261229`，重复运行结果一致）。直接编辑 JSON 后不需要重新生成；只有想恢复初始演示数据时才运行该脚本。
 
+## 采集器（推荐）
+
+`scripts/collect/dujiao.ts` 可以采集独角数卡新版前台的公开商品接口，自动完成字段映射、标准商品匹配与自定义商品生成，输出 feed JSON 到 `data/feeds/<id>.json`：
+
+```bash
+npm run collect:all                                        # 采集 config/collector-sources.json 中启用的来源
+npm run import:feed -- data/feeds/ac-card.json             # 导入（逐个 feed）
+npm run data:validate && npm test
+```
+
+字段映射、品类推断、标准商品匹配、幂等性与合规注意见 [COLLECTORS.md](COLLECTORS.md)。当前已采集的店铺：AC 卡网（`ac-card`）、MFTT 小铺（`mfttai`）、Kapay 专业 AI 订阅（`kapay`）。
+
 ## 接入真实卡网
 
 ### 方式一：直接编辑 JSON
@@ -219,7 +231,7 @@ npm run data:validate && npm test
 
 ### 采集器约定
 
-采集器只需要输出上面结构的 feed JSON，导入、校验、展示由 CardHunter 负责。采集时请注意：
+采集器只需要输出上面结构的 feed JSON，导入、校验、展示由 CardHunter 负责（现成的独角数卡适配器见 [COLLECTORS.md](COLLECTORS.md)）。采集时请注意：
 
 - 遵守目标站点的服务条款与 `robots.txt`，控制请求频率；
 - 不要抓取需要登录、付费或验证码才能看到的内容；

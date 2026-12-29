@@ -72,3 +72,25 @@ export function freshnessLabel(iso: string, now = Date.now()): string {
   if (days < 30) return `${days} 天前更新`;
   return `${formatDate(iso)} 更新`;
 }
+
+/** 解析 ISO 时间为毫秒时间戳；非法值返回 0。 */
+export function timeValue(iso: string | null | undefined): number {
+  if (!iso) return 0;
+  const time = Date.parse(iso);
+  return Number.isNaN(time) ? 0 : time;
+}
+
+/** 返回时间最晚的 ISO 字符串（按真实时间比较，兼容不同时区偏移与 Z 结尾）。 */
+export function latestIso(values: Array<string | null | undefined>): string {
+  let latest = "";
+  let latestTime = Number.NEGATIVE_INFINITY;
+  for (const value of values) {
+    if (!value) continue;
+    const time = timeValue(value);
+    if (time > latestTime) {
+      latestTime = time;
+      latest = value;
+    }
+  }
+  return latest;
+}

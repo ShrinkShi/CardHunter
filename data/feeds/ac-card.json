@@ -1,0 +1,181 @@
+{
+  "shop": {
+    "id": "ac-card",
+    "name": "AC 卡网",
+    "domain": "ac-card.org",
+    "url": "https://ac-card.org",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "ai-subscription"
+    ],
+    "description": "AC 卡网：独角数卡发卡站，商品信息通过公开商品接口自动采集（9 个在售商品）。",
+    "tags": [
+      "自动采集",
+      "独角数卡"
+    ],
+    "deliveryTypes": [
+      "account",
+      "auto",
+      "recharge",
+      "manual"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T10:05:00.184Z"
+  },
+  "products": [
+    {
+      "id": "x-f296b818",
+      "name": "币安买u教程",
+      "category": "other",
+      "aliases": [
+        "币安买u教程"
+      ],
+      "description": "买U教程 一、平台购买，下载币安app 安卓下载地址 https://www.binance.com/zh-TC/download 苹果下载地址（需国外ID） https://apps.apple.com/app/id1436799971 1、买u 下载app注册登录后，实名，进行c2c买币（买USDT），完成购买US",
+      "tags": [
+        "自动采集"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-ac-card-7c006c26",
+      "productId": "chatgpt-plus",
+      "title": "GPT PLUS 一个月 成品号",
+      "price": 90,
+      "stock": 72,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://ac-card.org/products/GPT",
+      "tags": [
+        "gpt",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:05:00.184Z"
+    },
+    {
+      "id": "offer-ac-card-d2669a1e",
+      "productId": "chatgpt-plus",
+      "title": "GPT PLUS 一个月",
+      "price": 125,
+      "stock": 66,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://ac-card.org/products/gpt",
+      "tags": [
+        "gpt",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:05:00.184Z"
+    },
+    {
+      "id": "offer-ac-card-3642aab2",
+      "productId": "x-gpt-5x-pro",
+      "title": "GPT 5x pro",
+      "price": 650,
+      "stock": 18,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://ac-card.org/products/5x%20pro",
+      "tags": [
+        "gpt",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:05:00.184Z"
+    },
+    {
+      "id": "offer-ac-card-c339f20c",
+      "productId": "x-gpt-20x-pro",
+      "title": "GPT 20x pro",
+      "price": 1080,
+      "stock": 8,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://ac-card.org/products/pro",
+      "tags": [
+        "gpt",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:05:00.184Z"
+    },
+    {
+      "id": "offer-ac-card-24cdecc3",
+      "productId": "x-gpt-50x",
+      "title": "GPT 50x",
+      "price": 3150,
+      "stock": 8,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://ac-card.org/products/%E6%88%90%E5%93%81%E5%8F%B7",
+      "tags": [
+        "gpt",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:05:00.184Z"
+    },
+    {
+      "id": "offer-ac-card-73c339dd",
+      "productId": "gemini-advanced",
+      "title": "Gemini pro 1个月会员充值",
+      "price": 138,
+      "stock": 40,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://ac-card.org/products/Gemini",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:05:00.184Z"
+    },
+    {
+      "id": "offer-ac-card-21ef62fc",
+      "productId": "x-gemini-5x-ultra",
+      "title": "gemini 5x ultra",
+      "price": 750,
+      "stock": 9,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://ac-card.org/products/gemini%205x",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:05:00.184Z"
+    },
+    {
+      "id": "offer-ac-card-a1d91d16",
+      "productId": "x-gemini-20x-ultra",
+      "title": "gemini 20x ultra",
+      "price": 1250,
+      "stock": 10,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://ac-card.org/products/gemini%2020x",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:05:00.184Z"
+    },
+    {
+      "id": "offer-ac-card-31273a83",
+      "productId": "x-f296b818",
+      "title": "币安买u教程",
+      "price": 99999,
+      "stock": 100000,
+      "stockStatus": "in_stock",
+      "delivery": "manual",
+      "url": "https://ac-card.org/products/%E5%B8%81%E5%AE%89",
+      "tags": [
+        "gpt",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:05:00.184Z"
+    }
+  ]
+}

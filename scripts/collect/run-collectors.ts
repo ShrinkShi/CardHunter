@@ -36,7 +36,7 @@ async function main(): Promise<void> {
       }
       succeeded += 1;
       console.log(
-        `✓ ${source.name}（${source.id}）：报价 ${stats.offers} 条（有货 ${stats.inStockOffers} / 缺货 ${stats.outOfStockOffers} / 未知 ${stats.unknownStockOffers}），新商品 ${stats.newProducts} 个` +
+        `✓ ${source.name}（${source.id}）：报价 ${stats.offers} 条（有货 ${stats.inStockOffers} / 缺货 ${stats.outOfStockOffers} / 未知 ${stats.unknownStockOffers}），商品条目 ${stats.productEntries} 个` +
           (dryRun ? "（dry-run）" : ` → data/feeds/${source.id}.json`),
       );
     } catch (error) {

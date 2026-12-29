@@ -240,6 +240,12 @@ export function mapDujiaoProducts(
 ): { products: FeedProduct[]; offers: FeedOffer[] } {
   const { shopId, shopName, baseUrl, nowIso, ctx } = params;
   const newProducts: FeedProduct[] = [];
+  const emittedProductIds = new Set<string>();
+  const pushProduct = (product: FeedProduct) => {
+    if (emittedProductIds.has(product.id)) return;
+    emittedProductIds.add(product.id);
+    newProducts.push(product);
+  };
   const offers: FeedOffer[] = [];
   const customIdByTitle = new Map<string, string>();
 
@@ -277,21 +283,28 @@ export function mapDujiaoProducts(
         const baseTitle = cleanTitle(rawTitle) || title;
         const key = baseTitle.toLowerCase();
         const knownId = customIdByTitle.get(key) ?? ctx.existingProductNames.get(key);
+        // 只用标题推断品类：店铺自定义分类名（如 "gpt"）容易把无关商品带偏
+        const inferred = inferCategory(rawTitle);
+        const targetCategory = ctx.categoryIds.has(inferred) ? inferred : "other";
+        const productEntry: FeedProduct = {
+          id: "",
+          name: baseTitle,
+          category: targetCategory,
+          aliases: [...new Set([baseTitle, rawTitle.trim()].filter(Boolean))].slice(0, 4),
+          description: productDescription || `${categoryName || "数字商品"} · 自动采集自 ${shopName}`,
+          tags: ["自动采集"],
+        };
         if (knownId) {
           productId = knownId;
+          // 已存在的自定义商品：品类与推断不一致时，随 feed 一并更新
+          const currentCategory = ctx.productCategoryById.get(knownId);
+          if (currentCategory && currentCategory !== targetCategory) {
+            pushProduct({ ...productEntry, id: knownId });
+          }
         } else {
           productId = makeCustomProductId(baseTitle, ctx.existingProductIds);
           customIdByTitle.set(key, productId);
-          const inferred = inferCategory(`${rawTitle} ${categoryName}`);
-          newProducts.push({
-            id: productId,
-            name: baseTitle,
-            category: ctx.categoryIds.has(inferred) ? inferred : "other",
-            aliases: [...new Set([baseTitle, rawTitle.trim()].filter(Boolean))].slice(0, 4),
-            description:
-              productDescription || `${categoryName || "数字商品"} · 自动采集自 ${shopName}`,
-            tags: ["自动采集"],
-          });
+          pushProduct({ ...productEntry, id: productId });
         }
       }
 
@@ -353,7 +366,8 @@ export async function fetchDujiaoProducts(
 export interface CollectStats {
   rawProducts: number;
   offers: number;
-  newProducts: number;
+  /** feed.products 的条目数（新建的自定义商品 + 需要更新品类的已有自定义商品）。 */
+  productEntries: number;
   inStockOffers: number;
   outOfStockOffers: number;
   unknownStockOffers: number;
@@ -412,7 +426,7 @@ export async function collectDujiao(
   const stats: CollectStats = {
     rawProducts: rawProducts.length,
     offers: mapped.offers.length,
-    newProducts: mapped.products.length,
+    productEntries: mapped.products.length,
     inStockOffers: mapped.offers.filter((offer) => offer.stockStatus === "in_stock" || offer.stockStatus === "low_stock").length,
     outOfStockOffers: mapped.offers.filter((offer) => offer.stockStatus === "out_of_stock").length,
     unknownStockOffers: mapped.offers.filter((offer) => offer.stockStatus === "unknown").length,
@@ -480,7 +494,7 @@ async function main(): Promise<void> {
   const { feed, stats } = await collectDujiao(source, ctx);
   const summary =
     `「${source.name}」(${source.baseUrl})：原始商品 ${stats.rawProducts} 个 → 报价 ${stats.offers} 条` +
-    `（有货 ${stats.inStockOffers} / 缺货 ${stats.outOfStockOffers} / 未知 ${stats.unknownStockOffers}），新商品 ${stats.newProducts} 个`;
+    `（有货 ${stats.inStockOffers} / 缺货 ${stats.outOfStockOffers} / 未知 ${stats.unknownStockOffers}），商品条目 ${stats.productEntries} 个`;
 
   if (dryRun) {
     console.log(`（dry-run）${summary}`);

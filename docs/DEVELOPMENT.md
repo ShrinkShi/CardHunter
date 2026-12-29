@@ -34,6 +34,8 @@ npm run start        # 默认 3000 端口，可用 -- -p 3100 指定
 | `npm run data:validate` | 数据集校验（失败时非零退出） |
 | `npm run data:stats` | 数据集统计 |
 | `npm run import:feed -- <feed.json> [--dry-run]` | 导入外部 Feed |
+| `npm run collect:all` | 采集 registry 中启用的独角数卡来源，输出 `data/feeds/<id>.json` |
+| `npm run collect:dujiao -- --source <id>` | 采集单个来源（或 `--url <baseUrl> --id <id> --name <名称>`） |
 | `npm run smoke:ui` | 浏览器交互冒烟测试（需先启动服务） |
 | `node scripts/seed-demo-data.mjs` | 重新生成演示数据 |
 
@@ -41,11 +43,15 @@ npm run start        # 默认 3000 端口，可用 -- -p 3100 指定
 
 ## 测试
 
-### 单元测试（33 个）
+### 单元测试（63 个）
 
-- `tests/text.test.ts`：归一化、分词（中文 bigram / 英文单词 / 单字）、带位置分词；
-- `tests/search.test.ts`：精确命中、中文别名、别名扩展、防误召回、意图词、无结果、浏览模式、聚合与最低价口径、筛选、排序、分页、分面、店铺检索、`type` 过滤、确定性、价格区间容错、`suggest`；
-- `tests/data.test.ts`：ID 唯一、引用完整、字段合法、演示边界、别名配置、`summarizePrices`、统计一致性、URL 状态解析与构建往返。
+- `tests/text.test.ts`（4）：归一化、分词（中文 bigram / 英文单词 / 单字）、带位置分词；
+- `tests/engine.test.ts`（19）：基于夹具数据集 `tests/fixtures/dataset.ts` 的引擎行为 —— 精确命中、有货最低价口径、仅看有货、中文别名与意图词、防误召回、无有货兜底、筛选、排序、分页、分面、店铺检索、`type` 过滤、浏览模式、无结果、价格区间容错、确定性、`suggest`、多实例隔离；
+- `tests/search.test.ts`（17）：默认引擎 + 仓库数据集的行为；其中 15 个依赖演示数据具体内容的断言，在数据集不是纯演示（`meta.demo=false`）时自动跳过；
+- `tests/data.test.ts`（12）：ID 唯一、引用完整、字段合法、演示边界、别名配置、`summarizePrices`、统计一致性、URL 状态解析与构建往返；
+- `tests/collector.test.ts`（11）：`cleanTitle` / `inferCategory` / `inferDelivery` / `matchStandardProduct`、库存解析、`mapDujiaoProducts`（标准商品匹配、多 SKU、自定义商品、幂等 id）、`collectDujiao`（注入假 fetch，不访问网络）。
+
+> 接入真实卡网后，`npm test` 会自动跳过依赖演示数据内容的断言（`meta.demo=false` 时），引擎行为的回归由夹具测试保证。
 
 ### 浏览器冒烟（20 项）
 
@@ -68,8 +74,23 @@ SMOKE_BASE_URL=http://127.0.0.1:3000 CHROME_PATH="C:/Program Files/Google/Chrome
 | --- | --- |
 | `text.ts` | `normalizeText`（NFKC、小写、标点转空格）、`tokenize`（中文 bigram + 英文数字词）、`tokenizeWithSpans`（带位置，用于识别意图片段） |
 | `types.ts` | `SearchRequest`、`SearchResult`、`ProductHit`、`ShopHit`、`SearchFacets` 等类型 |
-| `engine.ts` | 索引构建、BM25 打分、过滤、聚合、分面、排序、分页、`suggest` |
+| `engine.ts` | 索引构建、BM25 打分、过滤、聚合、分面、排序、分页、`suggest`；导出 `createSearchEngine(dataset)` 工厂与默认引擎单例（`search` / `suggest` / `getDefaultEngine`） |
 | `params.ts` | URL 状态 `SearchState` 的解析 / 校验 / 构建（`parseSearchState`、`toSearchRequest`、`buildSearchParams`、`buildSearchHref`） |
+
+### 引擎工厂
+
+```ts
+import { createSearchEngine, search, suggest } from "@/lib/search/engine";
+
+// 默认引擎：使用 src/data 数据集，首次调用时惰性构建索引（进程内单例）
+const result = search({ q: "ChatGPT Plus" });
+
+// 任意数据集：测试 / 多数据集场景
+const engine = createSearchEngine(customDataset);
+engine.search({ q: "..." });
+```
+
+引擎内部不读取模块级全局数据：`createSearchEngine(data)` 把索引与辅助函数都收在闭包里。`tests/engine.test.ts` 使用 `tests/fixtures/dataset.ts` 夹具，因此采集 / 导入真实数据不会让引擎行为测试失效。
 
 ### 索引
 
@@ -132,6 +153,10 @@ score_doc = BM25(expanded query terms) × (0.4 + 0.6 × coverage)
 - 主题初始化：`layout.tsx` 中的内联脚本在首屏渲染前读取 `localStorage['cardhunter-theme']` 或系统偏好，写入 `html[data-theme]`；`ThemeToggle` 不依赖 React 状态，图标由 CSS `dark:` 切换，避免水合不一致；
 - 时间统一用 `src/lib/format.ts` 按 `Asia/Shanghai` 格式化为绝对时间（`formatShortDate` 等），避免服务端 / 客户端相对时间不一致。
 
+## 采集器
+
+采集器（独角数卡公开商品接口）位于 `scripts/collect/`，来源登记在 `config/collector-sources.json`，输出 feed 到 `data/feeds/<id>.json`，再用 `npm run import:feed` 导入。详细说明（字段映射、品类推断、标准商品匹配、幂等与合规）见 [COLLECTORS.md](COLLECTORS.md)。
+
 ## 新增页面 / 组件
 
 1. 服务端页面放在 `src/app/<route>/page.tsx`，需要交互的部分拆成 `"use client"` 组件放在 `src/components/`；
@@ -148,3 +173,5 @@ score_doc = BM25(expanded query terms) × (0.4 + 0.6 × coverage)
 | 导入后页面没变化 | 重新 `npm run build`（生产模式）或重启 `npm run dev`；数据集在模块加载时被读取 |
 | `smoke:ui` 找不到浏览器 | 设置 `CHROME_PATH` 指向 Chrome / Edge 可执行文件 |
 | 端口被占用 | `npm run start -- -p 3100`，并设置 `SMOKE_BASE_URL` |
+| 采集返回 403 / 404 / HTML | 确认该店是独角数卡新版前台且 `/api/v1/public/products` 返回 JSON；必要时在 registry 里先 `enabled: false` 或更换来源 |
+| 采集后页面没变化 | 需要先 `import:feed`，再重新 `npm run build`（生产模式）或重启 `npm run dev` |

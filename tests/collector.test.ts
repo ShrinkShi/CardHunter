@@ -67,6 +67,10 @@ test("cleanTitle：去标签、去联系方式括号、去 emoji", () => {
   );
   assert.equal(cleanTitle("  【现货】  Netflix   会员  "), "Netflix 会员");
   assert.equal(cleanTitle(""), "");
+  // 尾部联系从句、尾部标签、账号说明括号
+  assert.equal(cleanTitle("CLaude普号,已过KYC,(无订阅,微软邮箱)下单后联系首页上方客服QQ交付"), "CLaude普号,已过KYC");
+  assert.equal(cleanTitle("GPT 5x pro 【一卡一付】"), "GPT 5x pro");
+  assert.equal(cleanTitle("GPT Plus 20美金💲纯手工代充 人工交付（有问题联系首页上方客服QQ）"), "GPT Plus 20美金纯手工代充 人工交付");
 });
 
 test("stripHtml：去标签与常见实体", () => {
@@ -311,7 +315,7 @@ test("collectDujiao：生成店铺元信息与统计", async () => {
 
   assert.equal(stats.rawProducts, 4);
   assert.equal(stats.offers, 4);
-  assert.equal(stats.newProducts, 1);
+  assert.equal(stats.productEntries, 1);
   assert.equal(stats.inStockOffers, 3);
   assert.equal(stats.outOfStockOffers, 1);
   assert.equal(stats.unknownStockOffers, 0);

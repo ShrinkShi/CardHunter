@@ -20,15 +20,25 @@ function stripLeadingTags(text: string): string {
   return out;
 }
 
-/** 清洗原站标题：去标签、去联系方式/促销括号、去 emoji、压缩空白。 */
+/** 清洗原站标题：去标签、去联系方式/促销括号、去尾部联系从句与标签、去 emoji、压缩空白。 */
 export function cleanTitle(input: string): string {
   let text = String(input ?? "").normalize("NFKC").replace(/\s+/g, " ").trim();
   text = stripLeadingTags(text);
-  // 去掉括号里的联系方式 / 开票 / 下单须知等营销与说明
-  text = text.replace(/[（(][^（）()]{0,60}(?:联系|客服|QQ|qq|微信|VX|vx|开票|备注|下单前|必看|自动发货|秒发)[^（）()]{0,60}[）)]/gu, " ");
+  // 去掉括号里的联系方式 / 开票 / 下单须知 / 账号说明等营销与说明
+  text = text.replace(
+    /[（(][^（）()]{0,60}(?:联系|客服|QQ|qq|微信|VX|vx|开票|备注|下单前|下单后|必看|自动发货|秒发|无订阅|微软邮箱|邮箱)[^（）()]{0,60}[）)]/gu,
+    " ",
+  );
+  // 去掉尾部的联系方式从句（如"下单后联系首页上方客服QQ交付"）
+  text = text.replace(
+    /(?:[，,、\s]+)?(?:下单后|下单前|购买前|有问题|如需|请)?\s*(?:联系|咨询)\s*[^，,。]{0,30}(?:客服|店主|站长|QQ|qq|微信)[^，,。]{0,30}.*$/u,
+    "",
+  );
+  // 去掉尾部的【标签】（如"【一卡一付】"）
+  text = text.replace(/\s*【[^】]{0,16}】\s*$/gu, "");
   // emoji 与变体选择符
   text = text.replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}]/gu, "");
-  text = text.replace(/\s+/g, " ").replace(/^[·\-—|/]+|[·\-—|/]+$/g, "").trim();
+  text = text.replace(/\s+/g, " ").replace(/^[·\-—|/,]+|[·\-—|/,]+$/g, "").trim();
   return text.slice(0, 80);
 }
 

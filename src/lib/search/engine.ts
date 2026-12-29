@@ -10,6 +10,7 @@
  * 排序目标：让"用户真正想找的商品"排在最前，同时缺货、过期、低质报价不会因为低价被推到最前。
  */
 import { dataset } from "@/lib/data";
+import { latestIso, timeValue } from "@/lib/format";
 import { DELIVERY_SHORT_LABELS, PLATFORM_LABELS } from "@/lib/labels";
 import type { Category, Dataset, DeliveryType, Offer, Product, Shop } from "@/lib/types";
 import { normalizeText, tokenize, tokenizeWithSpans } from "./text";
@@ -467,7 +468,7 @@ function buildProductHits(scored: ScoredOffer[]): ProductHit[] {
       return (
         stockRank(a.offer) - stockRank(b.offer) ||
         a.offer.price - b.offer.price ||
-        b.offer.updatedAt.localeCompare(a.offer.updatedAt)
+        timeValue(b.offer.updatedAt) - timeValue(a.offer.updatedAt)
       );
     });
 
@@ -482,7 +483,7 @@ function buildProductHits(scored: ScoredOffer[]): ProductHit[] {
       shopCount: new Set(rawOffers.map((o) => o.shopId)).size,
       inStockCount: inStockOffers.length,
       offers: sortedOffers.slice(0, 3),
-      updatedAt: rawOffers.reduce((latest, o) => (o.updatedAt > latest ? o.updatedAt : latest), ""),
+      updatedAt: latestIso(rawOffers.map((o) => o.updatedAt)),
       matchedShopIds: [...new Set(rawOffers.map((o) => o.shopId))],
     });
   }
@@ -508,14 +509,14 @@ function sortProductHits(hits: ProductHit[], sort: SearchSort): ProductHit[] {
       sorted.sort((a, b) => b.offerCount - a.offerCount || b.score - a.score);
       break;
     case "updated":
-      sorted.sort((a, b) => b.updatedAt.localeCompare(a.updatedAt) || b.score - a.score);
+      sorted.sort((a, b) => timeValue(b.updatedAt) - timeValue(a.updatedAt) || b.score - a.score);
       break;
     default:
       sorted.sort(
         (a, b) =>
           b.score - a.score ||
           b.inStockCount - a.inStockCount ||
-          b.updatedAt.localeCompare(a.updatedAt) ||
+          timeValue(b.updatedAt) - timeValue(a.updatedAt) ||
           (a.minPrice ?? Number.POSITIVE_INFINITY) - (b.minPrice ?? Number.POSITIVE_INFINITY),
       );
   }
@@ -541,7 +542,7 @@ function sortShopHits(hits: ShopHit[], sort: SearchSort): ShopHit[] {
       sorted.sort((a, b) => b.offerCount - a.offerCount || b.score - a.score);
       break;
     case "updated":
-      sorted.sort((a, b) => b.shop.lastCheckedAt.localeCompare(a.shop.lastCheckedAt) || b.score - a.score);
+      sorted.sort((a, b) => timeValue(b.shop.lastCheckedAt) - timeValue(a.shop.lastCheckedAt) || b.score - a.score);
       break;
     default:
       sorted.sort(

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getDatasetStats } from "@/lib/data";
-import { formatPrice } from "@/lib/format";
+import { getDatasetStats, shops } from "@/lib/data";
+import { formatDateTime, formatPrice } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "使用指南",
@@ -126,10 +126,15 @@ export default function GuidePage() {
 
             <h2 id="data">数据来源与接入真实卡网</h2>
             <p>
-              当前仓库内置的是<strong>演示数据集</strong>（{stats.shopCount} 家虚构卡网、{stats.productCount} 款商品、
-              {stats.offerCount} 条报价，有货报价 {stats.inStockOfferCount} 条，有货最低价从 {formatPrice(
+              当前数据集共 {stats.shopCount} 家卡网、{stats.productCount} 款商品、{stats.offerCount} 条报价（有货{" "}
+              {stats.inStockOfferCount} 条，有货最低价从 {formatPrice(
                 stats.categories.reduce<number | null>((min, item) => (item.minPrice !== null && (min === null || item.minPrice < min) ? item.minPrice : min), null),
-              )} 起）。所有演示记录都带 <code>isDemo: true</code>，店铺域名使用 RFC 2606 保留的 <code>.example</code> 后缀，不指向任何真实站点。
+              )} 起）。其中{" "}
+              <strong>{shops.filter((shop) => !shop.isDemo).length} 家卡网</strong>
+              （{shops.filter((shop) => !shop.isDemo).map((shop) => shop.name).join("、")}）通过独角数卡公开商品接口采集，
+              采集时间 {formatDateTime(stats.lastUpdatedAt)}（北京时间），价格与库存为采集时刻的快照；
+              另有 {shops.filter((shop) => shop.isDemo).length} 家演示卡网（虚构名称、<code>.example</code> 域名、记录带{" "}
+              <code>isDemo: true</code>）。两类记录在界面上分别带有「演示数据」标记，可以共存。
             </p>
             <h3>数据文件</h3>
             <ul>
@@ -143,6 +148,11 @@ export default function GuidePage() {
             <h3>接入方式</h3>
             <ol>
               <li>
+                <strong>独角数卡采集器</strong>：在 <code>config/collector-sources.json</code> 登记店铺（id、名称、baseUrl），运行
+                <code>npm run collect:all</code> 采集公开商品接口，再用 <code>npm run import:feed -- data/feeds/&lt;id&gt;.json</code> 导入。
+                采集器会自动匹配标准商品、为无法匹配的商品生成自定义条目、推断品类与交付方式。
+              </li>
+              <li>
                 <strong>手工维护</strong>：按上述结构直接编辑 JSON，然后运行 <code>npm run data:validate</code> 与
                 <code>npm test</code>。把记录里的 <code>isDemo</code> 去掉或设为 <code>false</code>，并填写真实的域名与商品链接，页面就会显示「去原站」按钮。
               </li>
@@ -152,8 +162,8 @@ export default function GuidePage() {
                 导入脚本会校验品类、价格、库存与链接，按 id 或「店铺 + 商品 + 标题」去重更新，并把导入记录标记为非演示数据。
               </li>
               <li>
-                <strong>自建采集器</strong>：采集器只需输出同样结构的 feed JSON，再交给导入脚本即可；采集时请遵守目标站点条款与
-                robots 规则，控制频率，不要抓取需要登录或付费才能看到的内容。
+                <strong>其他发卡网系统</strong>：参考 <code>scripts/collect/dujiao.ts</code> 输出同样结构的 feed JSON，再交给导入脚本；
+                采集时请遵守目标站点条款与 robots 规则，控制频率，不要抓取需要登录或付费才能看到的内容。
               </li>
             </ol>
             <p>

@@ -48,10 +48,19 @@ CardHunter/
 │  ├─ validate-data.ts             # 数据校验
 │  ├─ data-stats.ts                # 数据统计
 │  ├─ import-feed.ts               # Feed 导入
-│  └─ smoke-ui.mjs                 # 浏览器交互冒烟测试（playwright-core + 本机 Chrome）
+│  ├─ smoke-ui.mjs                 # 浏览器交互冒烟测试（playwright-core + 本机 Chrome）
+│  └─ collect/
+│     ├─ taxonomy.ts               # 标题清洗、品类推断、交付方式推断、标准商品匹配规则
+│     ├─ dujiao.ts                 # 独角数卡公开商品接口采集器（映射 + CLI）
+│     └─ run-collectors.ts         # 依次运行 registry 中启用的来源
+├─ config/collector-sources.json   # 采集来源登记表（id / name / baseUrl / platform / enabled）
+├─ data/feeds/                     # 采集器输出的 feed JSON（data/feeds/<id>.json）
 ├─ tests/
+│  ├─ fixtures/dataset.ts          # 引擎测试夹具数据集
 │  ├─ text.test.ts / search.test.ts / data.test.ts
-├─ docs/                           # 本文档等
+│  ├─ engine.test.ts               # 基于夹具的引擎行为测试
+│  └─ collector.test.ts            # 采集器规则与映射测试
+├─ docs/                           # 本文档、DEVELOPMENT、DATA、COLLECTORS、API
 ├─ assets/screenshots/             # README 截图
 ├─ .dev-records/                   # 开发过程记录
 ├─ package.json / tsconfig.json / next.config.ts / postcss.config.mjs / eslint.config.mjs
@@ -60,6 +69,11 @@ CardHunter/
 ## 数据流
 
 ```text
+config/collector-sources.json ──► scripts/collect/dujiao.ts（公开商品接口）
+                                        │  feed：shop + products + offers
+                                        ▼
+                              data/feeds/<id>.json ──► npm run import:feed ──┐
+                                                                             ▼
 src/data/*.json
    │  import（构建期打包 / 运行期读取）
    ▼
@@ -101,4 +115,5 @@ setResult / setProducts / setShops → 重新渲染结果、分面、计数
 | `src/app/**/page.tsx`（服务端） | 读取数据集、调用 `search()`、组装 metadata、渲染静态结构 | 使用浏览器 API |
 | `src/components/*`（客户端） | 交互、fetch `/api/*`、读写 `localStorage`、操作 URL | 从 `@/lib/data` 导入（会把整个数据集打进客户端包） |
 | `src/lib/search/*` | 纯函数式检索与 URL 状态处理 | 访问 DOM / 网络 |
-| `scripts/*` | 读写 `src/data/*.json`、启动浏览器冒烟 | 在运行时被页面引用 |
+| `scripts/*` | 读写 `src/data/*.json`、抓取公开接口（采集器）、启动浏览器冒烟 | 在运行时被页面引用 |
+| `scripts/collect/*` | 抓取公开商品接口并映射为 feed；只使用 `taxonomy.ts` 的纯函数与注入的 `fetch` | 写入 `src/data`（必须经过 `import:feed`） |

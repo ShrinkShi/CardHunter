@@ -16,7 +16,7 @@ import { ProductCard } from "@/components/ProductCard";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ShopCard } from "@/components/ShopCard";
 import { aliases, getDatasetStats, getHotProductSummaries, getShopSummary, shops } from "@/lib/data";
-import { formatPrice } from "@/lib/format";
+import { formatPrice, formatShortDate } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "CardHunter | 卡网搜索引擎 — 搜商品，也搜卡网",
@@ -158,7 +158,12 @@ export default function HomePage() {
               <p className="mt-4 text-xs text-amber">
                 演示数据集：店铺为虚构名称，域名使用 .example 后缀，价格与库存不代表任何真实卡网。
               </p>
-            ) : null}
+            ) : (
+              <p className="mt-4 text-xs text-faint">
+                数据快照：{shops.filter((shop) => !shop.isDemo).length} 家卡网经公开商品接口采集，最近更新{" "}
+                {formatShortDate(stats.lastUpdatedAt)}（北京时间）；价格与库存可能已变化，请以原站为准。
+              </p>
+            )}
           </div>
         </div>
       </section>

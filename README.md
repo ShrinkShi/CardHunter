@@ -15,12 +15,12 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?logo=tailwindcss&logoColor=white)
 ![Node](https://img.shields.io/badge/Node-%E2%89%A520.9-339933?logo=nodedotjs&logoColor=white)
-![Data](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE-%E6%BC%94%E7%A4%BA%E9%9B%86-orange)
+![Data](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE-%E6%BC%94%E7%A4%BA%2B%E9%87%87%E9%9B%86-orange)
 
 </div>
 
-> **演示数据声明**
-> 仓库内置的是演示数据集：12 家虚构卡网、51 款标准商品、167 条报价。店铺域名统一使用 RFC 2606 保留的 `.example` 后缀，不指向任何真实站点，价格与库存不代表任何真实卡网。接入真实数据的方法见 [docs/DATA.md](docs/DATA.md)。
+> **数据说明**
+> 当前数据集 = **3 家真实卡网**（AC 卡网、MFTT 小铺、Kapay 专业 AI 订阅，经独角数卡公开商品接口采集）+ **12 家演示卡网**（虚构名称、`.example` 保留域名、`isDemo: true`）。共 15 家卡网、65 款商品、225 条报价（190 条有货）。采集数据是采集时刻的快照，价格与库存可能已变化，请以原站为准。采集与接入方法见 [docs/COLLECTORS.md](docs/COLLECTORS.md) 与 [docs/DATA.md](docs/DATA.md)。
 
 ---
 
@@ -55,7 +55,8 @@ CardHunter 想解决的是「**我想买某个东西，哪家卡网在卖、多�
 | 使用指南 | 搜索原理、数据接入方式、风险边界的可读说明（`/guide`） |
 | 检索 API | `/api/search`、`/api/suggest`、`/api/overview`，见 [docs/API.md](docs/API.md) |
 | 数据工具 | 数据校验、统计、演示数据生成器、Feed 导入脚本（`npm run data:validate` 等） |
-| 测试 | 33 个 Node 单元测试（分词 / 排序 / 筛选 / 分面 / 数据完整性）+ 20 项浏览器交互冒烟检查 |
+| 采集器 | 独角数卡公开商品接口采集器（`npm run collect:all`）：自动匹配标准商品、为无法匹配的商品生成自定义条目、推断品类与交付方式，输出 feed JSON 后导入 |
+| 测试 | 63 个 Node 单元测试（分词 / 排序 / 筛选 / 分面 / 数据完整性 / 采集器映射）+ 20 项浏览器交互冒烟检查 |
 | 其他 | 深色模式、响应式布局、SEO（metadata / sitemap / robots / JSON-LD）、无障碍标签 |
 
 ## 技术栈
@@ -115,16 +116,17 @@ npm run start
 
 | 文件 | 内容 |
 | --- | --- |
-| `categories.json` | 10 个品类（AI 订阅、AI API、影音、软件、网盘、网络、游戏、账号、学习、设计） |
-| `shops.json` | 12 家演示卡网（名称、域名、系统类型、状态、品类、交付方式、风险提示等） |
-| `products.json` | 51 款标准商品（名称、品类、品牌、别名、描述、标签） |
-| `offers.json` | 167 条报价（商品 × 卡网、原站标题、价格、库存、交付方式、链接、更新时间） |
+| `categories.json` | 11 个品类（AI 订阅、AI API、影音、软件、网盘、网络、游戏、账号、学习、设计、其他） |
+| `shops.json` | 15 家卡网（12 家演示 + 3 家公开接口采集：AC 卡网、MFTT 小铺、Kapay 专业 AI 订阅） |
+| `products.json` | 65 款标准商品（51 款标准 + 14 款采集时自动生成的商品） |
+| `offers.json` | 225 条报价（167 条演示 + 58 条采集；190 条有货） |
 | `aliases.json` | 同义词组、意图词、热门搜索词 |
 | `dataset-meta.json` | 数据集版本、演示标记与说明 |
 
 - 校验：`npm run data:validate`；统计：`npm run data:stats`；
-- 重新生成演示数据：`node scripts/seed-demo-data.mjs`（固定随机种子，结果可复现）；
-- 接入真实卡网：按 [docs/DATA.md](docs/DATA.md) 编辑 JSON 或使用 `npm run import:feed -- path/to/feed.json`。
+- 采集真实卡网：`npm run collect:all`（来源登记在 `config/collector-sources.json`）→ `npm run import:feed -- data/feeds/<id>.json`；
+- 接入其它数据：按 [docs/DATA.md](docs/DATA.md) 编辑 JSON 或使用 `npm run import:feed -- path/to/feed.json`；
+- 重新生成演示数据：`node scripts/seed-demo-data.mjs`（固定随机种子，结果可复现）。**注意**：它会覆盖 `src/data/*.json`，包括已导入的真实数据，仅在需要恢复纯演示数据时使用。
 
 > 所有演示记录都带 `isDemo: true`，界面会显示「演示数据」标记；演示报价不渲染「去原站」外链。
 
@@ -149,7 +151,10 @@ CardHunter/
 │  │  ├─ labels.ts / format.ts / types.ts
 │  └─ data/                   # JSON 数据集（见上）
 ├─ scripts/                   # 演示数据生成、校验、统计、Feed 导入、UI 冒烟
-├─ tests/                     # node:test 单元测试
+│  └─ collect/                # 独角数卡采集器：taxonomy.ts / dujiao.ts / run-collectors.ts
+├─ config/collector-sources.json  # 采集来源登记表（id / 名称 / baseUrl / enabled）
+├─ data/feeds/                # 采集器输出的 feed JSON（审计与重复导入用）
+├─ tests/                     # node:test 单元测试 + fixtures/dataset.ts 夹具
 ├─ docs/                      # 详细文档
 ├─ assets/screenshots/        # README 截图
 ├─ .dev-records/              # 开发过程记录
@@ -166,10 +171,12 @@ CardHunter/
 | `npm run build` / `npm run start` | 生产构建 / 启动生产服务 |
 | `npm run lint` | ESLint 检查 |
 | `npm run typecheck` | TypeScript 类型检查（`tsc --noEmit`） |
-| `npm test` | 运行 33 个单元测试（node:test + tsx） |
+| `npm test` | 运行 63 个单元测试（node:test + tsx；其中 15 个依赖演示数据的断言在混合数据集下自动跳过） |
 | `npm run data:validate` | 校验数据集（ID、引用、价格、库存、演示边界） |
 | `npm run data:stats` | 打印数据集统计 |
 | `npm run import:feed -- <feed.json> [--dry-run]` | 导入外部 Feed（真实卡网数据） |
+| `npm run collect:all` | 采集 registry 中启用的独角数卡来源，输出 `data/feeds/<id>.json` |
+| `npm run collect:dujiao -- --source <id>` | 采集单个来源（或 `--url <baseUrl> --id <id> --name <名称>`） |
 | `npm run smoke:ui` | 浏览器交互冒烟测试（需先启动服务与本机 Chrome/Edge） |
 
 ## 文档
@@ -177,6 +184,7 @@ CardHunter/
 - [docs/PROJECT_STRUCTURE.md](docs/PROJECT_STRUCTURE.md) — 目录与模块职责
 - [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) — 本地开发、测试、搜索模块与样式系统
 - [docs/DATA.md](docs/DATA.md) — 数据模型、校验规则、Feed 导入与真实数据接入
+- [docs/COLLECTORS.md](docs/COLLECTORS.md) — 独角数卡采集器、来源登记表、映射规则与合规注意
 - [docs/API.md](docs/API.md) — `/api/search`、`/api/suggest`、`/api/overview` 的参数与响应
 - 站内 `/guide` — 面向普通用户的搜索原理与风险说明
 
@@ -190,7 +198,9 @@ CardHunter/
 
 ## 后续可做
 
-- [ ] 采集器：针对常见发卡网系统（独角数卡、链动小铺、Kami 等）的 feed 生成脚本与定时任务
+- [x] 采集器：独角数卡公开商品接口采集器（AC 卡网 / MFTT 小铺 / Kapay 专业 AI 订阅）
+- [ ] 更多发卡网系统适配：链动小铺、Kami、自建站等
+- [ ] 定时采集与变更检测（价格 / 库存变化记录与提醒）
 - [ ] 价格历史：记录报价随时间的变化，展示走势与「历史低价」
 - [ ] 用户提交：卡网 / 商品提交与审核流程
 - [ ] 数据持久化：把 JSON 数据集迁移到数据库（如 Supabase / SQLite）以支持更大规模

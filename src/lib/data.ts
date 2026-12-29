@@ -1,3 +1,4 @@
+import { latestIso } from "./format";
 import type {
   AliasesConfig,
   Category,
@@ -174,7 +175,7 @@ export function getDatasetStats(): DatasetStats {
     };
   });
 
-  const lastUpdatedAt = offers.reduce((latest, offer) => (offer.updatedAt > latest ? offer.updatedAt : latest), "");
+  const lastUpdatedAt = latestIso(offers.map((offer) => offer.updatedAt));
 
   statsCache = {
     shopCount: shops.length,
@@ -213,7 +214,7 @@ export function getShopSummary(shopId: string): ShopSummary {
     productCount: new Set(list.map((o) => o.productId)).size,
     minPrice: summary.displayMin,
     categories: (shop?.categories ?? []).map((id) => categoryById.get(id)).filter((c): c is Category => Boolean(c)),
-    lastUpdatedAt: list.reduce((latest, o) => (o.updatedAt > latest ? o.updatedAt : latest), ""),
+    lastUpdatedAt: latestIso(list.map((o) => o.updatedAt)),
   };
 }
 
@@ -239,7 +240,7 @@ export function getProductSummaries(filter?: (product: Product) => boolean): Pro
       category,
       summary: summarizePrices(list),
       offers: list,
-      updatedAt: list.reduce((latest, o) => (o.updatedAt > latest ? o.updatedAt : latest), ""),
+      updatedAt: latestIso(list.map((o) => o.updatedAt)),
       isHot: product.tags.includes("热门"),
     });
   }

@@ -14,7 +14,7 @@ import {
   shops,
   summarizePrices,
 } from "@/lib/data";
-import { formatDate, formatPrice, formatShortDate } from "@/lib/format";
+import { formatDate, formatPrice, formatShortDate, latestIso, timeValue } from "@/lib/format";
 import { DELIVERY_LABELS, PLATFORM_LABELS } from "@/lib/labels";
 
 export function generateStaticParams() {
@@ -55,7 +55,7 @@ export default async function ShopPage({ params }: { params: Promise<{ id: strin
         product,
         categoryName: getCategory(product.category)?.name ?? product.category,
         summary: summarizePrices(groupOffers),
-        updatedAt: groupOffers.reduce((latest, offer) => (offer.updatedAt > latest ? offer.updatedAt : latest), ""),
+        updatedAt: latestIso(groupOffers.map((offer) => offer.updatedAt)),
       };
     })
     .filter((row): row is NonNullable<typeof row> => Boolean(row))
@@ -65,7 +65,7 @@ export default async function ShopPage({ params }: { params: Promise<{ id: strin
         (a.summary.displayMin ?? Number.POSITIVE_INFINITY) - (b.summary.displayMin ?? Number.POSITIVE_INFINITY),
     );
 
-  const recentOffers = [...list].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)).slice(0, 8);
+  const recentOffers = [...list].sort((a, b) => timeValue(b.updatedAt) - timeValue(a.updatedAt)).slice(0, 8);
 
   return (
     <main className="ch-shell pb-16 pt-8">

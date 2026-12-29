@@ -485,5 +485,97 @@
     "lastCheckedAt": "2026-12-26T14:30:00+08:00",
     "url": "https://wudao-digital.example",
     "isDemo": true
+  },
+  {
+    "id": "ac-card",
+    "name": "AC 卡网",
+    "domain": "ac-card.org",
+    "url": "https://ac-card.org",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "other"
+    ],
+    "description": "AC 卡网：独角数卡发卡站，商品信息通过公开商品接口自动采集（9 个在售商品）。",
+    "tags": [
+      "自动采集",
+      "独角数卡"
+    ],
+    "deliveryTypes": [
+      "account",
+      "auto",
+      "recharge",
+      "manual"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T10:05:00.184Z",
+    "featured": false,
+    "isDemo": false
+  },
+  {
+    "id": "mfttai",
+    "name": "MFTT 小铺",
+    "domain": "shop.mfttai.com",
+    "url": "https://shop.mfttai.com",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "ai-api",
+      "other"
+    ],
+    "description": "MFTT 小铺：独角数卡发卡站，商品信息通过公开商品接口自动采集（20 个在售商品）。",
+    "tags": [
+      "自动采集",
+      "独角数卡"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "auto",
+      "invite"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T10:05:01.201Z",
+    "featured": false,
+    "isDemo": false
+  },
+  {
+    "id": "kapay",
+    "name": "Kapay 专业 AI 订阅",
+    "domain": "kapay.shop",
+    "url": "https://kapay.shop",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "account"
+    ],
+    "description": "Kapay 专业 AI 订阅：独角数卡发卡站，商品信息通过公开商品接口自动采集（5 个在售商品）。",
+    "tags": [
+      "自动采集",
+      "独角数卡"
+    ],
+    "deliveryTypes": [
+      "recharge",
+      "auto",
+      "manual"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T10:05:04.128Z",
+    "featured": false,
+    "isDemo": false
   }
 ]

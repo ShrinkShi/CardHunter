@@ -139,8 +139,9 @@ test("排序：price_asc / price_desc 单调，updated 最新在前", () => {
   assert.deepEqual(descPrices, [...descPrices].sort((a, b) => b - a));
 
   const updated = search({ q: "", sort: "updated", pageSize: 50 });
-  const times = updated.products.map((p) => p.updatedAt);
-  assert.deepEqual(times, [...times].sort().reverse());
+  // 数据集中可能混有 +08:00 与 Z 两种时间格式，按真实时间比较
+  const times = updated.products.map((p) => Date.parse(p.updatedAt));
+  assert.deepEqual(times, [...times].sort((a, b) => b - a));
 });
 
 test("分页：page 翻页不重复、总数一致", { skip: demoSkip }, () => {

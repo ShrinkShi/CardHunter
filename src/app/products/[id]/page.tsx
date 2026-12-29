@@ -16,7 +16,7 @@ import {
   products,
   summarizePrices,
 } from "@/lib/data";
-import { formatPrice, formatShortDate } from "@/lib/format";
+import { formatPrice, formatShortDate, latestIso, timeValue } from "@/lib/format";
 import { PLATFORM_LABELS } from "@/lib/labels";
 
 export function generateStaticParams() {
@@ -47,9 +47,9 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
     (a, b) =>
       Number(isInStock(b.stockStatus)) - Number(isInStock(a.stockStatus)) ||
       a.price - b.price ||
-      b.updatedAt.localeCompare(a.updatedAt),
+      timeValue(b.updatedAt) - timeValue(a.updatedAt),
   );
-  const latestUpdate = offers.reduce((latest, offer) => (offer.updatedAt > latest ? offer.updatedAt : latest), "");
+  const latestUpdate = latestIso(offers.map((offer) => offer.updatedAt));
 
   const related = getProductSummaries((item) => item.category === product.category && item.id !== product.id)
     .sort(
