@@ -65,6 +65,14 @@
       "platform": "dujiaoka",
       "enabled": true,
       "note": "独角数卡新版前台；Plus 卡密 / 成品号 / Team 为主"
+    },
+    {
+      "id": "catcard",
+      "name": "猫咔 CatCard",
+      "baseUrl": "https://catcard.uk",
+      "platform": "public-products",
+      "enabled": true,
+      "note": "自建站公开商品接口 /api/products（含规格组 spec_group、暂停供应 supply_paused）"
     }
   ]
 }

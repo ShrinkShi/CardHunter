@@ -9,13 +9,29 @@
  */
 import type { DeliveryType } from "../../src/lib/types";
 
-/** 去掉开头的【标签】/ [标签]（最多剥 3 层），保留正文。 */
+/** 营销 / 履约类标签词（可安全去掉）：官方充值、自动发货、卡冲、现货… */
+const PROMO_TAG_RE =
+  /^(?:官方|自动|现货|现貨|秒发|秒發|秒充|卡冲|卡衝|卡密|质保|質保|特价|特價|低价|低價|新品|热卖|熱賣|限时|限時|推荐|推薦|正品|正版|特惠|促销|促銷|折扣|代充|直充|自助|充值|发货|發貨|发卡|發卡|官方直充|自动发货)+$/u;
+
+/**
+ * 处理开头的【标签】/ [标签]（最多 3 层）：
+ * - 营销 / 履约标签（官方充值、自动发货、卡冲…）直接去掉；
+ * - 非营销标签（可能是品牌或品类，如【Claude】【Gemini Plus】【中转站额度】）去掉括号、保留文字，
+ *   避免把品牌信息丢掉（否则 "【Claude】过 KYC 服务" 会变成 "过 KYC 服务"）。
+ */
 function stripLeadingTags(text: string): string {
   let out = text;
   for (let i = 0; i < 3; i += 1) {
-    const next = out.replace(/^(?:【[^】]{0,24}】|\[[^\]]{0,24}\])\s*/u, "");
-    if (next === out) break;
-    out = next;
+    const match = out.match(/^(?:【([^】]{0,24})】|\[([^\]]{0,24})\])\s*/u);
+    if (!match) break;
+    const tag = (match[1] ?? match[2] ?? "").trim();
+    const rest = out.slice(match[0].length);
+    if (!tag || PROMO_TAG_RE.test(tag)) {
+      out = rest;
+      continue;
+    }
+    out = rest ? `${tag} ${rest}` : tag;
+    break;
   }
   return out;
 }
@@ -57,7 +73,7 @@ export function stripHtml(input: string): string {
 }
 
 const CATEGORY_RULES: Array<{ id: string; test: RegExp }> = [
-  { id: "ai-api", test: /\bapi\b|api\s*key|apikey|token|中转|relay|openrouter|deepseek|额度|余额|credit/i },
+  { id: "ai-api", test: /\bapi\b|api\s*key|apikey|token|中转|relay|openrouter|deepseek|额度|余额|点数|點數|credit/i },
   {
     id: "ai-subscription",
     test: /chatgpt|chat\s*gpt|\bgpt\b|claude|gemini|google\s*ai|\bgrok\b|cursor|perplexity|copilot|midjourney|openai|anthropic|\bpoe\b|sora|ai\s*(会员|订阅|账号)/i,
@@ -116,7 +132,7 @@ const PRODUCT_RULES: Array<{ id: string; test: RegExp }> = [
     id: "gemini-advanced",
     test: /gemini\s*(advanced|pro|ultra)|google\s*ai\s*pro|gemini\s*(会员|订阅)/i,
   },
-  { id: "grok-supergrok", test: /supergrok|grok\s*(pro|premium|会员|订阅)/i },
+  { id: "grok-supergrok", test: /supergrok|grok\s*pro(?![a-z])/i },
   { id: "cursor-pro", test: /cursor/i },
   { id: "perplexity-pro", test: /perplexity/i },
   { id: "github-copilot-pro", test: /copilot/i },
@@ -175,10 +191,16 @@ export function matchAllStandardProducts(title: string): string[] {
  * SKU 规格是否暗示"另一个档位 / 另一种商品"（如 PRO 5X、Max、Team、新帐号）。
  * 这类规格不能回退用商品标题匹配，否则会把 PRO 5X 的 SKU 误归到 Plus。
  */
-const SPEC_TIER_RE = /(?:pro|max|ultra|team|business|enterprise)(?![a-z])|\b\d+x\b|新帐号|新帳號|新账号|新號|新号/i;
+const SPEC_TIER_RE = /(?:pro|max|ultra|team|business|enterprise)(?![a-z])|新帐号|新帳號|新账号|新號|新号/i;
+
+/** 是否包含多倍档位（5X / 20X / 50X…），如 "PRO 5X"、"Gemini Ultra 20x"、"PRO5X"。 */
+export function hasTierMultiplier(text: string): boolean {
+  return /\d{1,3}\s*x(?![a-z])/i.test(String(text ?? ""));
+}
 
 export function specImpliesDifferentTier(spec: string): boolean {
-  return SPEC_TIER_RE.test(String(spec ?? ""));
+  const input = String(spec ?? "");
+  return SPEC_TIER_RE.test(input) || hasTierMultiplier(input);
 }
 
 /** 从标题推断交付方式；推断不出时按平台发货类型兜底（auto / manual / unknown）。 */

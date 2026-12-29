@@ -37,7 +37,7 @@ type Json = Record<string, any>;
 
 const VALID_STOCK = new Set(["in_stock", "low_stock", "out_of_stock", "unknown"]);
 const VALID_DELIVERY = new Set(["auto", "recharge", "account", "cdkey", "invite", "manual", "unknown"]);
-const VALID_PLATFORM = new Set(["dujiaoka", "ldxp", "kami", "self-hosted", "other"]);
+const VALID_PLATFORM = new Set(["dujiaoka", "ldxp", "kami", "self-hosted", "public-api", "other"]);
 const VALID_SHOP_STATUS = new Set(["active", "unstable", "offline", "unknown"]);
 
 function readJson<T = Json>(name: string): T {

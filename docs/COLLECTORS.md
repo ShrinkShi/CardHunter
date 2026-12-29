@@ -22,9 +22,12 @@ src/data/{shops,products,offers,aliases,dataset-meta}.json → 页面与检索
 
 ## 当前支持的来源类型
 
-| 平台 | 接口 | 说明 |
-| --- | --- | --- |
-| `dujiaoka`（独角数卡新版前台） | `GET {baseUrl}/api/v1/public/products` | 返回店铺全部在售商品（标题、价格、SKU、库存、分类、交付类型） |
+| 平台 | 接口 | 适配器 | 说明 |
+| --- | --- | --- | --- |
+| `dujiaoka`（独角数卡新版前台） | `GET {baseUrl}/api/v1/public/products` | `scripts/collect/dujiao.ts` | 返回店铺全部在售商品（标题、价格、SKU、库存、分类、交付类型） |
+| `public-products`（公开商品接口自建站） | `GET {baseUrl}/api/products` | `scripts/collect/public-products.ts` | 数组或 `{ products: [...] }` / `{ data: { products: [...] } }`；支持 `catalog_type=spec_group`（规格组拆成多条报价）、`supply_paused`、`is_hidden`、`require_login`、`warranty_info`、`tags` |
+
+> **User-Agent**：采集器统一使用 `Mozilla/5.0 (compatible; CardHunterBot/0.2; +https://github.com/ShrinkShi/CardHunter)`。部分站点（如 catcard.uk 的 Cloudflare WAF）会拦截只含 `CardHunterBot/0.2` 或带 URL 的 UA；该 UA 仍明确标识了机器人身份与项目地址。
 
 已登记并采集的店铺（`config/collector-sources.json`）：
 
@@ -38,6 +41,7 @@ src/data/{shops,products,offers,aliases,dataset-meta}.json → 页面与检索
 | `ccdawang` | CCDAWANG 卡网 | https://ccdawang.win | 8 条报价，GPT Plus 半价号 / 成品 / CDK |
 | `morimm` | Morimm 卡网 | https://morimm.com | 27 条报价，ChatGPT / Gemini / Codex / Telegram 等 |
 | `aitonse` | Aitonse 小铺 | https://shop.aitonse.com | 20 条报价，Plus 卡密 / 成品号 / Team 为主 |
+| `catcard` | 猫咔 CatCard | https://catcard.uk | 39 条报价，平台 `public-products`；含规格组（中转站额度、Gemini 各档位）、暂停供应 / 隐藏商品 |
 
 > 采集数据是采集时刻的快照；重新采集后再次导入即可刷新。演示数据（12 家虚构店铺）与真实采集数据可以共存，各自带 `isDemo` 标记。
 
@@ -141,16 +145,23 @@ npm run data:validate && npm test
 
 匹配不到的高阶 / 长尾商品（如 `GPT 5x pro`、`Grok Ultra CDK`、`接码服务`）会生成**自定义商品**：名称 = 清洗后的标题，`id` 以 `x-` 开头，按标题去重（同一轮采集内以及跨店铺同名商品会复用同一个 id）。
 
-### 多 SKU 与档位匹配
+### 多 SKU 与档位匹配（`scripts/collect/resolve-product.ts`）
 
-一个商品可能有多个 SKU 规格（例如 BurstPro 的 `ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X` 商品有 4 个档位 SKU）。匹配规则：
+一个商品可能有多个 SKU 规格（例如 BurstPro 的 `ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X` 商品有 4 个档位 SKU）。匹配规则（证据优先级：规格 > 标题）：
 
-1. **规格优先**：SKU 规格能唯一匹配到标准商品时，采用规格的匹配结果（如 `正价PLUS` → `chatgpt-plus`）；
-2. **规格暗示其它档位时不回退**：规格包含 `PRO / MAX / ULTRA / TEAM / BUSINESS / ENTERPRISE / 5X / 20X / 50X / 新帐号` 等档位词，但规格本身没匹配到标准商品时，**不再**用商品标题回退匹配 —— 否则 `PRO 5X` 的 SKU 会被误归到 `chatgpt-plus`，把「有货最低价」拉低到错误的价格；
-3. **歧义标题只信规格**：商品标题同时命中多个标准商品时，只在规格能唯一确定时归类；
-4. 其余情况生成自定义商品；档位型规格用「标题 / 规格」作为商品名（过长时压缩标题主体，保留规格后缀）。
+1. **规格能唯一确定标准商品 → 直接采用**（如 `正价PLUS` → `chatgpt-plus`；`菲区` 这类非档位规格可回退标题）；
+2. **规格暗示其它档位时不回退标题**：规格含 `PRO / MAX / ULTRA / TEAM / BUSINESS / ENTERPRISE / 5X / 20X / 50X / 新帐号` 等档位词但未命中标准商品时，不再用商品标题回退匹配 —— 否则 `PRO 5X` 的 SKU 会被误归到 `chatgpt-plus`，把「有货最低价」拉低到错误的价格；
+3. **多倍档位（5X / 20X / 50X…）不归入基础档位**：标题或规格里出现 `5X`、`20X`、`50X` 这类倍率时（如 `Gemini Ultra 5x`、`ChatGPT Pro 20x`、`正价PRO5X`），一律生成自定义商品；标题含多倍档位、但规格明确提到基础档位词（如 `正价PLUS`）时，仍归入 `chatgpt-plus`；
+4. **歧义标题只信规格**：商品标题同时命中多个标准商品时，只在规格能唯一确定时归类；
+5. 其余情况生成自定义商品；档位型商品名用「标题 / 规格」（过长时压缩标题主体，保留规格后缀）。
 
-示例：`GPT 5x pro`、`Grok Ultra CDK`、`ChatGPT Codex 额度点 CDK` 等都会成为独立的自定义商品，而不是被塞进 `chatgpt-pro` / `grok-supergrok`。
+示例：`GPT 5x pro`、`Grok Ultra CDK`、`Gemini Ultra 5x`、`ChatGPT Codex 额度点 CDK` 等都会成为独立的自定义商品，而不是被塞进 `chatgpt-pro` / `grok-supergrok` / `gemini-advanced`。
+
+### 标题标签处理（`cleanTitle`）
+
+- 营销 / 履约类标签直接去掉：`【官方充值】`、`【卡冲】`、`【自动发货】`、`【现货】`、`【秒发】`…（由 `PROMO_TAG_RE` 判定）；
+- 非营销标签（品牌 / 品类）去掉括号、**保留文字**：`【Claude】过 KYC 服务` → `Claude 过 KYC 服务`，`【中转站额度】` → `中转站额度`，`【Gemini Plus】正价代充一个月` → `Gemini Plus 正价代充一个月`；
+- 去掉含联系 / 客服 / 开票 / 无订阅 / 邮箱等说明的括号、尾部联系从句、尾部【标签】、emoji，并压缩空白。
 
 ### 完整 feed 替换与清理
 
@@ -216,14 +227,28 @@ npm run data:validate && npm test
 3. `npm run collect:dujiao -- --source <id> --dry-run` 先看统计与映射结果（可加 `--out` 写到别处检查 feed）；
 4. 正式采集并导入。
 
+### public-products 字段映射（`scripts/collect/public-products.ts`）
+
+| CardHunter | 来源字段 | 说明 |
+| --- | --- | --- |
+| 商品名 | `name` / `display_name` / `displayName` / `productName` / `title` | 取第一个非空值 |
+| 价格 | `price` / `price_cny` / `priceCny` / `amount` | 规格组取 `spec.price`，缺省回退商品价格 |
+| 库存 | `stock` / `stock_count` / `stockCount`（规格取 `spec.stock`） | 非数字 / 缺失 → `null` |
+| 暂停 / 隐藏 / 下架 | `supply_paused`（含规格）、`is_hidden`、`hidden`、`isVisible === false`、`status === 0` | 标记为 `out_of_stock`，数量置 `null`，标签加「暂停供应」 |
+| 需登录 | `require_login` | 标签加「需登录」 |
+| 规格组 | `catalog_type === "spec_group"` 的 `spec_group.specs[]` | 每个规格一条报价；标题 `组名 / 规格名`；详情页 `products/{spec.product_id}/` |
+| 标签 | `tags[].text`、`warranty_info` | 合并进报价标签（最多 6 个） |
+| 链接 | `products/{id}/` | 规格组用规格的 `product_id` |
+
 ## 新增平台适配器
 
-参考 `scripts/collect/dujiao.ts`：
+参考 `scripts/collect/dujiao.ts` 或 `scripts/collect/public-products.ts`：
 
-- 导出一个 `collectXxx(source, ctx, options)`，返回 `{ feed: { shop, products, offers }, stats }`；
-- 复用 `taxonomy.ts` 的 `cleanTitle` / `inferCategory` / `inferDelivery` / `matchStandardProduct`；
-- 报价 id 必须稳定（`offer-<shopId>-<hash>`）；
-- 在 `run-collectors.ts` 里按 `source.platform` 分发。
+- 导出一个 `collectXxx(source, ctx, options)`，返回 `{ feed: { shop, products, offers, full: true }, stats }`；
+- 复用 `taxonomy.ts` 的 `cleanTitle` / `inferCategory` / `inferDelivery` 与 `resolve-product.ts` 的 `createResolveState` / `resolveProductForOffer`；
+- 报价 id 必须稳定（`offer-<shopId>-<hash8(productId|title)>`）；
+- 在 `run-collectors.ts` 的 `SUPPORTED_PLATFORMS` 里登记 `source.platform` 并分发；
+- 店铺 `platform` 字段必须是 `src/lib/types.ts` 中 `ShopPlatform` 的合法值（`dujiaoka` / `ldxp` / `kami` / `self-hosted` / `public-api` / `other`）。
 
 ## 合规与频率
 

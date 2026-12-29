@@ -1,0 +1,578 @@
+{
+  "shop": {
+    "id": "catcard",
+    "name": "猫咔 CatCard",
+    "domain": "catcard.uk",
+    "url": "https://catcard.uk",
+    "platform": "public-api",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "ai-api",
+      "network",
+      "account"
+    ],
+    "description": "猫咔 CatCard：通过公开商品接口（/api/products）自动采集（32 个商品条目）。",
+    "tags": [
+      "自动采集",
+      "公开商品接口"
+    ],
+    "deliveryTypes": [
+      "account",
+      "recharge",
+      "cdkey"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T11:08:41.618Z"
+  },
+  "products": [
+    {
+      "id": "x-grok-premium-cdk-1",
+      "name": "卡充 美区 Grok Premium CDK · 1 个月",
+      "category": "ai-subscription",
+      "aliases": [
+        "卡充 美区 Grok Premium CDK · 1 个月",
+        "【卡充】美区 Grok Premium CDK · 1 个月"
+      ],
+      "description": "【卡充】美区 Grok Premium CDK · 1 个月 · 美区 Grok Premium · 月付 1 个月 · 本人账号兑换 · 周额度为 Plus 的 4 倍，支持视频生成、Grok Bot、云端编程智能体和代码审查。关联 X 后享 Premium+ 权益。 · 订阅提前失效的质保期为 30 天，账号封禁不",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-grok-premium-cdk-1-2",
+      "name": "卡充 美区 Grok Premium CDK · 1 年",
+      "category": "ai-subscription",
+      "aliases": [
+        "卡充 美区 Grok Premium CDK · 1 年",
+        "【卡充】美区 Grok Premium CDK · 1 年"
+      ],
+      "description": "【卡充】美区 Grok Premium CDK · 1 年 · 美区 Grok Premium · 年付 12 个月 · 本人账号兑换 · 周额度为 Plus 的 4 倍，支持视频生成、Grok Bot、云端编程智能体和代码审查。关联 X 后享 Premium+ 权益。 · 订阅提前失效的质保期为 30 天，账号封禁不",
+      "tags": [
+        "自动采集"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-catcard-f5e1fad1",
+      "productId": "x-openai-codex-2",
+      "title": "短效接码 OpenAI Codex 接码",
+      "price": 1.5,
+      "stock": 43,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://catcard.uk/products/60/",
+      "tags": [
+        "GPT",
+        "无售后"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-9db76022",
+      "productId": "api-relay-credit",
+      "title": "中转站额度 / 1刀",
+      "price": 1,
+      "stock": 18,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://catcard.uk/products/62/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-54992a92",
+      "productId": "api-relay-credit",
+      "title": "中转站额度 / 10刀",
+      "price": 10,
+      "stock": 45,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://catcard.uk/products/61/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-54993b96",
+      "productId": "api-relay-credit",
+      "title": "中转站额度 / 50刀",
+      "price": 50,
+      "stock": 37,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://catcard.uk/products/82/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-e7b44302",
+      "productId": "api-relay-credit",
+      "title": "中转站额度 / 100刀",
+      "price": 100,
+      "stock": 10,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://catcard.uk/products/66/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-de326972",
+      "productId": "api-relay-credit",
+      "title": "中转站额度 / 1000刀",
+      "price": 1000,
+      "stock": 54,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://catcard.uk/products/74/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-49f6a873",
+      "productId": "x-bcf69fad",
+      "title": "猫咔代理",
+      "price": 188,
+      "stock": 4,
+      "stockStatus": "low_stock",
+      "delivery": "unknown",
+      "url": "https://catcard.uk/products/97/",
+      "tags": [
+        "代理"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-ede96390",
+      "productId": "outlook-account",
+      "title": "Claude普号 Outlook邮箱(未过KYC)",
+      "price": 7,
+      "stock": 743,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://catcard.uk/products/105/",
+      "tags": [
+        "未过KYC"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-e20348b6",
+      "productId": "gmail-account",
+      "title": "谷歌邮箱账号(全新 Gmail,随机地区)",
+      "price": 8.8,
+      "stock": 7,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://catcard.uk/products/115/",
+      "tags": [
+        "购买后24小时内仅质保首次登录成功。"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-54c4e250",
+      "productId": "outlook-account",
+      "title": "全新微软长效Outlook邮箱",
+      "price": 0.8,
+      "stock": 45,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://catcard.uk/products/121/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-656a8a3e",
+      "productId": "chatgpt-go",
+      "title": "ChatGPT Go 直充一个月·质保订阅",
+      "price": 35,
+      "stock": 49,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/122/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-b564b758",
+      "productId": "x-grok-plus-cdk-1-3",
+      "title": "卡充 美区 Grok Plus CDK · 1 个月",
+      "price": 51,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://catcard.uk/products/123/",
+      "tags": [
+        "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-bac2d54a",
+      "productId": "chatgpt-plus",
+      "title": "ChatGPT Plus 代充一个月·官方直充·质保订阅",
+      "price": 125,
+      "stock": 26,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/46/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-3978d383",
+      "productId": "x-claude-kyc-2",
+      "title": "Claude 账号(已过KYC,全新独享普号)",
+      "price": 90,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://catcard.uk/products/84/",
+      "tags": [
+        "质保首登"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-7e17fd03",
+      "productId": "x-74b6c9e7",
+      "title": "谷歌账号注册 · 人工协助",
+      "price": 88,
+      "stock": 18,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://catcard.uk/products/114/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-c54a7a2e",
+      "productId": "x-grok-premium-cdk-1",
+      "title": "卡充 美区 Grok Premium CDK · 1 个月",
+      "price": 200,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://catcard.uk/products/124/",
+      "tags": [
+        "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-a02153cd",
+      "productId": "x-22-24-3",
+      "title": "人机邮箱 普号22-24年(需申诉)",
+      "price": 1.5,
+      "stock": 629,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://catcard.uk/products/44/",
+      "tags": [
+        "Google"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-ba7869b4",
+      "productId": "chatgpt-pro",
+      "title": "ChatGPT Pro 100 代充一个月·质保订阅",
+      "price": 680,
+      "stock": 7,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/85/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-61d34a97",
+      "productId": "claude-pro",
+      "title": "Claude Pro 代充一个月(需已过KYC)",
+      "price": 160,
+      "stock": null,
+      "stockStatus": "out_of_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/91/",
+      "tags": [
+        "暂停供应"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-7083bc4d",
+      "productId": "x-grok-super-cdk-1-2",
+      "title": "卡充 美区 Grok Super CDK · 1 个月",
+      "price": 660,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://catcard.uk/products/125/",
+      "tags": [
+        "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-1c044bf6",
+      "productId": "x-22-24-4",
+      "title": "人机邮箱 美区普号22-24年(需申诉)",
+      "price": 2.5,
+      "stock": 676,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://catcard.uk/products/45/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-9f2e94a1",
+      "productId": "chatgpt-pro",
+      "title": "ChatGPT Pro 200 代充一个月·质保订阅·可续费",
+      "price": 1200,
+      "stock": 8,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/63/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-cdf9d0f7",
+      "productId": "claude-max",
+      "title": "Claude 一个月Claude Max 充值",
+      "price": 950,
+      "stock": null,
+      "stockStatus": "out_of_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/90/",
+      "tags": [
+        "暂停供应"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-ea6caddb",
+      "productId": "x-grok-plus-cdk-1-4",
+      "title": "卡充 美区 Grok Plus CDK · 1 年",
+      "price": 555,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://catcard.uk/products/126/",
+      "tags": [
+        "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-6cd5405b",
+      "productId": "x-claude-claude-ultra",
+      "title": "Claude 一个月Claude Ultra充值",
+      "price": 1850,
+      "stock": null,
+      "stockStatus": "out_of_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/92/",
+      "tags": [
+        "暂停供应"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-a7795038",
+      "productId": "chatgpt-pro",
+      "title": "ChatGPT Pro 500 代充一个月·质保订阅",
+      "price": 3150,
+      "stock": 3,
+      "stockStatus": "low_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/93/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-2e33c79f",
+      "productId": "x-grok-ultra-cdk-1-2",
+      "title": "卡充 美区 Grok Ultra CDK · 1 个月",
+      "price": 1288,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://catcard.uk/products/127/",
+      "tags": [
+        "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-93555a7e",
+      "productId": "x-gemini-plus",
+      "title": "Gemini Plus 正价代充一个月(质保订阅)",
+      "price": 35,
+      "stock": 148,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/116/",
+      "tags": [
+        "质保订阅，订阅期间如有异常，请凭订单号联系客服处理。"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-e434f28f",
+      "productId": "x-grok-premium-cdk-1-2",
+      "title": "卡充 美区 Grok Premium CDK · 1 年",
+      "price": 2080,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://catcard.uk/products/128/",
+      "tags": [
+        "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-bad8c738",
+      "productId": "gemini-advanced",
+      "title": "Gemini Pro 正价代充一个月(质保订阅)",
+      "price": 140,
+      "stock": 32,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/110/",
+      "tags": [
+        "质保订阅，订阅期间如有异常，请凭订单号联系客服处理。"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-57ed7bf5",
+      "productId": "x-codex-3",
+      "title": "Codex 点数充值 / 250 点",
+      "price": 73,
+      "stock": 3,
+      "stockStatus": "low_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/117/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-58210793",
+      "productId": "x-codex-3",
+      "title": "Codex 点数充值 / 500 点",
+      "price": 142,
+      "stock": 3,
+      "stockStatus": "low_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/118/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-558f2ba5",
+      "productId": "x-codex-3",
+      "title": "Codex 点数充值 / 2500 点",
+      "price": 275,
+      "stock": 2,
+      "stockStatus": "low_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/119/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-5c342b03",
+      "productId": "x-codex-3",
+      "title": "Codex 点数充值 / 5000 点",
+      "price": 680,
+      "stock": 2,
+      "stockStatus": "low_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/120/",
+      "tags": [],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-59b80f77",
+      "productId": "x-claude-kyc-3",
+      "title": "Claude 过 KYC 服务(需自备链接)",
+      "price": 100,
+      "stock": null,
+      "stockStatus": "out_of_stock",
+      "delivery": "unknown",
+      "url": "https://catcard.uk/products/104/",
+      "tags": [
+        "自备链接",
+        "暂停供应"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-a0544e2c",
+      "productId": "x-gemini-ultra-5x-2",
+      "title": "Gemini Ultra 5x 正价代充一个月(质保订阅)",
+      "price": 680,
+      "stock": 43,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/111/",
+      "tags": [
+        "质保订阅，订阅期间如有异常，请凭订单号联系客服处理。"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-bd8ba4fd",
+      "productId": "claude-pro",
+      "title": "Claude Pro 成品号(已过KYC,不带IP)",
+      "price": 249,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://catcard.uk/products/106/",
+      "tags": [
+        "已过KYC",
+        "不带IP"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-38b5f327",
+      "productId": "x-gemini-ultra-20x",
+      "title": "Gemini Ultra 20x 正价代充一个月(质保订阅)",
+      "price": 1350,
+      "stock": 11,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://catcard.uk/products/112/",
+      "tags": [
+        "质保订阅，订阅期间如有异常，请凭订单号联系客服处理。"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    },
+    {
+      "id": "offer-catcard-69bad421",
+      "productId": "gemini-advanced",
+      "title": "Gemini Pro 3个月协议充(一次卡)",
+      "price": 8.8,
+      "stock": null,
+      "stockStatus": "out_of_stock",
+      "delivery": "unknown",
+      "url": "https://catcard.uk/products/108/",
+      "tags": [
+        "暂停供应"
+      ],
+      "updatedAt": "2026-12-29T11:08:41.618Z"
+    }
+  ],
+  "full": true
+}

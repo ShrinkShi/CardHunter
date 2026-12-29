@@ -17,6 +17,7 @@
     "data:stats": "tsx scripts/data-stats.ts",
     "import:feed": "tsx scripts/import-feed.ts",
     "collect:dujiao": "tsx scripts/collect/dujiao.ts",
+    "collect:public": "tsx scripts/collect/public-products.ts",
     "collect:all": "tsx scripts/collect/run-collectors.ts",
     "smoke:ui": "node scripts/smoke-ui.mjs"
   },

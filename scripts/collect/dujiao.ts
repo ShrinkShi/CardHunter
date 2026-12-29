@@ -20,23 +20,15 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import type { DeliveryType, StockStatus } from "../../src/lib/types";
-import {
-  cleanTitle,
-  hash8,
-  inferCategory,
-  inferDelivery,
-  matchAllStandardProducts,
-  slugifyAscii,
-  specImpliesDifferentTier,
-  stripHtml,
-} from "./taxonomy";
+import { createResolveState, resolveProductForOffer } from "./resolve-product";
+import { cleanTitle, hash8, inferDelivery, stripHtml } from "./taxonomy";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const DATA_DIR = resolve(ROOT, "src/data");
 const FEED_DIR = resolve(ROOT, "data/feeds");
 const SOURCES_FILE = resolve(ROOT, "config/collector-sources.json");
 
-export const COLLECTOR_USER_AGENT = "CardHunterBot/0.2 (+https://github.com/ShrinkShi/CardHunter)";
+export const COLLECTOR_USER_AGENT = "Mozilla/5.0 (compatible; CardHunterBot/0.2; +https://github.com/ShrinkShi/CardHunter)";
 
 export interface CollectorSource {
   id: string;
@@ -215,31 +207,6 @@ export function resolveStockStatus(
   return "in_stock";
 }
 
-/** 档位型 SKU 的自定义商品名：保留规格后缀，标题过长时压缩主体而不是截掉规格。 */
-function composeTierTitle(rawTitle: string, spec: string): string {
-  const base = cleanTitle(rawTitle);
-  const specClean = cleanTitle(spec);
-  if (!specClean) return base.slice(0, 80);
-  const combined = `${base} / ${specClean}`;
-  if (combined.length <= 80) return combined;
-  const maxBase = Math.max(16, 80 - specClean.length - 4);
-  return `${base.slice(0, maxBase).replace(/\s+$/g, "")}… / ${specClean}`.slice(0, 80);
-}
-
-function makeCustomProductId(baseTitle: string, taken: Set<string>): string {
-  const ascii = slugifyAscii(baseTitle);
-  let base = ascii.length >= 3 ? `x-${ascii}` : `x-${hash8(baseTitle)}`;
-  if (base.length > 56) base = base.slice(0, 56).replace(/-+$/g, "");
-  let id = base;
-  let suffix = 2;
-  while (taken.has(id)) {
-    id = `${base}-${suffix}`;
-    suffix += 1;
-  }
-  taken.add(id);
-  return id;
-}
-
 // ---------------------------------------------------------------------------
 // 映射
 // ---------------------------------------------------------------------------
@@ -253,15 +220,8 @@ export function mapDujiaoProducts(
   params: { shopId: string; shopName: string; baseUrl: string; nowIso: string; ctx: DatasetContext },
 ): { products: FeedProduct[]; offers: FeedOffer[] } {
   const { shopId, shopName, baseUrl, nowIso, ctx } = params;
-  const newProducts: FeedProduct[] = [];
-  const emittedProductIds = new Set<string>();
-  const pushProduct = (product: FeedProduct) => {
-    if (emittedProductIds.has(product.id)) return;
-    emittedProductIds.add(product.id);
-    newProducts.push(product);
-  };
+  const state = createResolveState(ctx);
   const offers: FeedOffer[] = [];
-  const customIdByTitle = new Map<string, string>();
 
   for (const product of products) {
     const rawTitle = localized(product.title).trim() || String(product.slug ?? product.id ?? "").trim();
@@ -288,52 +248,17 @@ export function mapDujiaoProducts(
       const stockStatus = resolveStockStatus(product, sku, stock);
       const delivery = inferDelivery(rawFullTitle, product.fulfillment_type);
 
-      // 1) 标准商品匹配（只在匹配到的 id 真实存在时采用）
-      //    - 有 SKU 规格时优先看规格；规格暗示"另一个档位"（PRO 5X / Max / Team / 新帐号…）且未命中标准商品时，
-      //      不再回退用商品标题匹配，避免把 PRO 5X 的 SKU 归到 Plus；
-      //    - 商品标题同时命中多个标准商品（歧义）时，只信任规格。
-      const titleMatches = matchAllStandardProducts(rawTitle).filter((id) => ctx.existingProductIds.has(id));
-      let productId: string | null = null;
-      if (spec) {
-        const specMatches = matchAllStandardProducts(spec).filter((id) => ctx.existingProductIds.has(id));
-        if (specMatches.length === 1) productId = specMatches[0];
-        else if (specMatches.length === 0 && !specImpliesDifferentTier(spec) && titleMatches.length === 1) {
-          productId = titleMatches[0];
-        }
-      } else if (titleMatches.length === 1) {
-        productId = titleMatches[0];
-      }
-
-      // 2) 未匹配：生成 / 复用自定义商品（名称 = 清洗后的商品标题；档位型规格用完整标题）
-      if (!productId) {
-        const baseTitle =
-          (spec && specImpliesDifferentTier(spec) ? composeTierTitle(rawTitle, spec) : cleanTitle(rawTitle)) || title;
-        const key = baseTitle.toLowerCase();
-        const knownId = customIdByTitle.get(key) ?? ctx.existingProductNames.get(key);
-        // 只用标题推断品类：店铺自定义分类名（如 "gpt"）容易把无关商品带偏
-        const inferred = inferCategory(rawTitle);
-        const targetCategory = ctx.categoryIds.has(inferred) ? inferred : "other";
-        const productEntry: FeedProduct = {
-          id: "",
-          name: baseTitle,
-          category: targetCategory,
-          aliases: [...new Set([baseTitle, rawTitle.trim()].filter(Boolean))].slice(0, 4),
-          description: productDescription || `${categoryName || "数字商品"} · 自动采集自 ${shopName}`,
-          tags: ["自动采集"],
-        };
-        if (knownId) {
-          productId = knownId;
-          // 已存在的自定义商品：品类与推断不一致时，随 feed 一并更新
-          const currentCategory = ctx.productCategoryById.get(knownId);
-          if (currentCategory && currentCategory !== targetCategory) {
-            pushProduct({ ...productEntry, id: knownId });
-          }
-        } else {
-          productId = makeCustomProductId(baseTitle, ctx.existingProductIds);
-          customIdByTitle.set(key, productId);
-          pushProduct({ ...productEntry, id: productId });
-        }
-      }
+      // 标准商品匹配 / 自定义商品解析（规格优先；规则见 resolve-product.ts）
+      const productId = resolveProductForOffer({
+        rawTitle,
+        spec,
+        rawFullTitle,
+        categoryName,
+        description: productDescription,
+        shopName,
+        ctx,
+        state,
+      });
 
       const slug = String(product.slug ?? product.id ?? "");
       offers.push({
@@ -354,7 +279,7 @@ export function mapDujiaoProducts(
     }
   }
 
-  return { products: newProducts, offers };
+  return { products: state.products, offers };
 }
 
 // ---------------------------------------------------------------------------

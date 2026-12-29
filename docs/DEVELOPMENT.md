@@ -35,7 +35,8 @@ npm run start        # 默认 3000 端口，可用 -- -p 3100 指定
 | `npm run data:stats` | 数据集统计 |
 | `npm run import:feed -- <feed.json> [--dry-run]` | 导入外部 Feed |
 | `npm run collect:all` | 采集 registry 中启用的独角数卡来源，输出 `data/feeds/<id>.json` |
-| `npm run collect:dujiao -- --source <id>` | 采集单个来源（或 `--url <baseUrl> --id <id> --name <名称>`） |
+| `npm run collect:dujiao -- --source <id>` | 采集单个独角数卡来源（或 `--url <baseUrl> --id <id> --name <名称>`） |
+| `npm run collect:public -- --source <id>` | 采集单个 public-products 来源（`/api/products`） |
 | `npm run smoke:ui` | 浏览器交互冒烟测试（需先启动服务） |
 | `node scripts/seed-demo-data.mjs` | 重新生成演示数据 |
 
@@ -43,13 +44,13 @@ npm run start        # 默认 3000 端口，可用 -- -p 3100 指定
 
 ## 测试
 
-### 单元测试（73 个）
+### 单元测试（76 个）
 
 - `tests/text.test.ts`（4）：归一化、分词（中文 bigram / 英文单词 / 单字）、带位置分词；
 - `tests/engine.test.ts`（19）：基于夹具数据集 `tests/fixtures/dataset.ts` 的引擎行为 —— 精确命中、有货最低价口径、仅看有货、中文别名与意图词、防误召回、无有货兜底、筛选、排序、分页、分面、店铺检索、`type` 过滤、浏览模式、无结果、价格区间容错、确定性、`suggest`、多实例隔离；
 - `tests/search.test.ts`（17）：默认引擎 + 仓库数据集的行为；其中 15 个依赖演示数据具体内容的断言，在数据集不是纯演示（`meta.demo=false`）时自动跳过；
 - `tests/data.test.ts`（12）：ID 唯一、引用完整、字段合法、演示边界、别名配置、`summarizePrices`、统计一致性、URL 状态解析与构建往返；
-- `tests/collector.test.ts`（14）：`cleanTitle` / `inferCategory` / `inferDelivery` / `matchStandardProduct` / `matchAllStandardProducts` / `specImpliesDifferentTier`、库存解析、`mapDujiaoProducts`（标准商品匹配、多 SKU、多档位 SKU 拆分、自定义商品、幂等 id）、`collectDujiao`（注入假 fetch，不访问网络）、`offerCaveat` 提示识别；
+- `tests/collector.test.ts`（17）：`cleanTitle`（营销标签 / 品牌标签）/ `inferCategory` / `inferDelivery` / `matchStandardProduct` / `matchAllStandardProducts` / `specImpliesDifferentTier` / `hasTierMultiplier`、库存解析、`mapDujiaoProducts`（标准商品匹配、多 SKU、多档位 SKU 拆分、多倍档位、自定义商品、幂等 id）、`mapPublicApiProducts`（规格组、暂停/隐藏/免费商品）、`collectDujiao` / `collectPublicProductsApi`（注入假 fetch）、`offerCaveat` 提示识别；
 - `tests/history.test.ts`（7）：北京时间自然日分桶、每日有货最低价聚合（跨店铺取最低、缺货忽略、同日取最新快照）、时间窗口、历史最低/最高/首次对比、空序列、全缺货日不生成价格点。
 
 > 接入真实卡网后，`npm test` 会自动跳过依赖演示数据内容的断言（`meta.demo=false` 时），引擎行为的回归由夹具测试保证。
@@ -156,7 +157,7 @@ score_doc = BM25(expanded query terms) × (0.4 + 0.6 × coverage)
 
 ## 采集器
 
-采集器（独角数卡公开商品接口）位于 `scripts/collect/`，来源登记在 `config/collector-sources.json`，输出 feed 到 `data/feeds/<id>.json`，再用 `npm run import:feed` 导入。详细说明（字段映射、品类推断、标准商品匹配、多 SKU 档位拆分、完整 feed 替换、幂等与合规）见 [COLLECTORS.md](COLLECTORS.md)。
+采集器位于 `scripts/collect/`，来源登记在 `config/collector-sources.json`，输出 feed 到 `data/feeds/<id>.json`，再用 `npm run import:feed` 导入。当前有两个适配器：`dujiao.ts`（独角数卡 `/api/v1/public/products`）与 `public-products.ts`（`/api/products` 公开商品接口，如猫咔 CatCard）；两者共用 `taxonomy.ts`（文本清洗、品类 / 交付推断、标准商品匹配规则）与 `resolve-product.ts`（规格优先、多倍档位、自定义商品解析）。详细说明（字段映射、品类推断、标准商品匹配、多 SKU 档位拆分、完整 feed 替换、幂等与合规）见 [COLLECTORS.md](COLLECTORS.md)。
 
 ## 价格历史与报价提示
 

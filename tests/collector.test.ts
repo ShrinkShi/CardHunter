@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
   cleanTitle,
+  hasTierMultiplier,
   inferCategory,
   inferDelivery,
   matchAllStandardProducts,
@@ -11,6 +12,7 @@ import {
   slugifyAscii,
   hash8,
 } from "../scripts/collect/taxonomy";
+import { collectPublicProductsApi, mapPublicApiProducts, type PublicApiProduct } from "../scripts/collect/public-products";
 import { offerCaveat } from "../src/lib/caveats";
 import {
   collectDujiao,
@@ -35,23 +37,25 @@ const ALL_CATEGORIES = [
   "other",
 ];
 
-const STANDARD_PRODUCTS: Record<string, string> = {
-  "chatgpt-plus": "ai-subscription",
-  "chatgpt-go": "ai-subscription",
-  "chatgpt-pro": "ai-subscription",
-  "claude-pro": "ai-subscription",
-  "claude-api-key": "ai-api",
-  netflix: "streaming",
-  "microsoft-365": "software",
-  "windows-11-key": "software",
-  "baidu-netdisk-svip": "cloud",
+const STANDARD_PRODUCTS: Record<string, { name: string; category: string }> = {
+  "chatgpt-plus": { name: "ChatGPT Plus", category: "ai-subscription" },
+  "chatgpt-go": { name: "ChatGPT Go", category: "ai-subscription" },
+  "chatgpt-pro": { name: "ChatGPT Pro", category: "ai-subscription" },
+  "claude-pro": { name: "Claude Pro", category: "ai-subscription" },
+  "claude-api-key": { name: "Claude API Key", category: "ai-api" },
+  netflix: { name: "Netflix 会员", category: "streaming" },
+  "microsoft-365": { name: "Microsoft 365", category: "software" },
+  "windows-11-key": { name: "Windows 11 激活密钥", category: "software" },
+  "baidu-netdisk-svip": { name: "百度网盘 SVIP", category: "cloud" },
+  "api-relay-credit": { name: "AI API 中转额度", category: "ai-api" },
+  "gemini-advanced": { name: "Google AI Pro", category: "ai-subscription" },
 };
 
 function makeCtx(): DatasetContext {
   return {
     existingProductIds: new Set(Object.keys(STANDARD_PRODUCTS)),
-    existingProductNames: new Map(),
-    productCategoryById: new Map(Object.entries(STANDARD_PRODUCTS)),
+    existingProductNames: new Map(Object.entries(STANDARD_PRODUCTS).map(([id, product]) => [product.name.toLowerCase(), id])),
+    productCategoryById: new Map(Object.entries(STANDARD_PRODUCTS).map(([id, product]) => [id, product.category])),
     categoryIds: new Set(ALL_CATEGORIES),
   };
 }
@@ -74,6 +78,11 @@ test("cleanTitle：去标签、去联系方式括号、去 emoji", () => {
   assert.equal(cleanTitle("CLaude普号,已过KYC,(无订阅,微软邮箱)下单后联系首页上方客服QQ交付"), "CLaude普号,已过KYC");
   assert.equal(cleanTitle("GPT 5x pro 【一卡一付】"), "GPT 5x pro");
   assert.equal(cleanTitle("GPT Plus 20美金💲纯手工代充 人工交付（有问题联系首页上方客服QQ）"), "GPT Plus 20美金纯手工代充 人工交付");
+  // 非营销标签（品牌 / 品类）保留文字，营销标签（官方充值 / 卡冲…）去掉
+  assert.equal(cleanTitle("【Claude】过 KYC 服务（需自备链接）"), "Claude 过 KYC 服务(需自备链接)");
+  assert.equal(cleanTitle("【中转站额度】"), "中转站额度");
+  assert.equal(cleanTitle("【卡冲】美区 Grok Plus CDK · 1 个月"), "美区 Grok Plus CDK · 1 个月");
+  assert.equal(cleanTitle("【卡冲官方充值】美区 Grok Plus CDK"), "美区 Grok Plus CDK");
 });
 
 test("stripHtml：去标签与常见实体", () => {
@@ -163,6 +172,152 @@ test("mapDujiaoProducts：多档位商品按 SKU 拆到不同商品，Plus 不�
   assert.equal(products.length, 2);
   assert.ok(products.every((product) => product.id.startsWith("x-")));
   assert.ok(products.some((product) => product.name.includes("PRO5X")), "档位型规格的自定义商品名应包含规格");
+});
+
+test("多倍档位（5X / 20X…）不归入基础档位标准商品", () => {
+  assert.equal(hasTierMultiplier("正价PRO5X"), true);
+  assert.equal(hasTierMultiplier("Gemini Ultra 20x"), true);
+  assert.equal(hasTierMultiplier("ChatGPT Pro 100美金"), false);
+  assert.equal(hasTierMultiplier("菲区"), false);
+
+  const ctx = makeCtx();
+  const payload: DujiaoProduct[] = [
+    { slug: "pro20x", title: { "zh-CN": "ChatGPT Pro 20x 即買即用" }, price_amount: "1300", stock_status: "in_stock", auto_stock_available: 3, fulfillment_type: "auto" },
+    { slug: "pro100", title: { "zh-CN": "ChatGPT Pro 100美金纯手工代充" }, price_amount: "780", stock_status: "in_stock", manual_stock_available: 9, fulfillment_type: "manual" },
+    { slug: "gemini-ultra-5x", title: { "zh-CN": "【Gemini Ultra 5x】正价代充一个月（质保订阅）" }, price_amount: "260", stock_status: "in_stock", auto_stock_available: 4, fulfillment_type: "auto" },
+    { slug: "gemini-pro", title: { "zh-CN": "【Gemini Pro】正价代充一个月（质保订阅）" }, price_amount: "180", stock_status: "in_stock", auto_stock_available: 4, fulfillment_type: "auto" },
+  ];
+  const { products, offers } = mapDujiaoProducts(payload, {
+    shopId: "shop-x",
+    shopName: "测试卡网",
+    baseUrl: "https://shop-x.com",
+    nowIso: NOW,
+    ctx,
+  });
+  const bySlug = new Map(payload.map((product, index) => [String(product.slug), offers[index]]));
+  assert.equal(bySlug.get("pro20x")!.productId.startsWith("x-"), true, "ChatGPT Pro 20x 应为自定义商品");
+  assert.equal(bySlug.get("pro100")!.productId, "chatgpt-pro", "ChatGPT Pro 100美金 应归入 chatgpt-pro");
+  assert.equal(bySlug.get("gemini-ultra-5x")!.productId.startsWith("x-"), true, "Gemini Ultra 5x 应为自定义商品");
+  assert.equal(bySlug.get("gemini-pro")!.productId, "gemini-advanced", "Gemini Pro 应归入 gemini-advanced");
+  assert.ok(products.some((product) => product.name.includes("Gemini Ultra 5x")));
+});
+
+test("mapPublicApiProducts：普通商品、规格组拆分、暂停/隐藏/免费商品处理", () => {
+  const ctx = makeCtx();
+  const payload: PublicApiProduct[] = [
+    { id: 60, name: "【短效接码】OpenAI Codex 接码", price: 1.5, stock: 44, supply_paused: false, tags: [{ text: "GPT" }], warranty_info: "无售后", description: "<p>接码服务</p>" },
+    { id: 61, name: "ChatGPT Plus 代充一个月·官方直充·质保订阅", price: 120, stock: 10, supply_paused: false },
+    {
+      id: 62,
+      name: "【中转站额度】",
+      price: 1,
+      stock: 164,
+      catalog_type: "spec_group",
+      spec_group: {
+        display_title: "【中转站额度】",
+        specs: [
+          { product_id: 63, spec_name: "1刀", price: 1, stock: 18, supply_paused: false },
+          { product_id: 64, spec_name: "10刀", price: 10, stock: 0, supply_paused: true },
+        ],
+      },
+    },
+    { id: 65, name: "暂停商品", price: 9, stock: 50, supply_paused: true },
+    { id: 66, name: "隐藏商品", price: 9, stock: 5, is_hidden: true },
+    { id: 67, name: "免费商品", price: 0, stock: 1 },
+  ];
+  const { products, offers } = mapPublicApiProducts(payload, {
+    shopId: "shop-x",
+    shopName: "测试卡网",
+    baseUrl: "https://shop-x.com",
+    nowIso: NOW,
+    ctx,
+  });
+
+  // 免费商品被跳过 → 6 条报价
+  assert.equal(offers.length, 6);
+  assert.deepEqual(
+    offers.map((offer) => offer.title),
+    [
+      "短效接码 OpenAI Codex 接码",
+      "ChatGPT Plus 代充一个月·官方直充·质保订阅",
+      "中转站额度 / 1刀",
+      "中转站额度 / 10刀",
+      "暂停商品",
+      "隐藏商品",
+    ],
+  );
+
+  const codex = offers[0]!;
+  assert.ok(codex.productId.startsWith("x-"));
+  assert.equal(codex.delivery, "unknown");
+  assert.equal(codex.stockStatus, "in_stock");
+  assert.equal(codex.stock, 44);
+  assert.equal(codex.url, "https://shop-x.com/products/60/");
+  assert.ok(codex.tags.includes("GPT") && codex.tags.includes("无售后"));
+  assert.ok(products.some((product) => product.id === codex.productId && product.category === "ai-subscription"));
+
+  const plus = offers[1]!;
+  assert.equal(plus.productId, "chatgpt-plus");
+  assert.equal(plus.delivery, "recharge");
+  assert.equal(plus.price, 120);
+
+  // 规格组：每个规格一条报价，各自指向规格 product_id 的详情页
+  const spec1 = offers[2]!;
+  assert.equal(spec1.productId, "api-relay-credit");
+  assert.equal(spec1.price, 1);
+  assert.equal(spec1.stock, 18);
+  assert.equal(spec1.url, "https://shop-x.com/products/63/");
+  const spec2 = offers[3]!;
+  assert.equal(spec2.productId, "api-relay-credit");
+  assert.equal(spec2.stockStatus, "out_of_stock");
+  assert.equal(spec2.stock, null);
+  assert.ok(spec2.tags.includes("暂停供应"));
+
+  // 暂停 / 隐藏商品：缺货且数量不可信
+  for (const offer of offers.slice(4)) {
+    assert.equal(offer.stockStatus, "out_of_stock");
+    assert.equal(offer.stock, null);
+  }
+  assert.ok(offers[4]!.tags.includes("暂停供应"));
+});
+
+test("collectPublicProductsApi：解析数组 / { products } / { data: { products } } 三种响应", async () => {
+  const body = JSON.stringify([{ id: 1, name: "ChatGPT Plus 代充 月卡", price: 99, stock: 5 }]);
+  const fakeFetch = (async () => new Response(body, { status: 200, headers: { "content-type": "application/json" } })) as unknown as typeof fetch;
+
+  const { feed, stats } = await collectPublicProductsApi(
+    { id: "shop-x", name: "测试卡网", baseUrl: "https://shop-x.com", platform: "public-products" },
+    makeCtx(),
+    { fetchImpl: fakeFetch, now: new Date(NOW) },
+  );
+  assert.equal(feed.full, true);
+  assert.equal(feed.shop.platform, "public-api");
+  assert.equal(feed.shop.domain, "shop-x.com");
+  assert.equal(feed.shop.id, "shop-x");
+  assert.equal(stats.offers, 1);
+  assert.equal(stats.inStockOffers, 1);
+  assert.equal(feed.offers[0]!.productId, "chatgpt-plus");
+
+  for (const wrapped of [{ products: [{ id: 1, name: "ChatGPT Plus 代充 月卡", price: 99, stock: 5 }] }, { data: { products: [{ id: 1, name: "ChatGPT Plus 代充 月卡", price: 99, stock: 5 }] } }]) {
+    const wrappedFetch = (async () => new Response(JSON.stringify(wrapped), { status: 200 })) as unknown as typeof fetch;
+    const result = await collectPublicProductsApi(
+      { id: "shop-x", name: "测试卡网", baseUrl: "https://shop-x.com", platform: "public-products" },
+      makeCtx(),
+      { fetchImpl: wrappedFetch, now: new Date(NOW) },
+    );
+    assert.equal(result.stats.offers, 1);
+  }
+
+  const errorFetch = (async () => new Response("blocked", { status: 403 })) as unknown as typeof fetch;
+  await assert.rejects(
+    () =>
+      collectPublicProductsApi(
+        { id: "shop-x", name: "测试卡网", baseUrl: "https://shop-x.com", platform: "public-products" },
+        makeCtx(),
+        { fetchImpl: errorFetch },
+      ),
+    /HTTP 403/,
+  );
 });
 
 test("offerCaveat：识别需资格号 / 无质保 / 下单前看说明", () => {

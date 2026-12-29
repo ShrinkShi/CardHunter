@@ -293,6 +293,590 @@
           "delivery": "invite"
         }
       ]
+    },
+    {
+      "at": "2026-12-29T11:05:48.818Z",
+      "offers": [
+        {
+          "productId": "chatgpt-go",
+          "title": "ChatGPT GO CDK / 埃及",
+          "price": 28,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-go",
+          "title": "ChatGPT GO CDK / 菲区",
+          "price": 34,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "半价号专用 菲区 ChatGPT plus CDK",
+          "price": 56,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus CDK / 埃及",
+          "price": 115,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus CDK / 定制地区 日区或其他",
+          "price": 999,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus CDK / 菲区",
+          "price": 108,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus CDK / 美区",
+          "price": 140,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "IOS 充值 ChatGPT plus 年卡 CDK",
+          "price": 1280,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "IOS 充值 ChatGPT Plus CDK",
+          "price": 122,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "仅订阅未过期 菲区 ChatGPT Pro 200 CDK 续费",
+          "price": 990,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 100 CDK / 埃及",
+          "price": 620,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 100 CDK / 菲区",
+          "price": 645,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 100 CDK / 美区",
+          "price": 700,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 100 CDK / 智利",
+          "price": 600,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 200 CDK / 埃及",
+          "price": 1140,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 200 CDK / 菲区",
+          "price": 990,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 200 CDK / 美区",
+          "price": 1400,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 200 CDK / 智利",
+          "price": 1170,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 500 CDK / 埃及",
+          "price": 3100,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 500 CDK / 菲区",
+          "price": 3200,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 500 CDK / 瑞典",
+          "price": 2970,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 500 CDK / 智利",
+          "price": 2960,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "IOS 充值 ChatGPT Pro 100 CDK / 标准",
+          "price": 605,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "IOS 充值 ChatGPT Pro 200 CDK",
+          "price": 1280,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "IOS 充值 ChatGPT Pro 500 CDK",
+          "price": 3110,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini 卡冲 CDK / gemini pro年卡",
+          "price": 1300,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini 卡冲 CDK / gemini pro月卡",
+          "price": 130,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini 卡冲 CDK / gemini ultra20x月卡",
+          "price": 1400,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini 卡冲 CDK / gemini ultra5x月卡",
+          "price": 640,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "grok-supergrok",
+          "title": "Grok Premium CDK",
+          "price": 200,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-chatgpt-codex-cdk",
+          "title": "ChatGPT Codex 额度点 CDK / 1000 额度点",
+          "price": 275,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-chatgpt-codex-cdk",
+          "title": "ChatGPT Codex 额度点 CDK / 2000 额度点",
+          "price": 550,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-chatgpt-codex-cdk",
+          "title": "ChatGPT Codex 额度点 CDK / 250 额度点",
+          "price": 72,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-chatgpt-codex-cdk",
+          "title": "ChatGPT Codex 额度点 CDK / 2500 额度点",
+          "price": 700,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-chatgpt-codex-cdk",
+          "title": "ChatGPT Codex 额度点 CDK / 500 额度点",
+          "price": 140,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-codex-4",
+          "title": "Codex 专用 接码服务",
+          "price": 4,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gemini-cdk",
+          "title": "Gemini 卡冲 CDK / gemini plus月卡",
+          "price": 39,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-grok-plus-cdk",
+          "title": "Grok Plus CDK",
+          "price": 51,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-grok-super-cdk",
+          "title": "Grok Super CDK",
+          "price": 660,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-grok-ultra-cdk",
+          "title": "Grok Ultra CDK",
+          "price": 1270,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-team",
+          "title": "team 定制",
+          "price": 999,
+          "stockStatus": "low_stock",
+          "delivery": "invite"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T11:08:45.095Z",
+      "offers": [
+        {
+          "productId": "chatgpt-go",
+          "title": "ChatGPT GO CDK / 埃及",
+          "price": 28,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-go",
+          "title": "ChatGPT GO CDK / 菲区",
+          "price": 34,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "半价号专用 菲区 ChatGPT plus CDK",
+          "price": 56,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus CDK / 埃及",
+          "price": 115,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus CDK / 定制地区 日区或其他",
+          "price": 999,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus CDK / 菲区",
+          "price": 108,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus CDK / 美区",
+          "price": 140,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "IOS 充值 ChatGPT plus 年卡 CDK",
+          "price": 1280,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "IOS 充值 ChatGPT Plus CDK",
+          "price": 122,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "仅订阅未过期 菲区 ChatGPT Pro 200 CDK 续费",
+          "price": 990,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 100 CDK / 埃及",
+          "price": 620,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 100 CDK / 菲区",
+          "price": 645,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 100 CDK / 美区",
+          "price": 700,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 100 CDK / 智利",
+          "price": 600,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 200 CDK / 埃及",
+          "price": 1140,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 200 CDK / 菲区",
+          "price": 990,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 200 CDK / 美区",
+          "price": 1400,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 200 CDK / 智利",
+          "price": 1170,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 500 CDK / 埃及",
+          "price": 3100,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 500 CDK / 菲区",
+          "price": 3200,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 500 CDK / 瑞典",
+          "price": 2970,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 500 CDK / 智利",
+          "price": 2960,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "IOS 充值 ChatGPT Pro 100 CDK / 标准",
+          "price": 605,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "IOS 充值 ChatGPT Pro 200 CDK",
+          "price": 1280,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "IOS 充值 ChatGPT Pro 500 CDK",
+          "price": 3110,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini 卡冲 CDK / gemini pro年卡",
+          "price": 1300,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini 卡冲 CDK / gemini pro月卡",
+          "price": 130,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini 卡冲 CDK / gemini ultra20x月卡",
+          "price": 1400,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini 卡冲 CDK / gemini ultra5x月卡",
+          "price": 640,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-chatgpt-codex-cdk",
+          "title": "ChatGPT Codex 额度点 CDK / 1000 额度点",
+          "price": 275,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-chatgpt-codex-cdk",
+          "title": "ChatGPT Codex 额度点 CDK / 2000 额度点",
+          "price": 550,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-chatgpt-codex-cdk",
+          "title": "ChatGPT Codex 额度点 CDK / 250 额度点",
+          "price": 72,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-chatgpt-codex-cdk",
+          "title": "ChatGPT Codex 额度点 CDK / 2500 额度点",
+          "price": 700,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-chatgpt-codex-cdk",
+          "title": "ChatGPT Codex 额度点 CDK / 500 额度点",
+          "price": 140,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-codex-4",
+          "title": "Codex 专用 接码服务",
+          "price": 4,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gemini-cdk",
+          "title": "Gemini 卡冲 CDK / gemini plus月卡",
+          "price": 39,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-grok-plus-cdk",
+          "title": "Grok Plus CDK",
+          "price": 51,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-grok-premium-cdk",
+          "title": "Grok Premium CDK",
+          "price": 200,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-grok-super-cdk",
+          "title": "Grok Super CDK",
+          "price": 660,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-grok-ultra-cdk",
+          "title": "Grok Ultra CDK",
+          "price": 1270,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-team",
+          "title": "team 定制",
+          "price": 999,
+          "stockStatus": "low_stock",
+          "delivery": "invite"
+        }
+      ]
     }
   ]
 }

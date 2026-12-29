@@ -33,6 +33,7 @@ export const PLATFORM_LABELS: Record<ShopPlatform, string> = {
   ldxp: "链动小铺",
   kami: "Kami 卡密",
   "self-hosted": "自建站",
+  "public-api": "公开 API 自建站",
   other: "其他系统",
 };
 

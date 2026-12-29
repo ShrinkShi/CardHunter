@@ -7,6 +7,9 @@
  *   npm run collect:all -- --only ac-card
  */
 import { collectDujiao, feedOutputPath, loadDatasetContext, loadSources, writeFeed } from "./dujiao";
+import { collectPublicProductsApi } from "./public-products";
+
+const SUPPORTED_PLATFORMS = new Set(["dujiaoka", "public-products"]);
 
 async function main(): Promise<void> {
   const args = process.argv.slice(2);
@@ -14,10 +17,11 @@ async function main(): Promise<void> {
   const only = args.includes("--only") ? args[args.indexOf("--only") + 1] : undefined;
 
   const sources = loadSources().filter(
-    (source) => source.enabled !== false && source.platform === "dujiaoka" && (!only || source.id === only),
+    (source) =>
+      source.enabled !== false && SUPPORTED_PLATFORMS.has(source.platform) && (!only || source.id === only),
   );
   if (sources.length === 0) {
-    console.log("没有启用的独角数卡采集来源，请检查 config/collector-sources.json");
+    console.log("没有启用的采集来源（dujiaoka / public-products），请检查 config/collector-sources.json");
     return;
   }
 
@@ -26,7 +30,10 @@ async function main(): Promise<void> {
 
   for (const source of sources) {
     try {
-      const { feed, stats } = await collectDujiao(source, ctx);
+      const { feed, stats } =
+        source.platform === "public-products"
+          ? await collectPublicProductsApi(source, ctx)
+          : await collectDujiao(source, ctx);
       if (!dryRun) writeFeed(feed, feedOutputPath(source.id));
       // 同一轮里后续店铺可复用前面生成的自定义商品
       for (const product of feed.products) {

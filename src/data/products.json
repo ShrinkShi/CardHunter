@@ -1026,20 +1026,6 @@
     "isDemo": false
   },
   {
-    "id": "x-b50d2499",
-    "name": "接码服务",
-    "category": "other",
-    "aliases": [
-      "接码服务",
-      "【Codex 专用】接码服务"
-    ],
-    "description": "GPT Codex 接码 CDK 注意：使用 CDK 后，一小时服务有效期，接到码即算完成服务 风控严格后不是所有的号码都能接到，如发送后超过 3 分钟未收到 请及时刷新号码重新进行验证 CDK 使用地址： https://smssub.xyz",
-    "tags": [
-      "自动采集"
-    ],
-    "isDemo": false
-  },
-  {
     "id": "x-chatgpt-codex-cdk",
     "name": "ChatGPT Codex 额度点 CDK",
     "category": "ai-api",
@@ -1207,20 +1193,6 @@
     "isDemo": false
   },
   {
-    "id": "x-businessteam-pro5x-cpamc-sub2api-json",
-    "name": "BusinessTeam Pro5x支持CpaMC、Sub2api-Json",
-    "category": "other",
-    "aliases": [
-      "BusinessTeam Pro5x支持CpaMC、Sub2api-Json",
-      "Business🚀Team Pro5x🔥支持CpaMC、Sub2api-Json"
-    ],
-    "description": "质保首登。 僅在購買後1個小時訂單， 如果你購買後出現問題請及時告聯繫客服處理退貨 ※速刷商品 不提供售後，請注意!pro 5x过期不影響使用",
-    "tags": [
-      "自动采集"
-    ],
-    "isDemo": false
-  },
-  {
     "id": "x-gpt-upi",
     "name": "GPT UPI提链 無掃碼渠道請勿下單!",
     "category": "ai-subscription",
@@ -1356,20 +1328,6 @@
     "isDemo": false
   },
   {
-    "id": "x-cdk",
-    "name": "美国实卡包来码 一次用cdk",
-    "category": "other",
-    "aliases": [
-      "美国实卡包来码 一次用cdk",
-      "【codex 接码 】美国实卡包来码 一次用cdk"
-    ],
-    "description": "下单会自动发送cdk与兌换页面 提示 “你输入的电话号码无效。请检查后重试。” 是你账号问题和手机号无关 已经论证清楚了 同一个手机号给正常的账号可以绑定 风控号就会有这个提示 请更换账号再接码 而不是不停的换手机号 换啥手机号都绑不上的",
-    "tags": [
-      "自动采集"
-    ],
-    "isDemo": false
-  },
-  {
     "id": "x-telegram-81",
     "name": "Telegram +81日本 新号",
     "category": "other",
@@ -1378,20 +1336,6 @@
       "Telegram +81日本🇯🇵 新号"
     ],
     "description": "注意-包首登 | 请在购买后一小时内完成首登. 只换不退 介意勿拍 一旦登录成功，即视为账号正常，后续（包括秒封、人为操作导致封禁等）均不提供售后。如介意此政策，请勿下单。 卡密格式 : 登录号码 | 接码链接 手机|PC 都可用 使用方法 第一 用号码在app或者pc protable客户端先登录 第二 用游览器打开",
-    "tags": [
-      "自动采集"
-    ],
-    "isDemo": false
-  },
-  {
-    "id": "x-1-3-free-2fa",
-    "name": "1-3月随机 一半优惠Free号可改密码2fa 请先阅读说明再下单",
-    "category": "other",
-    "aliases": [
-      "1-3月随机 一半优惠Free号可改密码2fa 请先阅读说明再下单",
-      "【Gplus 半价资格号】 1-3月随机 一半优惠Free号可改密码2fa 请先阅读说明再下单"
-    ],
-    "description": "由于官方风控加紧 目前登录账号会小概率出现邮箱验证 此商品只适合会用token登录的用户下单 免手动获取rt/session 点击直达 网页登录需自行准备插件 不会用不要拍 无售后 此商品为 半价优惠资格Free账号 需要自己支付开通plus 只保证有半价优惠资格 1小时内完成首登检查账号有没有半价资格 如果遇到掉资格",
     "tags": [
       "自动采集"
     ],
@@ -1737,6 +1681,464 @@
       "claude克劳德 Pro、Max 5X、Max 20X 一个月 正价直冲 CDK自助充值"
     ],
     "description": "本服务仅用于Claude订阅的正价消费。感谢您选择使用我们的服务进行 订阅消费。为确保您能够顺利使用本服务，请仔细阅读以下条款和条件",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-bcf69fad",
+    "name": "猫咔代理",
+    "category": "network",
+    "aliases": [
+      "猫咔代理"
+    ],
+    "description": "猫咔代理 · 入猫猫代理 享受商品代理价格，批量拿货价格更优惠哦 · 下单后私信猫猫哦",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-claude-kyc-2",
+    "name": "Claude 账号(已过KYC,全新独享普号)",
+    "category": "ai-subscription",
+    "aliases": [
+      "Claude 账号(已过KYC,全新独享普号)",
+      "Claude 账号（已过KYC，全新独享普号）"
+    ],
+    "description": "Claude 账号（已过KYC，全新独享普号） · Claude 账号购买：已过 KYC 的全新普号，独享，邮箱登录。 · 支付宝付款，电脑上也可用微信；付款后自动发货；只保首次登录。 · 质保首登",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-74b6c9e7",
+    "name": "谷歌账号注册 · 人工协助",
+    "category": "account",
+    "aliases": [
+      "谷歌账号注册 · 人工协助"
+    ],
+    "description": "谷歌账号注册 · 人工协助 · 下单前，请确认您会自行配置魔法网络！！ · 猫咔客服在线指导您在自己的设备上注册 Google 账号。您亲自填写资料，注册后账号由您本人管理。",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-codex-3",
+    "name": "Codex 点数充值",
+    "category": "ai-api",
+    "aliases": [
+      "Codex 点数充值"
+    ],
+    "description": "Codex 点数充值",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-codex-4",
+    "name": "Codex 专用 接码服务",
+    "category": "other",
+    "aliases": [
+      "Codex 专用 接码服务",
+      "【Codex 专用】接码服务"
+    ],
+    "description": "GPT Codex 接码 CDK 注意：使用 CDK 后，一小时服务有效期，接到码即算完成服务 风控严格后不是所有的号码都能接到，如发送后超过 3 分钟未收到 请及时刷新号码重新进行验证 CDK 使用地址： https://smssub.xyz",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gemini-ultra-20x-30tb",
+    "name": "Gemini Ultra 20x 30TB 一个月(质保订阅/新老号可充)",
+    "category": "ai-subscription",
+    "aliases": [
+      "Gemini Ultra 20x 30TB 一个月(质保订阅/新老号可充)",
+      "【卡冲官方充值】Gemini Ultra 20x 30TB 一个月（质保订阅/新老号可充）"
+    ],
+    "description": "Google Gemini Ultra 20x 新老号通用版（约 Pro 20 倍重度推理与 Antigravity 配额 + 30TB Google One 云空间 + Veo/Flow）1 个月个人原号自助兑换码（CDK），免交密码。支持新老个人谷歌账号（曾开过会员只要当前已到期无生效订阅即可充），兑换前须退出家庭",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gemini-ultra-20x-30tb-2",
+    "name": "土区Gemini Ultra 20x 30TB 一个月(质保订阅/只能冲新号)",
+    "category": "ai-subscription",
+    "aliases": [
+      "土区Gemini Ultra 20x 30TB 一个月(质保订阅/只能冲新号)",
+      "【卡冲官方充值】土区Gemini Ultra 20x 30TB 一个月（质保订阅/只能冲新号）"
+    ],
+    "description": "Google Gemini Ultra 20x 纯新号版（约 Pro 20 倍重度推理与 Antigravity 配额 + 30TB Google One 云空间 + Veo/Flow）1 个月个人原号兑换码（CDK），免交密码。仅限从未开通过任何会员的纯新个人谷歌号（曾开过会员的老号请选「新老号可充」版），兑换前须退",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gemini-ultra-5x-20tb",
+    "name": "Gemini Ultra 5x 20TB 一个月(质保订阅)",
+    "category": "ai-subscription",
+    "aliases": [
+      "Gemini Ultra 5x 20TB 一个月(质保订阅)",
+      "【卡冲官方充值】Gemini Ultra 5x 20TB 一个月（质保订阅）"
+    ],
+    "description": "Google Gemini Ultra 5x（约 Pro 5 倍高阶用量 + 20TB 云空间 + Veo/Flow）1 个月个人原号兑换码（CDK），免交密码。仅限无会员普通个人谷歌号，兑换前须退出家庭组并在 payments.google.com 核对目标号后关闭旧付款资料；享 30 天订阅质保。",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-businessteam-pro5x-cpamc-sub2api-json-tg-b-s-tal",
+    "name": "BusinessTeam Pro5x支持CpaMC、Sub2api-Json / 如果你有大量需求可以找管理TG: @b_s_talk",
+    "category": "other",
+    "aliases": [
+      "BusinessTeam Pro5x支持CpaMC、Sub2api-Json / 如果你有大量需求可以找管理TG: @b_s_talk",
+      "Business🚀Team Pro5x🔥支持CpaMC、Sub2api-Json"
+    ],
+    "description": "质保首登。 僅在購買後1個小時訂單， 如果你購買後出現問題請及時告聯繫客服處理退貨 ※速刷商品 不提供售後，請注意!pro 5x过期不影響使用",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-chatgpt-pro5x-100",
+    "name": "ChatGPT Pro5X (100刀) 卡付代充 同步官方售后 / 智利区",
+    "category": "ai-subscription",
+    "aliases": [
+      "ChatGPT Pro5X (100刀) 卡付代充 同步官方售后 / 智利区",
+      "ChatGPT Pro5X (100刀) 卡付代充 同步官方售后"
+    ],
+    "description": "正规卡付代充 同步官方售后 智利区只能在账号为个人免费版时可充值 需要从菲区plus升级到Pro的用户请选菲区 质保订阅 封号无售后 卡密一经售出使用过的不退不换 充值网站: deem2.xyz",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-chatgpt-pro5x-100-2",
+    "name": "ChatGPT Pro5X (100刀) 卡付代充 同步官方售后 / 菲区",
+    "category": "ai-subscription",
+    "aliases": [
+      "ChatGPT Pro5X (100刀) 卡付代充 同步官方售后 / 菲区",
+      "ChatGPT Pro5X (100刀) 卡付代充 同步官方售后"
+    ],
+    "description": "正规卡付代充 同步官方售后 智利区只能在账号为个人免费版时可充值 需要从菲区plus升级到Pro的用户请选菲区 质保订阅 封号无售后 卡密一经售出使用过的不退不换 充值网站: deem2.xyz",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-codex-cdk",
+    "name": "codex 接码 美国实卡包来码 一次用cdk",
+    "category": "other",
+    "aliases": [
+      "codex 接码 美国实卡包来码 一次用cdk",
+      "【codex 接码 】美国实卡包来码 一次用cdk"
+    ],
+    "description": "下单会自动发送cdk与兌换页面 提示 “你输入的电话号码无效。请检查后重试。” 是你账号问题和手机号无关 已经论证清楚了 同一个手机号给正常的账号可以绑定 风控号就会有这个提示 请更换账号再接码 而不是不停的换手机号 换啥手机号都绑不上的",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-chatgpt-pro-20x-200",
+    "name": "ChatGpt Pro 20x (200刀)菲区官方代充 同步官方售后",
+    "category": "ai-subscription",
+    "aliases": [
+      "ChatGpt Pro 20x (200刀)菲区官方代充 同步官方售后",
+      "ChatGpt Pro 20x （200刀）菲区官方代充  同步官方售后"
+    ],
+    "description": "支持菲区plus Pro 5x 升级",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gplus-1-3-free-2fa",
+    "name": "Gplus 半价资格号 1-3月随机 一半优惠Free号可改密码2fa 请先阅读说明再下单",
+    "category": "other",
+    "aliases": [
+      "Gplus 半价资格号 1-3月随机 一半优惠Free号可改密码2fa 请先阅读说明再下单",
+      "【Gplus 半价资格号】 1-3月随机 一半优惠Free号可改密码2fa 请先阅读说明再下单"
+    ],
+    "description": "由于官方风控加紧 目前登录账号会小概率出现邮箱验证 此商品只适合会用token登录的用户下单 免手动获取rt/session 点击直达 网页登录需自行准备插件 不会用不要拍 无售后 此商品为 半价优惠资格Free账号 需要自己支付开通plus 只保证有半价优惠资格 1小时内完成首登检查账号有没有半价资格 如果遇到掉资格",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gemini-ultra-5x",
+    "name": "Gemini Ultra 5x 正规卡付代充",
+    "category": "ai-subscription",
+    "aliases": [
+      "Gemini Ultra 5x 正规卡付代充"
+    ],
+    "description": "充到google账号 只能在无订阅状态下充值 覆盖不了订阅",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-ios-gemini-ultra-20x-ios",
+    "name": "iOS Gemini Ultra 20x 月卡iOS官方代充 质保订阅",
+    "category": "ai-subscription",
+    "aliases": [
+      "iOS Gemini Ultra 20x 月卡iOS官方代充 质保订阅",
+      "【iOS】Gemini Ultra 20x 月卡iOS官方代充 质保订阅"
+    ],
+    "description": "账号需在无订阅状态",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-openai-codex-2",
+    "name": "短效接码 OpenAI Codex 接码",
+    "category": "ai-subscription",
+    "aliases": [
+      "短效接码 OpenAI Codex 接码",
+      "【短效接码】OpenAI Codex 接码"
+    ],
+    "description": "【短效接码】OpenAI Codex 接码 · 1额度 = 1次接码。 · 无售后，无质保，售出无退换，请确保环境为家宽节点，并且环境干净才可成功接码！ · 无售后",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-plus-cdk-1-3",
+    "name": "卡充 美区 Grok Plus CDK · 1 个月",
+    "category": "ai-subscription",
+    "aliases": [
+      "卡充 美区 Grok Plus CDK · 1 个月",
+      "【卡充】美区 Grok Plus CDK · 1 个月"
+    ],
+    "description": "【卡充】美区 Grok Plus CDK · 1 个月 · 美区 Grok Plus · 月付 1 个月 · 本人账号兑换 · 基础周额度，支持 Grok 对话、生图和 Grok Build 编程。关联 X 后可用创作者工具，时间线广告更少。 · 订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-22-24-3",
+    "name": "人机邮箱 普号22-24年(需申诉)",
+    "category": "account",
+    "aliases": [
+      "人机邮箱 普号22-24年(需申诉)",
+      "【人机邮箱】普号22-24年（需申诉）"
+    ],
+    "description": "【人机邮箱】普号22-24年（需申诉） · 封禁号 需申诉 无质保。。会玩的可以买",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-super-cdk-1-2",
+    "name": "卡充 美区 Grok Super CDK · 1 个月",
+    "category": "ai-subscription",
+    "aliases": [
+      "卡充 美区 Grok Super CDK · 1 个月",
+      "【卡充】美区 Grok Super CDK · 1 个月"
+    ],
+    "description": "【卡充】美区 Grok Super CDK · 1 个月 · 美区 Grok Super · 月付 1 个月 · 本人账号兑换 · 周额度为 Plus 的 15 倍，高峰期响应更快。含视频生成、Grok Bot 和云端编程智能体，关联 X 后享 Premium+ 权益。 · 订阅提前失效的质保期为 30 天，账号封禁不",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-22-24-4",
+    "name": "人机邮箱 美区普号22-24年(需申诉)",
+    "category": "account",
+    "aliases": [
+      "人机邮箱 美区普号22-24年(需申诉)",
+      "【人机邮箱】美区普号22-24年（需申诉）"
+    ],
+    "description": "【人机邮箱】美区普号22-24年（需申诉） · 封禁号需申诉。无质保。。会玩的可以买",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-plus-cdk-1-4",
+    "name": "卡充 美区 Grok Plus CDK · 1 年",
+    "category": "ai-subscription",
+    "aliases": [
+      "卡充 美区 Grok Plus CDK · 1 年",
+      "【卡充】美区 Grok Plus CDK · 1 年"
+    ],
+    "description": "【卡充】美区 Grok Plus CDK · 1 年 · 美区 Grok Plus · 年付 12 个月 · 本人账号兑换 · 基础周额度，支持 Grok 对话、生图和 Grok Build 编程。关联 X 后可用创作者工具，时间线广告更少。 · 订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-claude-claude-ultra",
+    "name": "Claude 一个月Claude Ultra充值",
+    "category": "ai-subscription",
+    "aliases": [
+      "Claude 一个月Claude Ultra充值",
+      "【Claude】一个月Claude Ultra充值"
+    ],
+    "description": "【Claude】一个月Claude Ultra充值 · 封号不保，封号不保，封号不保，充值不会进行登录，都是直接充值到账号上的！ · 请用已通过 KYC 的 Claude 账号充值。谷歌系统支付封控比较严重 充值失败的话请继续提交！",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-ultra-cdk-1-2",
+    "name": "卡充 美区 Grok Ultra CDK · 1 个月",
+    "category": "ai-subscription",
+    "aliases": [
+      "卡充 美区 Grok Ultra CDK · 1 个月",
+      "【卡充】美区 Grok Ultra CDK · 1 个月"
+    ],
+    "description": "【卡充】美区 Grok Ultra CDK · 1 个月 · 美区 Grok Ultra · 月付 1 个月 · 本人账号兑换 · 周额度为 Plus 的 50 倍，高峰期优先使用。含视频生成、Grok Bot 和云端编程智能体，关联 X 后享 Premium+ 权益。 · 订阅提前失效的质保期为 30 天，账号封禁不",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gemini-plus",
+    "name": "Gemini Plus 正价代充一个月(质保订阅)",
+    "category": "ai-subscription",
+    "aliases": [
+      "Gemini Plus 正价代充一个月(质保订阅)",
+      "【Gemini Plus】正价代充一个月（质保订阅）"
+    ],
+    "description": "【Gemini Plus】正价代充一个月（质保订阅） · 兑换网站 · 提交充值任务后保存任务号，可在兑换站查询进度。 · 质保订阅，订阅期间如有异常，请凭订单号联系客服处理。",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-claude-kyc-3",
+    "name": "Claude 过 KYC 服务(需自备链接)",
+    "category": "ai-subscription",
+    "aliases": [
+      "Claude 过 KYC 服务(需自备链接)",
+      "【Claude】过 KYC 服务（需自备链接）"
+    ],
+    "description": "【Claude】过 KYC 服务（需自备链接） · 服务内容 · Claude KYC 验证服务，100 元/次，处理买家提供链接对应的 KYC 验证。",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gemini-ultra-5x-2",
+    "name": "Gemini Ultra 5x 正价代充一个月(质保订阅)",
+    "category": "ai-subscription",
+    "aliases": [
+      "Gemini Ultra 5x 正价代充一个月(质保订阅)",
+      "【Gemini Ultra 5x】正价代充一个月（质保订阅）"
+    ],
+    "description": "【Gemini Ultra 5x】正价代充一个月（质保订阅） · 提交充值任务后保存任务号，可在兑换站查询进度。 · 充值完成后，登录自己的 Google 账号核对 Gemini Ultra 5x 订阅状态。 · 质保订阅，订阅期间如有异常，请凭订单号联系客服处理。",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gemini-ultra-20x",
+    "name": "Gemini Ultra 20x 正价代充一个月(质保订阅)",
+    "category": "ai-subscription",
+    "aliases": [
+      "Gemini Ultra 20x 正价代充一个月(质保订阅)",
+      "【Gemini Ultra 20x】正价代充一个月（质保订阅）"
+    ],
+    "description": "【Gemini Ultra 20x】正价代充一个月（质保订阅） · 提交充值任务后保存任务号，可在兑换站查询进度。 · 充值完成后，登录自己的 Google 账号核对 Gemini Ultra 20x 订阅状态。 · 质保订阅，订阅期间如有异常，请凭订单号联系客服处理。",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-premium-cdk",
+    "name": "Grok Premium CDK",
+    "category": "ai-subscription",
+    "aliases": [
+      "Grok Premium CDK",
+      "【官方充值】Grok Premium CDK"
+    ],
+    "description": "正价代充，账号不可在宽限期， 会员不可以升级，不可覆盖，必须是无订阅的号，代充值，非成品号 会有各别黑号拒付，如遇到可重试，多次重试失败后，请更换账号充值 30 天质保掉订阅，封号不质保不售后 付款的时候注意加上网络手续费 否则不会自动回调",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-premium-cdk-2",
+    "name": "美区 Grok Premium CDK",
+    "category": "ai-subscription",
+    "aliases": [
+      "美区 Grok Premium CDK",
+      "【卡冲官方充值】美区 Grok Premium CDK"
+    ],
+    "description": "美区 Grok Premium 官方卡冲 CDK，一份订阅含 Grok、Cursor、X Premium 三合一权益（The X Subscription）。卡付带账单，会员不可覆盖，30 天质保。",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-premium",
+    "name": "美区 Grok Premium 一年(质保订阅)",
+    "category": "ai-subscription",
+    "aliases": [
+      "美区 Grok Premium 一年(质保订阅)",
+      "【卡冲官方充值】美区 Grok Premium 一年（质保订阅）"
+    ],
+    "description": "美区 Grok Premium 一年官方卡冲 CDK：一份订阅含 SuperGrok、Cursor Pro、X Premium+（推特蓝 V+）三合一权益（The X Subscription），订阅期一年。卡付带账单，会员不可覆盖。",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-premium-cdk-1",
+    "name": "卡充 美区 Grok Premium CDK · 1 个月",
+    "category": "ai-subscription",
+    "aliases": [
+      "卡充 美区 Grok Premium CDK · 1 个月",
+      "【卡充】美区 Grok Premium CDK · 1 个月"
+    ],
+    "description": "【卡充】美区 Grok Premium CDK · 1 个月 · 美区 Grok Premium · 月付 1 个月 · 本人账号兑换 · 周额度为 Plus 的 4 倍，支持视频生成、Grok Bot、云端编程智能体和代码审查。关联 X 后享 Premium+ 权益。 · 订阅提前失效的质保期为 30 天，账号封禁不",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-grok-premium-cdk-1-2",
+    "name": "卡充 美区 Grok Premium CDK · 1 年",
+    "category": "ai-subscription",
+    "aliases": [
+      "卡充 美区 Grok Premium CDK · 1 年",
+      "【卡充】美区 Grok Premium CDK · 1 年"
+    ],
+    "description": "【卡充】美区 Grok Premium CDK · 1 年 · 美区 Grok Premium · 年付 12 个月 · 本人账号兑换 · 周额度为 Plus 的 4 倍，支持视频生成、Grok Bot、云端编程智能体和代码审查。关联 X 后享 Premium+ 权益。 · 订阅提前失效的质保期为 30 天，账号封禁不",
     "tags": [
       "自动采集"
     ],

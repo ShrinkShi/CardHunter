@@ -53,9 +53,11 @@ CardHunter/
 │  ├─ import-feed.ts               # Feed 导入
 │  ├─ smoke-ui.mjs                 # 浏览器交互冒烟测试（playwright-core + 本机 Chrome）
 │  └─ collect/
-│     ├─ taxonomy.ts               # 标题清洗、品类推断、交付方式推断、标准商品匹配规则
+│     ├─ taxonomy.ts               # 标题清洗、品类推断、交付方式推断、标准商品匹配规则、档位/多倍档位判断
+│     ├─ resolve-product.ts        # 规格优先的标准商品匹配 + 自定义商品解析（两个适配器共用）
 │     ├─ dujiao.ts                 # 独角数卡公开商品接口采集器（映射 + CLI）
-│     └─ run-collectors.ts         # 依次运行 registry 中启用的来源
+│     ├─ public-products.ts        # 公开商品接口采集器（/api/products，如猫咔 CatCard）
+│     └─ run-collectors.ts         # 依次运行 registry 中启用的来源（按 platform 分发）
 ├─ config/collector-sources.json   # 采集来源登记表（id / name / baseUrl / platform / enabled）
 ├─ data/feeds/                     # 采集器输出的 feed JSON（data/feeds/<id>.json）
 ├─ data/history/                   # 每次导入记录的价格历史快照（data/history/<shopId>.json）

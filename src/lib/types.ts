@@ -4,7 +4,7 @@ export type DeliveryType = "auto" | "recharge" | "account" | "cdkey" | "invite" 
 
 export type StockStatus = "in_stock" | "low_stock" | "out_of_stock" | "unknown";
 
-export type ShopPlatform = "dujiaoka" | "ldxp" | "kami" | "self-hosted" | "other";
+export type ShopPlatform = "dujiaoka" | "ldxp" | "kami" | "self-hosted" | "public-api" | "other";
 
 export type ShopStatus = "active" | "unstable" | "offline" | "unknown";
 

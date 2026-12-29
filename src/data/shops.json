@@ -513,7 +513,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T10:32:12.777Z",
+    "lastCheckedAt": "2026-12-29T11:08:30.873Z",
     "featured": false,
     "isDemo": false
   },
@@ -544,7 +544,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T10:32:15.189Z",
+    "lastCheckedAt": "2026-12-29T11:08:32.025Z",
     "featured": false,
     "isDemo": false
   },
@@ -574,7 +574,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T10:32:18.261Z",
+    "lastCheckedAt": "2026-12-29T11:08:34.039Z",
     "featured": false,
     "isDemo": false
   },
@@ -605,7 +605,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T10:32:19.814Z",
+    "lastCheckedAt": "2026-12-29T11:08:35.617Z",
     "featured": false,
     "isDemo": false
   },
@@ -638,7 +638,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T10:32:21.387Z",
+    "lastCheckedAt": "2026-12-29T11:08:36.731Z",
     "featured": false,
     "isDemo": false
   },
@@ -668,7 +668,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T10:32:23.524Z",
+    "lastCheckedAt": "2026-12-29T11:08:38.567Z",
     "featured": false,
     "isDemo": false
   },
@@ -701,7 +701,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T10:32:24.410Z",
+    "lastCheckedAt": "2026-12-29T11:08:39.520Z",
     "featured": false,
     "isDemo": false
   },
@@ -732,7 +732,39 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T10:32:25.340Z",
+    "lastCheckedAt": "2026-12-29T11:08:40.529Z",
+    "featured": false,
+    "isDemo": false
+  },
+  {
+    "id": "catcard",
+    "name": "猫咔 CatCard",
+    "domain": "catcard.uk",
+    "url": "https://catcard.uk",
+    "platform": "public-api",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "ai-api",
+      "network",
+      "account"
+    ],
+    "description": "猫咔 CatCard：通过公开商品接口（/api/products）自动采集（32 个商品条目）。",
+    "tags": [
+      "自动采集",
+      "公开商品接口"
+    ],
+    "deliveryTypes": [
+      "account",
+      "recharge",
+      "cdkey"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T11:08:41.618Z",
     "featured": false,
     "isDemo": false
   }

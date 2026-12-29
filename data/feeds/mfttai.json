@@ -26,9 +26,23 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T10:32:15.189Z"
+    "lastCheckedAt": "2026-12-29T11:08:32.025Z"
   },
-  "products": [],
+  "products": [
+    {
+      "id": "x-grok-premium-cdk",
+      "name": "Grok Premium CDK",
+      "category": "ai-subscription",
+      "aliases": [
+        "Grok Premium CDK",
+        "【官方充值】Grok Premium CDK"
+      ],
+      "description": "正价代充，账号不可在宽限期， 会员不可以升级，不可覆盖，必须是无订阅的号，代充值，非成品号 会有各别黑号拒付，如遇到可重试，多次重试失败后，请更换账号充值 30 天质保掉订阅，封号不质保不售后 付款的时候注意加上网络手续费 否则不会自动回调",
+      "tags": [
+        "自动采集"
+      ]
+    }
+  ],
   "offers": [
     {
       "id": "offer-mfttai-201e2c9e",
@@ -43,7 +57,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-2023de1d",
@@ -58,7 +72,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-773e4d99",
@@ -73,7 +87,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-77389c1a",
@@ -88,7 +102,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-773dbcb5",
@@ -103,7 +117,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-74ccf248",
@@ -118,7 +132,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-6118099b",
@@ -133,7 +147,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-611bd724",
@@ -148,7 +162,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-611625a5",
@@ -163,7 +177,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-611b4640",
@@ -178,7 +192,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-920f3485",
@@ -193,7 +207,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-920b66fc",
@@ -208,7 +222,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-92098306",
@@ -223,7 +237,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-920ea3a1",
@@ -238,12 +252,12 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
-      "id": "offer-mfttai-7205743c",
+      "id": "offer-mfttai-3739d3f8",
       "productId": "chatgpt-pro",
-      "title": "菲区 ChatGPT Pro 200 CDK 续费",
+      "title": "仅订阅未过期 菲区 ChatGPT Pro 200 CDK 续费",
       "price": 990,
       "stock": null,
       "stockStatus": "low_stock",
@@ -253,7 +267,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-24e57f1f",
@@ -268,7 +282,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-24e748d2",
@@ -283,7 +297,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-24e39b29",
@@ -298,7 +312,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-24e94ca8",
@@ -313,12 +327,12 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
-      "id": "offer-mfttai-cd614f5e",
+      "id": "offer-mfttai-f8e051ca",
       "productId": "chatgpt-plus",
-      "title": "ChatGPT Plus CDK",
+      "title": "IOS 充值 ChatGPT Plus CDK",
       "price": 122,
       "stock": null,
       "stockStatus": "in_stock",
@@ -328,12 +342,12 @@
         "GPT IOS",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
-      "id": "offer-mfttai-61183c65",
+      "id": "offer-mfttai-7169f631",
       "productId": "chatgpt-pro",
-      "title": "ChatGPT Pro 100 CDK / 标准",
+      "title": "IOS 充值 ChatGPT Pro 100 CDK / 标准",
       "price": 605,
       "stock": null,
       "stockStatus": "in_stock",
@@ -343,12 +357,12 @@
         "GPT IOS",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
-      "id": "offer-mfttai-4b1f32ca",
+      "id": "offer-mfttai-28f69d16",
       "productId": "chatgpt-pro",
-      "title": "ChatGPT Pro 200 CDK",
+      "title": "IOS 充值 ChatGPT Pro 200 CDK",
       "price": 1280,
       "stock": null,
       "stockStatus": "low_stock",
@@ -358,12 +372,12 @@
         "GPT IOS",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
-      "id": "offer-mfttai-320de90d",
+      "id": "offer-mfttai-0fe55359",
       "productId": "chatgpt-pro",
-      "title": "ChatGPT Pro 500 CDK",
+      "title": "IOS 充值 ChatGPT Pro 500 CDK",
       "price": 3110,
       "stock": null,
       "stockStatus": "low_stock",
@@ -373,12 +387,12 @@
         "GPT IOS",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
-      "id": "offer-mfttai-4f0041fd",
-      "productId": "x-b50d2499",
-      "title": "接码服务",
+      "id": "offer-mfttai-381f843c",
+      "productId": "x-codex-4",
+      "title": "Codex 专用 接码服务",
       "price": 4,
       "stock": null,
       "stockStatus": "in_stock",
@@ -388,7 +402,7 @@
         "GPT 接码",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-2b65aafe",
@@ -403,7 +417,7 @@
         "GPT Codex 额度",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-06aa961c",
@@ -418,7 +432,7 @@
         "GPT Codex 额度",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-d96e1ac8",
@@ -433,7 +447,7 @@
         "GPT Codex 额度",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-c5afefa9",
@@ -448,7 +462,7 @@
         "GPT Codex 额度",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-46931f6e",
@@ -463,12 +477,12 @@
         "GPT Codex 额度",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
-      "id": "offer-mfttai-51fe616a",
+      "id": "offer-mfttai-0ff821fd",
       "productId": "chatgpt-plus",
-      "title": "菲区 ChatGPT plus CDK",
+      "title": "半价号专用 菲区 ChatGPT plus CDK",
       "price": 56,
       "stock": null,
       "stockStatus": "in_stock",
@@ -478,7 +492,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-f70ff9c4",
@@ -493,12 +507,12 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
-      "id": "offer-mfttai-4bfd32f3",
+      "id": "offer-mfttai-3c702ddf",
       "productId": "chatgpt-plus",
-      "title": "ChatGPT plus 年卡 CDK",
+      "title": "IOS 充值 ChatGPT plus 年卡 CDK",
       "price": 1280,
       "stock": 1,
       "stockStatus": "low_stock",
@@ -508,7 +522,7 @@
         "GPT IOS",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-c7a77492",
@@ -523,11 +537,11 @@
         "Grok 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
-      "id": "offer-mfttai-6bdf9c07",
-      "productId": "grok-supergrok",
+      "id": "offer-mfttai-20d47968",
+      "productId": "x-grok-premium-cdk",
       "title": "Grok Premium CDK",
       "price": 200,
       "stock": null,
@@ -538,7 +552,7 @@
         "Grok 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-4a032a88",
@@ -553,7 +567,7 @@
         "Grok 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-23641ada",
@@ -568,7 +582,7 @@
         "Grok 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-405663d1",
@@ -583,7 +597,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-0b5d965d",
@@ -598,7 +612,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-26b6c701",
@@ -613,7 +627,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-fb8073ae",
@@ -628,7 +642,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     },
     {
       "id": "offer-mfttai-0b5c7b49",
@@ -643,7 +657,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:32:15.189Z"
+      "updatedAt": "2026-12-29T11:08:32.025Z"
     }
   ],
   "full": true

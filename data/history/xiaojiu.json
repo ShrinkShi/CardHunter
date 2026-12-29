@@ -347,6 +347,352 @@
           "delivery": "cdkey"
         }
       ]
+    },
+    {
+      "at": "2026-12-29T11:05:50.861Z",
+      "offers": [
+        {
+          "productId": "chatgpt-go",
+          "title": "gpt go 印区卡冲 官方正规代充 / gpt go",
+          "price": 35,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "GPT Pro 100 智利区卡冲 / GPT Pro 100",
+          "price": 630,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "GPT Pro 200 菲律宾区卡冲 / GPT Pro 200",
+          "price": 1000,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "GPT Pro 500 菲区卡冲 / GPT Pro 500",
+          "price": 3020,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-max",
+          "title": "Claude max 20x / claude max20x",
+          "price": 1450,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-max",
+          "title": "Claude max5x (质保订阅) / Claude max5x",
+          "price": 720,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-pro",
+          "title": "Claude pro / Claude pro",
+          "price": 142,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini Pro 5TB 一个月(质保订阅)",
+          "price": 125,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "grok-supergrok",
+          "title": "美区 Grok Premium 一年(质保订阅) / Premium 一年会员",
+          "price": 2080,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "grok-supergrok",
+          "title": "美区 Grok Premium CDK / 美区 Grok Premium CDK",
+          "price": 200,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-chat-gpt-business-30-5x-team-plus",
+          "title": "Chat gpt business母号代充(质保30天) / 5x team+plus",
+          "price": 910,
+          "stockStatus": "in_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "x-chat-gpt-business-30-team",
+          "title": "Chat gpt business母号代充(质保30天) / 双标准team",
+          "price": 315,
+          "stockStatus": "in_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "x-codex",
+          "title": "Codex额度 / codex 1000额度",
+          "price": 275,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-codex",
+          "title": "Codex额度 / codex 2500额度",
+          "price": 680,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-codex",
+          "title": "Codex额度 / codex 250额度",
+          "price": 73,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-codex",
+          "title": "Codex额度 / codex 500额度",
+          "price": 142,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gemini-ultra-20x-30tb",
+          "title": "Gemini Ultra 20x 30TB 一个月(质保订阅/新老号可充)",
+          "price": 1360,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-gemini-ultra-20x-30tb-2",
+          "title": "土区Gemini Ultra 20x 30TB 一个月(质保订阅/只能冲新号)",
+          "price": 1250,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-gemini-ultra-5x-20tb",
+          "title": "Gemini Ultra 5x 20TB 一个月(质保订阅)",
+          "price": 635,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-gpt-pro-100-pro-100",
+          "title": "GPT Pro 100 菲律宾区卡冲 / Pro 100",
+          "price": 650,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-grok-plus",
+          "title": "美区 Grok plus 一年(质保订阅) / plus 一年会员",
+          "price": 555,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-grok-plus-cdk-2",
+          "title": "美区 Grok Plus CDK / 美区 Grok Plus CDK",
+          "price": 51,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-grok-super-cdk-2",
+          "title": "美区 Grok Super CDK / 美区 Grok Super CDK",
+          "price": 660,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-grok-ultra-cdk-grok-ultra-cdk",
+          "title": "美区 Grok Ultra CDK / 美区 Grok Ultra CDK",
+          "price": 1288,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T11:08:47.176Z",
+      "offers": [
+        {
+          "productId": "chatgpt-go",
+          "title": "gpt go 印区卡冲 官方正规代充 / gpt go",
+          "price": 35,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "GPT Pro 100 智利区卡冲 / GPT Pro 100",
+          "price": 630,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "GPT Pro 200 菲律宾区卡冲 / GPT Pro 200",
+          "price": 1000,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "GPT Pro 500 菲区卡冲 / GPT Pro 500",
+          "price": 3020,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-max",
+          "title": "Claude max 20x / claude max20x",
+          "price": 1450,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-max",
+          "title": "Claude max5x (质保订阅) / Claude max5x",
+          "price": 720,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-pro",
+          "title": "Claude pro / Claude pro",
+          "price": 142,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini Pro 5TB 一个月(质保订阅)",
+          "price": 125,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-chat-gpt-business-30-5x-team-plus",
+          "title": "Chat gpt business母号代充(质保30天) / 5x team+plus",
+          "price": 910,
+          "stockStatus": "in_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "x-chat-gpt-business-30-team",
+          "title": "Chat gpt business母号代充(质保30天) / 双标准team",
+          "price": 315,
+          "stockStatus": "in_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "x-codex",
+          "title": "Codex额度 / codex 1000额度",
+          "price": 275,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-codex",
+          "title": "Codex额度 / codex 2500额度",
+          "price": 680,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-codex",
+          "title": "Codex额度 / codex 250额度",
+          "price": 73,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-codex",
+          "title": "Codex额度 / codex 500额度",
+          "price": 142,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gemini-ultra-20x-30tb",
+          "title": "Gemini Ultra 20x 30TB 一个月(质保订阅/新老号可充)",
+          "price": 1360,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-gemini-ultra-20x-30tb-2",
+          "title": "土区Gemini Ultra 20x 30TB 一个月(质保订阅/只能冲新号)",
+          "price": 1250,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-gemini-ultra-5x-20tb",
+          "title": "Gemini Ultra 5x 20TB 一个月(质保订阅)",
+          "price": 635,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-gpt-pro-100-pro-100",
+          "title": "GPT Pro 100 菲律宾区卡冲 / Pro 100",
+          "price": 650,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-grok-plus",
+          "title": "美区 Grok plus 一年(质保订阅) / plus 一年会员",
+          "price": 555,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-grok-plus-cdk-2",
+          "title": "美区 Grok Plus CDK / 美区 Grok Plus CDK",
+          "price": 51,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-grok-premium",
+          "title": "美区 Grok Premium 一年(质保订阅) / Premium 一年会员",
+          "price": 2080,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-grok-premium-cdk-2",
+          "title": "美区 Grok Premium CDK / 美区 Grok Premium CDK",
+          "price": 200,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-grok-super-cdk-2",
+          "title": "美区 Grok Super CDK / 美区 Grok Super CDK",
+          "price": 660,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-grok-ultra-cdk-grok-ultra-cdk",
+          "title": "美区 Grok Ultra CDK / 美区 Grok Ultra CDK",
+          "price": 1288,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        }
+      ]
     }
   ]
 }
