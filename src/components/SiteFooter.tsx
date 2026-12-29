@@ -14,6 +14,14 @@ const dataLinks = [
   { href: "/guide#data", label: "数据来源与更新" },
   { href: "/guide#risk", label: "风险边界" },
   { href: "https://github.com/ShrinkShi/CardHunter", label: "GitHub 仓库" },
+  {
+    href: "https://github.com/ShrinkShi/CardHunter/issues/new?template=shop-submission.yml",
+    label: "提交卡网",
+  },
+  {
+    href: "https://github.com/ShrinkShi/CardHunter/issues/new?template=feedback.yml",
+    label: "问题反馈",
+  },
 ];
 
 export function SiteFooter() {

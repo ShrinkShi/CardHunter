@@ -347,6 +347,15 @@ npm run audit:prices -- --strict # 出现"疑似误归类"报价时以非零状�
 
 > 注：`cleanTitle` 会保留含"补差价 / 定金 / 补款"的括号说明（即使括号里有"客服"），避免丢失"需补差价"这类价格条件；对应的报价行会显示「需补差价」徽标。
 
+## 提交新卡网 / 数据纠错
+
+仓库提供 GitHub Issue 表单（`.github/ISSUE_TEMPLATE/`）：
+
+- **提交卡网**（`shop-submission.yml`）：店铺名称、地址、系统类型、品类、备注与合规确认；
+- **问题反馈 / 数据纠错**（`feedback.yml`）：数据纠错、归类有误、链接失效、搜索问题、功能建议。
+
+页脚与指南页（`/guide`）都有入口。审核通过后把来源登记到 `config/collector-sources.json` 并采集，或在 `config/product-overrides.json` / 规则中修正归类。
+
 ## 合规与频率
 
 - 只访问**公开**商品接口 / 公开页面，不绕过登录、验证码或付费墙；

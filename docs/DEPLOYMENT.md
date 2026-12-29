@@ -75,9 +75,11 @@ docker run --rm -p 3000:3000 \
 - Vercel 上商品页 / 卡网页是构建期静态页面，价格历史在构建时读取 `data/history/`；要更新数据，需要在本地或 CI 重新采集、提交数据后再触发部署；
 - 采集脚本（`npm run collect:all`）不要放到 Vercel 的构建命令里（构建环境不保证能访问各卡网站点，且会让构建变慢）；建议本地或 CI 执行后提交 `src/data/`、`data/feeds/`、`data/history/`。
 
-## 定时采集（可选，GitHub Actions 思路）
+## 定时采集（GitHub Actions）
 
-仓库**没有**内置自动提交的 workflow；如果你希望每天自动采集并提交数据，可以在自己的仓库里添加一个 workflow（示例，按需调整）：
+仓库内置了 `.github/workflows/collect.yml`：**手动触发**（Actions → collect-prices → Run workflow）会依次执行 `collect:all` → `import:feed` → `data:validate` → `audit:prices --strict` → `npm test`，并用 `peter-evans/create-pull-request` 自动创建 / 更新 PR（分支 `collect/prices`），合并前可审查价格变化。
+
+如需**每天自动**采集：编辑 workflow，取消 `schedule:` 三行注释（默认每天 10:17 北京时间）。启用前请确认各来源站点允许程序访问、并接受偶发的采集失败（失败时不会产生 PR）。
 
 ```yaml
 name: collect-prices

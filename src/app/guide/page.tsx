@@ -178,6 +178,27 @@ export default function GuidePage() {
             <p>
               重新生成演示数据可运行 <code>node scripts/seed-demo-data.mjs</code>（固定随机种子，结果可复现）。
             </p>
+            <p>
+              发现新的卡网或数据有误？欢迎通过 GitHub Issue 提交：
+              <a
+                href="https://github.com/ShrinkShi/CardHunter/issues/new?template=shop-submission.yml"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="ch-link"
+              >
+                提交卡网
+              </a>
+              、
+              <a
+                href="https://github.com/ShrinkShi/CardHunter/issues/new?template=feedback.yml"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="ch-link"
+              >
+                问题反馈 / 数据纠错
+              </a>
+              。审核后会录入 <code>config/collector-sources.json</code> 或修正数据。
+            </p>
 
             <h2 id="risk">风险边界</h2>
             <ul>

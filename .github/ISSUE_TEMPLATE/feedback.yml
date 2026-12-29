@@ -1,0 +1,35 @@
+name: 问题反馈 / 数据纠错
+description: 报告搜索问题、数据错误（价格 / 库存 / 归类 / 链接失效）或功能建议
+title: "[反馈] "
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 反馈类型
+      options:
+        - 数据纠错（价格 / 库存 / 标题）
+        - 商品归类有误
+        - 链接失效 / 店铺异常
+        - 搜索 / 排序问题
+        - 功能建议
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: 相关页面或搜索词
+      placeholder: 例如：搜索「ChatGPT Plus」/ /products/chatgpt-plus / /shops/ac-card
+  - type: textarea
+    id: detail
+    attributes:
+      label: 详细描述
+      placeholder: 看到了什么、期望是什么；如涉及数据纠错，请附上原站截图或说明
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 其他信息（可选）
+      placeholder: 浏览器 / 设备、复现步骤等

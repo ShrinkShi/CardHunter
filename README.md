@@ -54,6 +54,8 @@ CardHunter 想解决的是「**我想买某个东西，哪家卡网在卖、多�
 | 卡网大全 / 卡网页 | 按品类浏览卡网；店铺概况、在售商品、最近更新报价、风险提示、联系方式与支付方式 |
 | 使用指南 | 搜索原理、数据接入方式、风险边界的可读说明（`/guide`） |
 | 数据看板 | `/status`：数据集规模、每家卡网的报价 / 有货 / 最近核验 / 历史快照数、采集来源登记表与启用状态 |
+| 社区补充 | GitHub Issue 表单：`提交卡网`（店铺名称 / 地址 / 系统类型 / 品类）与 `问题反馈 / 数据纠错`；页脚与指南页均有入口 |
+| 采集 workflow | `.github/workflows/collect.yml`：手动触发（workflow_dispatch）→ 采集 / 导入 / 校验 / 最低价审计 / 测试 → 自动创建或更新 PR（可取消注释启用每日定时） |
 | 检索 API | `/api/search`、`/api/suggest`、`/api/overview`，见 [docs/API.md](docs/API.md) |
 | 数据工具 | 数据校验、统计、演示数据生成器、Feed 导入脚本（`npm run data:validate` 等）；自定义商品合并工具（`npm run merge:product`）；最低价审计（`npm run audit:prices`，列出每个标准商品最便宜的有货报价并标记疑似误归类 / 附带条件） |
 | 采集器 | 三种公开接口采集器（`npm run collect:all`，共 23 家来源）：独角数卡 `/api/v1/public/products`（8 家）、公开商品接口 `/api/products`（猫咔 CatCard）、Kami 风格卡密站 `/user/api/index/commodity`（14 家）；自动匹配标准商品（规格优先；多倍档位 5X/20X/50X 有专属标准商品，如 ChatGPT Pro 20X、Gemini Ultra 5x，没有专属商品时不归入基础档位；第三方号池 / 额度包 / ChatGPT Free 普号 / Codex 授权类不误归为标准订阅）、为无法匹配的商品生成自定义条目、推断品类与交付方式，输出 feed JSON 后导入；完整 feed 导入时替换该店旧报价并清理孤儿商品 |
@@ -162,6 +164,7 @@ CardHunter/
 │  ├─ merge-products.ts       # 自定义商品合并工具（--list / --from --to）
 │  ├─ audit-prices.ts         # 标准商品最低价审计（疑似误归类 / 条件标记）
 │  └─ collect/                # 采集器：taxonomy.ts / resolve-product.ts / dujiao.ts / public-products.ts / kami.ts / run-collectors.ts
+├─ .github/                   # ISSUE_TEMPLATE（提交卡网 / 问题反馈）+ workflows/collect.yml（采集 PR）
 ├─ config/collector-sources.json  # 采集来源登记表（id / 名称 / baseUrl / platform / enabled）
 ├─ config/product-overrides.json   # 自定义商品 → 标准商品的人工合并映射（merge:product 维护）
 ├─ data/feeds/                # 采集器输出的 feed JSON（审计与重复导入用）

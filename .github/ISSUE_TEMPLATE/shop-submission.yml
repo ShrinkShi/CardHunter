@@ -1,0 +1,66 @@
+name: 提交卡网
+description: 推荐一个新的卡网（发卡站）加入 CardHunter 收录
+title: "[卡网提交] "
+labels: ["shop-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢推荐！提交前请确认该站点是**公开可访问**的，且允许程序访问其公开商品页面 / 接口。
+        CardHunter 只做信息聚合，不卖货、不收款、不担保任何交易。
+  - type: input
+    id: name
+    attributes:
+      label: 店铺名称
+      placeholder: 例如：示例发卡站
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 店铺地址
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 系统类型（不确定可选「不确定」）
+      options:
+        - 不确定
+        - 独角数卡（新版前台 /api/v1/public/products）
+        - 链动小铺 / ShopApi
+        - Kami 风格卡密站（/user/api/index/commodity）
+        - 公开商品接口自建站（/api/products）
+        - 其他自建站
+    validations:
+      required: true
+  - type: checkboxes
+    id: categories
+    attributes:
+      label: 主要品类
+      options:
+        - label: AI 订阅会员
+        - label: AI API 与额度
+        - label: 影音会员
+        - label: 软件授权
+        - label: 网盘与云服务
+        - label: 网络与加速
+        - label: 游戏与点卡
+        - label: 成品账号与邮箱
+        - label: 学习与效率
+        - label: 设计与创作
+  - type: textarea
+    id: note
+    attributes:
+      label: 补充说明（可选）
+      placeholder: 店铺特点、支付方式、交付方式、风险提示等
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我已确认该站点公开可访问，且未发现其条款 / robots 禁止采集
+          required: true
+        - label: 我理解收录不代表 CardHunter 推荐或担保，价格与库存以原站为准
+          required: true

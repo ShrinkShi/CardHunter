@@ -63,6 +63,7 @@ CardHunter/
 │     ├─ public-products.ts        # 公开商品接口采集器（/api/products，如猫咔 CatCard）
 │     ├─ kami.ts                   # Kami 风格卡密站采集器（/user/api/index/commodity）
 │     └─ run-collectors.ts         # 依次运行 registry 中启用的来源（按 platform 分发）
+├─ .github/                        # ISSUE_TEMPLATE（提交卡网 / 问题反馈）+ workflows/collect.yml（手动采集 → PR）
 ├─ config/collector-sources.json   # 采集来源登记表（id / name / baseUrl / platform / enabled）
 ├─ config/product-overrides.json   # 自定义商品 → 标准商品的人工合并映射（merge:product 维护）
 ├─ Dockerfile / .dockerignore      # 生产镜像（docs/DEPLOYMENT.md 有说明）
