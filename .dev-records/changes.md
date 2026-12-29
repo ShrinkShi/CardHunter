@@ -233,3 +233,23 @@
 ### 风险
 - /status 是构建期静态页，数据更新后需重新构建；
 - audit 的标记基于正则，可能有漏报（需人工抽查配合）。
+
+## 2026-12-29 - 第十轮：社区提交入口与采集 workflow
+
+### 变更范围
+- GitHub Issue 表单（提交卡网 / 反馈）、采集 workflow、页脚与指南入口、文档。
+
+### 具体改动
+- `.github/ISSUE_TEMPLATE/shop-submission.yml`、`.github/ISSUE_TEMPLATE/feedback.yml`（新）；
+- `.github/workflows/collect.yml`（新）：workflow_dispatch 手动触发，采集 → 导入 → 校验 → 审计 → 测试 → create-pull-request；定时 schedule 默认注释；
+- `src/components/SiteFooter.tsx` 数据链接新增「提交卡网」「问题反馈」；`src/app/guide/page.tsx` 接入方式后新增社区提交段落；
+- 文档：README（功能表 / 结构）、COLLECTORS（提交与纠错）、DEPLOYMENT（workflow 用法与启用定时）、PROJECT_STRUCTURE。
+
+### 验证情况
+- YAML 语法解析通过；lint、tsc、83 测试通过；
+- `npm run build` 成功（396 个静态页面）；`smoke:ui` 20/20；
+- 首页 / 指南页链接渲染复核（issues/new?template=shop-submission.yml 与 feedback.yml 均出现）。
+
+### 风险
+- workflow 未在 GitHub Actions 上实际运行过（本地无法触发）；首次运行如遇站点屏蔽 / 依赖问题需按日志调整；
+- Issue 表单需要仓库启用 Issues（默认开启）。

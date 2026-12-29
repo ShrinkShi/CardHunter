@@ -263,3 +263,24 @@
 
 ### 后续事项
 - 定时采集 workflow（workflow_dispatch）；长尾自定义商品合并；Docker 实测；价格历史随采集积累。
+
+## 2026-12-29 21:35 - 第十轮：社区提交入口 + 采集 workflow（收尾）
+
+### 用户目标
+- 同前：仿照 PriceAI 的产品形态，做一个按搜索框搜商品与卡网信息的搜索引擎。
+
+### 本轮处理
+- 新增 GitHub Issue 表单：`.github/ISSUE_TEMPLATE/shop-submission.yml`（提交卡网：店铺名 / 地址 / 系统类型 / 品类 / 合规确认）与 `feedback.yml`（问题反馈 / 数据纠错）；
+- 新增 `.github/workflows/collect.yml`：workflow_dispatch 手动触发 → `collect:all` → `import:feed`（全部 feed）→ `data:validate` → `audit:prices --strict` → `npm test` → `peter-evans/create-pull-request`（分支 collect/prices，自动建 / 更新 PR）；默认不启用定时，取消注释可每天 10:17（北京时间）自动采集；
+- 页脚与指南页新增「提交卡网」「问题反馈」入口；README / COLLECTORS / DEPLOYMENT / PROJECT_STRUCTURE 同步；
+- 校验：YAML 语法解析通过；lint / tsc / 83 测试；build（396 静态页）；smoke 20/20；首页与指南页链接渲染复核。
+
+### 关键结论
+- 社区补充用 GitHub Issue 表单即可，无需后端；采集自动化用 workflow_dispatch + PR（默认不自动定时，避免未经确认的自动提交）。
+
+### 影响文件
+- `.github/ISSUE_TEMPLATE/{shop-submission,feedback}.yml`、`.github/workflows/collect.yml`
+- `src/components/SiteFooter.tsx`、`src/app/guide/page.tsx`、`README.md`、`docs/{COLLECTORS,DEPLOYMENT,PROJECT_STRUCTURE}.md`
+
+### 后续事项（Backlog）
+- 更多发卡网系统适配（链动小铺需有效 shop token）；长尾自定义商品合并；价格变化提醒 / 关注清单；Docker 构建实测；启用 workflow 每日定时。
