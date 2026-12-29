@@ -60,7 +60,7 @@ export interface Offer {
   price: number;
   originalPrice?: number;
   currency: "CNY";
-  /** 库存数量；null 表示商家未公开库存。 */
+  /** 库存数量；null 表示商家未公开具体数量（此时以 stockStatus 为准）。 */
   stock: number | null;
   stockStatus: StockStatus;
   delivery: DeliveryType;

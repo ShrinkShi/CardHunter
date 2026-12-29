@@ -71,7 +71,7 @@ CardHunter 的数据集是仓库内的 JSON 文件（`src/data/`），不需要�
 | `price` | number | 现价（人民币元，> 0） |
 | `originalPrice` | number? | 划线价（≥ `price`） |
 | `currency` | `"CNY"` | 币种 |
-| `stock` | number \| null | 库存数量；`null` 表示商家未公开 |
+| `stock` | number \| null | 库存数量；`null` 表示商家未公开具体数量 |
 | `stockStatus` | `in_stock` \| `low_stock` \| `out_of_stock` \| `unknown` | 库存状态 |
 | `delivery` | DeliveryType | 交付方式 |
 | `minQuantity` | number? | 起购数量 |
@@ -84,8 +84,9 @@ CardHunter 的数据集是仓库内的 JSON 文件（`src/data/`），不需要�
 
 **库存状态与库存数量的约束**（校验脚本会检查）：
 
-- `in_stock` / `low_stock`：`stock` 必须 > 0（`low_stock` 约定为 1–5）；
-- `out_of_stock`：`stock` 必须为 0；
+- `stock` 为 `null` 表示商家未公开具体数量（例如只显示「库存 21–50」区间），此时以 `stockStatus` 为准；
+- `in_stock` / `low_stock`：`stock` 必须 > 0，或为 `null`；
+- `out_of_stock`：`stock` 必须为 0，或为 `null`；
 - `unknown`：`stock` 必须为 `null`。
 
 **交付方式 `delivery`**：

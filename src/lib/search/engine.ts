@@ -9,20 +9,9 @@
  *
  * 排序目标：让"用户真正想找的商品"排在最前，同时缺货、过期、低质报价不会因为低价被推到最前。
  */
-import {
-  aliases,
-  categories,
-  categoryById,
-  isInStock,
-  meta,
-  offers,
-  productById,
-  products,
-  shopById,
-  shops,
-} from "@/lib/data";
+import { dataset } from "@/lib/data";
 import { DELIVERY_SHORT_LABELS, PLATFORM_LABELS } from "@/lib/labels";
-import type { Category, DeliveryType, Offer, Product, Shop } from "@/lib/types";
+import type { Category, Dataset, DeliveryType, Offer, Product, Shop } from "@/lib/types";
 import { normalizeText, tokenize, tokenizeWithSpans } from "./text";
 import type {
   FacetBucket,
@@ -104,6 +93,22 @@ interface ScoredOffer {
   score: number;
   coverage: number;
 }
+
+// ---------------------------------------------------------------------------
+// 引擎工厂：索引与状态都在闭包内，可用任意数据集构建（测试 / 多数据集）
+// ---------------------------------------------------------------------------
+
+export interface SearchEngine {
+  search(request: SearchRequest, options?: { now?: number }): SearchResult;
+  suggest(query: string, limit?: number): string[];
+}
+
+export function createSearchEngine(data: Dataset): SearchEngine {
+  const { offers, products, shops, categories, aliases, meta } = data;
+  const categoryById = new Map(categories.map((category) => [category.id, category]));
+  const productById = new Map(products.map((product) => [product.id, product]));
+  const shopById = new Map(shops.map((shop) => [shop.id, shop]));
+  const isInStock = (status: Offer["stockStatus"]) => status === "in_stock" || status === "low_stock";
 
 // ---------------------------------------------------------------------------
 // 索引构建
@@ -713,7 +718,7 @@ function nowMs(): number {
   return typeof performance !== "undefined" ? performance.now() : Date.now();
 }
 
-export function search(request: SearchRequest, options?: { now?: number }): SearchResult {
+function search(request: SearchRequest, options?: { now?: number }): SearchResult {
   const started = nowMs();
   const now = options?.now ?? Date.now();
   const index = getIndex();
@@ -826,7 +831,7 @@ export function search(request: SearchRequest, options?: { now?: number }): Sear
 }
 
 /** 搜索框自动补全：商品名 / 别名 / 店铺名 / 品类名 / 热门词。 */
-export function suggest(query: string, limit = 8): string[] {
+function suggest(query: string, limit = 8): string[] {
   const q = normalizeText(query);
   if (!q) return aliases.hotKeywords.slice(0, limit);
 
@@ -871,4 +876,26 @@ export function suggest(query: string, limit = 8): string[] {
     .sort((a, b) => b.score - a.score || a.text.length - b.text.length)
     .slice(0, limit)
     .map((s) => s.text);
+}
+
+  return { search, suggest };
+}
+
+// ---------------------------------------------------------------------------
+// 默认引擎：使用仓库数据集 src/data（进程内单例，首次调用时构建索引）
+// ---------------------------------------------------------------------------
+
+let defaultEngine: SearchEngine | null = null;
+
+export function getDefaultEngine(): SearchEngine {
+  if (!defaultEngine) defaultEngine = createSearchEngine(dataset);
+  return defaultEngine;
+}
+
+export function search(request: SearchRequest, options?: { now?: number }): SearchResult {
+  return getDefaultEngine().search(request, options);
+}
+
+export function suggest(query: string, limit = 8): string[] {
+  return getDefaultEngine().suggest(query, limit);
 }

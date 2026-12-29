@@ -87,10 +87,13 @@ for (const offer of offers) {
   if (offer.isDemo && !String(offer.url).includes(".example")) {
     fail(`报价 ${offer.id}: 演示报价的链接必须指向 .example 域名`);
   }
-  if ((offer.stockStatus === "in_stock" || offer.stockStatus === "low_stock") && !(offer.stock > 0)) {
-    fail(`报价 ${offer.id}: 有货报价的 stock 必须大于 0`);
+  // stock 为 null 表示商家未公开具体数量（状态仍以 stockStatus 为准）
+  if ((offer.stockStatus === "in_stock" || offer.stockStatus === "low_stock") && offer.stock !== null && !(offer.stock > 0)) {
+    fail(`报价 ${offer.id}: 有货报价的 stock 必须大于 0 或为 null（未公开数量）`);
   }
-  if (offer.stockStatus === "out_of_stock" && offer.stock !== 0) fail(`报价 ${offer.id}: 缺货报价的 stock 必须为 0`);
+  if (offer.stockStatus === "out_of_stock" && offer.stock !== 0 && offer.stock !== null) {
+    fail(`报价 ${offer.id}: 缺货报价的 stock 必须为 0 或 null`);
+  }
   if (offer.stockStatus === "unknown" && offer.stock !== null) fail(`报价 ${offer.id}: 库存未知时 stock 必须为 null`);
 }
 

@@ -59,10 +59,11 @@ test("报价字段合法：价格、库存状态、时间", () => {
     if (offer.originalPrice !== undefined) {
       assert.ok(offer.originalPrice >= offer.price, `报价 ${offer.id} 划线价低于现价`);
     }
+    // stock 为 null 表示商家未公开具体数量；有状态时数量必须与状态一致
     if (offer.stockStatus === "in_stock" || offer.stockStatus === "low_stock") {
-      assert.ok((offer.stock ?? 0) > 0, `报价 ${offer.id} 标记有货但库存为 0`);
+      assert.ok(offer.stock === null || offer.stock > 0, `报价 ${offer.id} 标记有货但库存为 0`);
     }
-    if (offer.stockStatus === "out_of_stock") assert.equal(offer.stock, 0);
+    if (offer.stockStatus === "out_of_stock") assert.ok(offer.stock === 0 || offer.stock === null);
     if (offer.stockStatus === "unknown") assert.equal(offer.stock, null);
     assert.ok(!Number.isNaN(Date.parse(offer.updatedAt)), `报价 ${offer.id} updatedAt 非法`);
     assert.ok(!Number.isNaN(Date.parse(offer.firstSeenAt ?? offer.updatedAt)));

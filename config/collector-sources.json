@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "note": "采集来源登记表。enabled=false 的来源不会被 collect:all 采集；新增来源前请确认目标站点允许程序访问（条款 / robots / 站长许可），并控制采集频率。",
+  "sources": [
+    {
+      "id": "ac-card",
+      "name": "AC 卡网",
+      "baseUrl": "https://ac-card.org",
+      "platform": "dujiaoka",
+      "enabled": true,
+      "note": "独角数卡新版前台，公开商品接口 /api/v1/public/products"
+    },
+    {
+      "id": "mfttai",
+      "name": "MFTT 小铺",
+      "baseUrl": "https://shop.mfttai.com",
+      "platform": "dujiaoka",
+      "enabled": true,
+      "note": "独角数卡新版前台，公开商品接口 /api/v1/public/products"
+    },
+    {
+      "id": "kapay",
+      "name": "Kapay 专业 AI 订阅",
+      "baseUrl": "https://kapay.shop",
+      "platform": "dujiaoka",
+      "enabled": true,
+      "note": "独角数卡新版前台，公开商品接口 /api/v1/public/products；多为人工交付"
+    }
+  ]
+}
