@@ -39,3 +39,35 @@
 ### 后续事项
 - 接入真实卡网数据（需要用户提供目标卡网 / 采集来源）；
 - 采集器、价格历史、用户提交、数据库迁移、部署示例（见 backlog.md）。
+
+## 2026-12-29 17:40 - 第二轮：独角数卡采集器 + 接入 3 家真实卡网
+
+### 用户目标
+- 同第一轮：仿照 PriceAI 的产品形态，做一个按搜索框搜商品与卡网信息的搜索引擎。
+
+### 本轮处理
+- 调研 PriceAI 的 `config/collectors.json`，确认独角数卡新版前台存在公开商品接口 `/api/v1/public/products`；
+- 用 registry 中的 16 个独角数卡域名探测，3 家可访问（ac-card.org、shop.mfttai.com、kapay.shop）；
+- 把检索引擎重构为 `createSearchEngine(dataset)` 工厂（索引在闭包内），默认引擎仍用 src/data；新增 `tests/fixtures/dataset.ts` 夹具与 `tests/engine.test.ts`（19 项），引擎回归不再依赖仓库数据内容；
+- 实现采集器：`scripts/collect/{taxonomy,dujiao,run-collectors}.ts` + `config/collector-sources.json` + `npm run collect:dujiao / collect:all`；
+- 采集并导入 3 家真实卡网（58 条报价、14 个自定义商品）；数据集变为 15 家卡网 / 65 款商品 / 225 条报价，演示与真实数据共存（isDemo 标记）；
+- 放宽库存模型：`stock` 可为 null（商家隐藏具体数量时以 `stockStatus` 为准），同步校验/测试/文档；
+- 修复跨时区时间戳字符串比较 bug（新增 `latestIso` / `timeValue`）；
+- 修复 import-feed 自定义报价 id 冲突（改用 hash8(shopId|productId|title)）；
+- 文档：新增 docs/COLLECTORS.md，README / DEVELOPMENT / DATA / PROJECT_STRUCTURE / API / 指南页同步；截图更新（新增 shop.png）；
+- 验证：63 个单测（48 pass + 15 个 demo-only 跳过）、lint、tsc、build（88 个静态页）、smoke:ui 20/20、API 与截图复核、重复采集导入幂等（0 新增 / 58 更新）。
+
+### 关键结论
+- 独角数卡公开接口字段完整（SKU 规格、库存、隐藏模式、交付类型），可稳定接入；
+- 品类推断只能用标题：店铺自定义分类名（如 "gpt"）会把无关商品带偏；
+- 自定义商品兜底 + 人工合并是处理长尾商品的务实路径；feed 报价 id 用 hash8(shopId|productId|title) 保证幂等。
+
+### 影响文件
+- `scripts/collect/*`、`config/collector-sources.json`、`data/feeds/*.json`
+- `src/lib/search/engine.ts`、`src/lib/data.ts`、`src/lib/format.ts`
+- `src/data/*.json`、`src/app/page.tsx`、`src/app/guide/page.tsx`、`src/app/products/[id]/page.tsx`、`src/app/shops/[id]/page.tsx`
+- `tests/engine.test.ts`、`tests/collector.test.ts`、`tests/search.test.ts`、`tests/fixtures/dataset.ts`
+- `README.md`、`docs/*`、`assets/screenshots/*`
+
+### 后续事项
+- 更多平台适配（链动小铺 / Kami / 自建站）、定时采集、价格历史、自定义商品人工合并、部署示例。

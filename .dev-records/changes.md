@@ -34,3 +34,27 @@
 - 数据为演示数据，不包含真实卡网；
 - 尚未接入真实采集器；`import-feed` 已实现但未用真实 feed 验证；
 - 未配置真实部署环境（Vercel / Docker 等）。
+
+## 2026-12-29 - 第二轮：采集器与真实数据接入
+
+### 变更范围
+- 检索引擎工厂化；新增采集器与来源登记表；接入 3 家真实卡网；测试体系升级；文档与截图更新。
+
+### 具体改动
+- `src/lib/search/engine.ts`：`createSearchEngine(data)` 工厂 + `getDefaultEngine()`，索引与辅助函数收进闭包；
+- 测试：`tests/fixtures/dataset.ts`、`tests/engine.test.ts`（19）、`tests/collector.test.ts`（11）；`tests/search.test.ts` 的 15 个演示断言标记 `demoSkip`（`meta.demo=false` 时跳过）；
+- 采集器：`scripts/collect/taxonomy.ts`（cleanTitle / inferCategory / inferDelivery / matchStandardProduct / hash8 / slugifyAscii）、`dujiao.ts`（fetch + mapDujiaoProducts + resolveStock / resolveStockStatus + CLI）、`run-collectors.ts`；`config/collector-sources.json` 登记 ac-card / mfttai / kapay；
+- 数据：`data/feeds/{ac-card,mfttai,kapay}.json`；`src/data/*` 更新为 15 店铺 / 65 商品 / 225 报价；categories 新增 `other`；
+- 模型：`stock: null` 表示商家未公开数量，`stockStatus` 独立生效；`format.ts` 新增 `timeValue` / `latestIso`，替换全部时间戳字符串比较；
+- 页面：首页 hero 增加"数据快照"提示，指南页改为真实/演示数据并存的动态描述；
+- 文档：新增 `docs/COLLECTORS.md`，README / DEVELOPMENT / DATA / PROJECT_STRUCTURE / API 更新；截图更新（新增 shop.png）。
+
+### 验证情况
+- `npm test`：63 个（48 pass / 15 skipped demo-only / 0 fail）；
+- lint、tsc 通过；`npm run build` 成功（88 个静态页面）；
+- `npm run smoke:ui` 20/20；
+- 采集 3/3 成功；导入幂等（复跑 0 新增 / 58 更新）；`data:validate` 通过；
+- API 复核：`ChatGPT Plus` → 5 家卡网 13 条报价，有货最低 ¥56（MFTT 小铺）；`kapay` → 店铺直接命中。
+
+### 风险
+- 采集数据是快照，会过期；标准商品匹配基于标题正则可能误判；仅适配独角数卡新版前台。
