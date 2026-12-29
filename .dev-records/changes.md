@@ -161,3 +161,26 @@
 ### 风险
 - 档位规则基于标题正则，长尾变体可能仍落为自定义商品；可用 merge:product 兜底；
 - 「ChatGPT Pro 20x 即買即用」这类按剩余时长定价的报价会拉低该档位最低价（标题已注明）。
+
+## 2026-12-29 - 第七轮：Kami 卡密站采集器与 6 家真实卡网
+
+### 变更范围
+- 第三个采集平台适配器；6 家真实卡网接入；测试与文档。
+
+### 具体改动
+- `scripts/collect/kami.ts`（新）：parseKamiStock / resolveKamiStockStatus / mapKamiItems / fetchKamiItems（分页≤5）/ collectKami / CLI；
+- `scripts/collect/run-collectors.ts`：SUPPORTED_PLATFORMS 增加 kami，分发 collectKami；
+- `config/collector-sources.json`：新增 kelie / tlao / aisou / gptcz / tehuio / wiki123（platform kami）；
+- `npm run collect:kami`；
+- 数据：data/feeds/{6家}.json、data/history 快照；src/data 更新为 27 店铺 / 156 商品 / 522 报价（416 有货；自定义商品 93 个）；
+- 测试：collector.test.ts 增 3 项，共 83 个；
+- 文档：README、COLLECTORS（平台表 / 6 家店铺 / kami 字段映射）、DEVELOPMENT、PROJECT_STRUCTURE、API 概览数字、指南页；截图更新（shop = Aisou 智充）。
+
+### 验证情况
+- `npm test`：83 个（67 pass / 16 skipped demo-only / 0 fail）；lint、tsc 通过；
+- `npm run build` 成功（191 个静态页面）；`smoke:ui` 20/20；`data:validate` 通过；
+- 线上复核：ChatGPT Plus → 36 条 / 13 店 / ¥45.6 起（8877 自营账号、Aisou 智充等新店参与聚合）；Aisou 店铺页含「Kami 卡密」徽标与「访问原站」；overview 27/156/522/416。
+
+### 风险
+- kami 采集器默认最多 5 页（500 个商品），超长店铺会被截断（当前数据集最长 50 条）；
+- "充足" 库存无具体数量，展示为「有货」。

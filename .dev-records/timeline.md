@@ -185,3 +185,30 @@
 
 ### 后续事项
 - 其余长尾自定义商品可继续合并（`merge:product`）；链动小铺 shopApi 需要有效 token；定时采集 workflow；Docker 实测。
+
+## 2026-12-29 20:15 - 第七轮：Kami 卡密站采集器 + 6 家真实卡网
+
+### 用户目标
+- 同前：仿照 PriceAI 的产品形态，做一个按搜索框搜商品与卡网信息的搜索引擎。
+
+### 本轮处理
+- 调研 PriceAI 的 kami 采集器，确认 Kami 风格卡密站的公开接口 `/user/api/index/commodity?limit=100&page=N`（分页、字段 name / user_price / stock（数字或"充足"） / hide / status / delivery_way / inventory_hidden / category.name，详情页 /item/{id}）；
+- 探测 registry 里的 12 个 kami 域名，6 家可访问（123456787kelie.top、ai666.dnxb.cc、aisou.pro、fk.gptcz.cc、tehuio.com、wiki123.top）；
+- 新增 `scripts/collect/kami.ts`（mapKamiItems / fetchKamiItems / collectKami / CLI `npm run collect:kami`），run-collectors 按 platform 分发 kami；registry 新增 6 个来源；
+- 采集接入 6 家（136 条报价）；数据集 27 家卡网（15 真实 + 12 演示）/ 156 款商品 / 522 条报价（416 有货）；
+- 档位聚合扩展生效：ChatGPT Plus 36 条报价 / 13 家卡网；Gmail 账号 14 条 / 8 家；Gemini Pro（Google AI Pro）18 条 / 13 家；
+- 测试：83 个（collector 增 3 项：Kami 库存解析 / mapKamiItems / collectKami 分页假 fetch）；
+- 文档与截图更新（README / COLLECTORS / DEVELOPMENT / PROJECT_STRUCTURE / API / 指南）。
+
+### 关键结论
+- Kami 风格接口的库存是"数字或文字"混合（41 / "充足" / 0），需要把数量与状态拆开处理（沿用 stock null 语义）；
+- 品类规则里加了「点数」后，Codex 额度类商品跨店聚合；「卡充」加入营销标签列表后标题更干净；
+- 链动小铺 shopApi 的店铺 token 已失效，未适配。
+
+### 影响文件
+- `scripts/collect/kami.ts`、`scripts/collect/run-collectors.ts`、`config/collector-sources.json`
+- `data/feeds/{6家}.json`、`data/history/*`、`src/data/*.json`
+- `tests/collector.test.ts`、`README.md`、`docs/*`、`src/app/guide/page.tsx`、`assets/screenshots/*`
+
+### 后续事项
+- 链动小铺（shopApi，需有效 token）；定时采集 workflow；长尾自定义商品合并；Docker 实测。

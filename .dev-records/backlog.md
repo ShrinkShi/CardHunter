@@ -1,7 +1,7 @@
 # Backlog
 
 ## 待处理
-- [ ] 更多发卡网系统适配：链动小铺（shopApi，需有效 shop token）/ Kami / 其他自建站（已支持：独角数卡、public-products 公开商品接口）
+- [ ] 更多发卡网系统适配：链动小铺（shopApi，需有效 shop token）/ 其他自建站（已支持：独角数卡、public-products 公开商品接口、Kami 风格卡密站）
 - [ ] 长尾自定义商品继续合并 / 补充标准商品
 - [ ] 定时采集与变更检测（cron / GitHub Actions + 采集频率控制）
 - [ ] 用户提交：卡网 / 商品提交与审核流程（参考 PriceAI 的提交流程）
@@ -30,6 +30,7 @@
 - [x] 自定义商品合并工具（merge:product + product-overrides.json）
 - [x] 部署文档 + Dockerfile（Docker 未实测）
 - [x] 档位商品标准化（12 个标准商品：Grok 四档 / ChatGPT Pro 5X-20X-50X / Codex 额度 / Gemini 档位 / Claude Ultra）
+- [x] Kami 卡密站适配器 + 6 家真实卡网接入（共 15 家真实卡网）
 - [x] 价格历史（导入快照 + 商品页走势 + 历史最低）
 - [x] 报价提示徽标（需资格/搭配、无质保、下单前看说明）
 - [x] 多 SKU 档位匹配 + 完整 feed 替换旧报价
