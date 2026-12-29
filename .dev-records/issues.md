@@ -214,3 +214,42 @@ dry-run 显示"新增 2 条、更新 0 条"；采集器复跑后导入为"0 新�
 
 ### 验证方式
 重新采集：MFTT 39 条有货 / 2 条缺货 / 0 未知；`data:validate` 与 `npm test` 通过。
+
+## 2026-12-29 - 多 SKU 档位误归类导致 ChatGPT Plus 出现 ¥10 假最低价
+
+### 现象
+接入 BurstPro AI 后，`chatgpt-plus` 的有货最低价变成 ¥10；检查发现商品"ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值"的 5 个 SKU（新帳號 ¥10、正价PLUS ¥135、正价PRO5X ¥660、正价PRO20X ¥1300、正价PRO50X ¥3100）全部被归入 `chatgpt-plus`。
+
+### 初步判断
+标准商品匹配用的是商品标题（含 "ChatGPT PLUS"），没有考虑 SKU 规格里的档位差异。
+
+### 排查过程
+- 打印 `chatgpt-plus` 的报价列表，最低价来自 BurstPro 的"新帳號" SKU；
+- 用 `matchStandardProduct("正价PRO5X")` 测试：正则 `/chatgpt\s*pro|gpt\s*pro/` 匹配不到（没有 "gpt pro" 相邻）；
+- 发现 `specImpliesDifferentTier("正价PRO5X")` 也返回 false：`\bpro\b` 在 "PRO5X" 里因 "O" 与 "5" 之间没有单词边界而失败。
+
+### 根因
+1. 匹配只看商品标题；2. 档位词正则用了 `\b` 边界，中文/数字紧邻时失效。
+
+### 解决方案
+- 匹配改为：有规格时规格优先；规格命中唯一标准商品 → 采用；规格含档位词但未命中 → 不回退标题；标题多命中（歧义）只信规格；
+- 档位词正则改为 `(?:pro|max|ultra|team|business|enterprise)(?![a-z])|\b\d+x\b|新帐号|新帳號|新账号|新號|新号`；
+- 档位型自定义商品名保留规格后缀（`composeTierTitle`）；
+- 完整 feed 导入时移除旧归类的陈旧报价。
+
+### 验证方式
+`tests/collector.test.ts` 新增 2 个用例；重新采集导入后 `chatgpt-plus` 20 条报价 / 8 家卡网 / 最低 ¥55（带「需资格/搭配」徽标），PRO 5X/20X/50X 成为独立自定义商品。
+
+## 2026-12-29 - 档位型自定义商品名被截断丢失规格
+
+### 现象
+BurstPro 多档位 SKU 拆出的自定义商品名都显示为 "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助"，看不出是哪个档位（id 不同但名称相同）。
+
+### 根因
+`cleanTitle` 对完整标题 `标题 / 规格` 统一截断到 80 字符，规格后缀被截掉。
+
+### 解决方案
+新增 `composeTierTitle(rawTitle, spec)`：总长超过 80 时压缩标题主体（保留 16+ 字符）并保留 `… / 规格` 后缀。
+
+### 验证方式
+重新采集导入后 4 个档位商品名分别以 `/ 正价PRO5X`、`/ 正价PRO20X`、`/ 正价PRO50X`、`/ 新帳號(...)` 结尾；`data:validate` 通过。

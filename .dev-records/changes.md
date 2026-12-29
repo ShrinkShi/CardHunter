@@ -58,3 +58,30 @@
 
 ### 风险
 - 采集数据是快照，会过期；标准商品匹配基于标题正则可能误判；仅适配独角数卡新版前台。
+
+## 2026-12-29 - 第三轮：8 家真实卡网 + 价格历史 + 报价提示徽标
+
+### 变更范围
+- 采集覆盖 8 家真实卡网；多 SKU 档位匹配修复；完整 feed 替换；价格历史；报价提示徽标；测试与文档。
+
+### 具体改动
+- `config/collector-sources.json`：新增 xiaojiu / burstpro / ccdawang / morimm / aitonse；
+- `scripts/collect/taxonomy.ts`：繁体变体、`matchAllStandardProducts`、`specImpliesDifferentTier`；
+- `scripts/collect/dujiao.ts`：规格优先匹配、档位不回退、`composeTierTitle`、`feed.full = true`；
+- `scripts/import-feed.ts`：full feed 替换旧报价 + 清理无报价 `x-` 商品；导入后写价格历史快照；
+- `src/lib/history.ts` + `src/components/PriceSparkline.tsx` + 商品页「价格走势」；
+- `src/lib/caveats.ts` + `OfferLine` / 商品页提示徽标；
+- `tests/history.test.ts`、`tests/collector.test.ts` 增补；
+- 数据：20 店铺 / 109 商品 / 347 报价；`data/history` 8 个文件；`data/feeds` 8 个文件；
+- 文档与截图更新。
+
+### 验证情况
+- `npm test`：73 个（58 pass / 15 skipped demo-only / 0 fail）；
+- lint、tsc 通过；`npm run build` 成功（137 个静态页面）；
+- `npm run smoke:ui` 20/20；
+- `data:validate` 通过；商品页 HTML 含「价格走势 / 近 30 天有货最低价 / 需资格/搭配」；
+- 搜索「ChatGPT Plus」：20 条报价、8 家卡网、有货最低 ¥55（带「需资格/搭配」徽标）。
+
+### 风险
+- 价格历史目前每家只有 1 个采集日快照，走势图需再次采集后出现；
+- 部分自定义商品名称较长（原站标题截断）；标准商品匹配规则仍需人工抽查。

@@ -71,3 +71,35 @@
 
 ### 后续事项
 - 更多平台适配（链动小铺 / Kami / 自建站）、定时采集、价格历史、自定义商品人工合并、部署示例。
+
+## 2026-12-29 18:20 - 第三轮：扩展真实卡网覆盖 + 价格历史 + 数据质量修复
+
+### 用户目标
+- 同前：仿照 PriceAI 的产品形态，做一个按搜索框搜商品与卡网信息的搜索引擎。
+
+### 本轮处理
+- 探测 PriceAI 清单中剩余的独角数卡域名，新增 5 家可访问来源（98-xj.com 小久卡网、burstpro-ai.online、ccdawang.win、morimm.com、shop.aitonse.com），采集覆盖 8 家真实卡网（180 条真实报价）；
+- `taxonomy.ts` 增加繁体中文变体（成品號 / 帳號 / 軟體 / 網盤 / 授權 / 機場…）；
+- 修复多 SKU 档位误归类：规格优先匹配；规格含档位词（PRO / MAX / ULTRA / TEAM / 5X / 新帐号…）但未命中标准商品时不再回退标题匹配；档位型自定义商品名保留规格后缀（`composeTierTitle`）；
+- `import-feed.ts` 支持完整 feed（`full: true`）：先移除该店旧报价、合并新报价、清理无报价的 `x-` 自定义商品；
+- 价格历史：导入时写 `data/history/<shopId>.json`（与上次一致只刷新时间，最多 90 个快照）；新增 `src/lib/history.ts`（北京时间按日聚合有货最低价、历史最低/最高/首次对比）；商品页新增「价格走势」区块 + `PriceSparkline`；
+- 报价提示徽标：新增 `src/lib/caveats.ts`（需资格/搭配、无质保、下单前看说明），`OfferLine` 与商品页报价行展示；
+- 测试：新增 `tests/history.test.ts`（7 项）、collector 增 3 项，共 73 个（58 pass + 15 个 demo-only 跳过）；
+- 文档与截图更新（COLLECTORS 增补多 SKU / 完整 feed / 提示徽标 / 价格历史；README / DEVELOPMENT / DATA / PROJECT_STRUCTURE / API / 指南同步）；
+- 验证：lint、tsc、build（137 个静态页）、`smoke:ui` 20/20、`data:validate`、商品页与搜索页 HTML 检查。
+
+### 关键结论
+- 多 SKU 商品不能只按商品标题匹配标准商品，必须看规格；否则 PRO 5X 的 SKU 会被归到 Plus，把"有货最低价"拉低到错误价格（曾出现 ¥10 的假最低价）；
+- 完整 feed 导入需要"替换"语义，否则改归类 / 下架会留下陈旧报价；
+- 低价报价的条件（半价号 / 无质保）必须在列表层可见，否则"最低价"有误导性。
+
+### 影响文件
+- `config/collector-sources.json`、`scripts/collect/{taxonomy,dujiao}.ts`、`scripts/import-feed.ts`
+- `data/feeds/*.json`（8 家）、`data/history/*.json`（8 家）
+- `src/lib/history.ts`、`src/lib/caveats.ts`、`src/lib/search/engine.ts`（无改动，仅验证）
+- `src/components/{OfferLine,PriceSparkline}.tsx`、`src/app/products/[id]/page.tsx`、`src/app/guide/page.tsx`
+- `src/data/*.json`、`tests/{collector,history}.test.ts`
+- `README.md`、`docs/{COLLECTORS,DEVELOPMENT,DATA,PROJECT_STRUCTURE,API}.md`、`assets/screenshots/*`
+
+### 后续事项
+- 更多平台适配（链动小铺 / Kami / 自建站）；定时采集；价格 / 库存变化提醒；自定义商品合并工具；部署示例。
