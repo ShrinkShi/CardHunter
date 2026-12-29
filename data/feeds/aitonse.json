@@ -1,0 +1,335 @@
+{
+  "shop": {
+    "id": "aitonse",
+    "name": "Aitonse 小铺",
+    "domain": "shop.aitonse.com",
+    "url": "https://shop.aitonse.com",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "other",
+      "account",
+      "ai-api"
+    ],
+    "description": "Aitonse 小铺：独角数卡发卡站，商品信息通过公开商品接口自动采集（5 个在售商品）。",
+    "tags": [
+      "自动采集",
+      "独角数卡"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "account",
+      "invite"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T10:32:25.340Z"
+  },
+  "products": [],
+  "offers": [
+    {
+      "id": "offer-aitonse-a45a0d82",
+      "productId": "x-plus-josn-1",
+      "title": "Plus josn 卡密印尼老哥1号牌(无质保) / 1个起 ┃ 5 / 个",
+      "price": 5,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://shop.aitonse.com/products/gptplus",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-f61e04c6",
+      "productId": "x-plus-josn-1",
+      "title": "Plus josn 卡密印尼老哥1号牌(无质保) / 5个起 ┃ 5/ 个",
+      "price": 25,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://shop.aitonse.com/products/gptplus",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-3de81e35",
+      "productId": "x-plus-josn-1",
+      "title": "Plus josn 卡密印尼老哥1号牌(无质保) / 10个起 ┃ 6.4/ 个",
+      "price": 64,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://shop.aitonse.com/products/gptplus",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-a69e79b7",
+      "productId": "x-plus-josn-1",
+      "title": "Plus josn 卡密印尼老哥1号牌(无质保) / 50个起 ┃ 6 / 个",
+      "price": 300,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://shop.aitonse.com/products/gptplus",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-68e175ec",
+      "productId": "x-plus-2",
+      "title": "Plus 成品号 印尼老哥2号牌(无质保) / 1个起 ┃ 6.9/ 个",
+      "price": 6.9,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://shop.aitonse.com/products/ng2",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-b809ed8d",
+      "productId": "x-plus-2",
+      "title": "Plus 成品号 印尼老哥2号牌(无质保) / 5个起 ┃6.6 / 个",
+      "price": 33,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://shop.aitonse.com/products/ng2",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-4b93f397",
+      "productId": "x-plus-2",
+      "title": "Plus 成品号 印尼老哥2号牌(无质保) / 10个起 ┃6.4/ 个",
+      "price": 64,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://shop.aitonse.com/products/ng2",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-25b77f99",
+      "productId": "x-plus-2",
+      "title": "Plus 成品号 印尼老哥2号牌(无质保) / 50个起 ┃ 6/ 个",
+      "price": 300,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://shop.aitonse.com/products/ng2",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-5cb34472",
+      "productId": "x-plus-json-4",
+      "title": "Plus json 卡密 印尼老哥4号牌(无质保) / 1个起 ┃ 8.9/ 个",
+      "price": 8.9,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://shop.aitonse.com/products/ng4-1",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-4125e453",
+      "productId": "x-plus-json-4",
+      "title": "Plus json 卡密 印尼老哥4号牌(无质保) / 5个起 ┃8.6 / 个",
+      "price": 43,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://shop.aitonse.com/products/ng4-1",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-3f6535bc",
+      "productId": "x-plus-json-4",
+      "title": "Plus json 卡密 印尼老哥4号牌(无质保) / 10个起 ┃8.3/ 个",
+      "price": 83,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://shop.aitonse.com/products/ng4-1",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-5b837d1f",
+      "productId": "x-plus-json-4",
+      "title": "Plus json 卡密 印尼老哥4号牌(无质保) / 50个起 ┃ 8/ 个",
+      "price": 400,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://shop.aitonse.com/products/ng4-1",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-48d1e965",
+      "productId": "x-team-bug-200",
+      "title": "team 成品bug号 200刀(无质保) / 一个",
+      "price": 2,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "invite",
+      "url": "https://shop.aitonse.com/products/team01",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-48d296c6",
+      "productId": "x-team-bug-200",
+      "title": "team 成品bug号 200刀(无质保) / 十个",
+      "price": 1.8,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "invite",
+      "url": "https://shop.aitonse.com/products/team01",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-631281ba",
+      "productId": "x-team-bug-200",
+      "title": "team 成品bug号 200刀(无质保) / 五十个",
+      "price": 1.7,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "invite",
+      "url": "https://shop.aitonse.com/products/team01",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-63149703",
+      "productId": "x-team-bug-200",
+      "title": "team 成品bug号 200刀(无质保) / 一百个",
+      "price": 1.6,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "invite",
+      "url": "https://shop.aitonse.com/products/team01",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-0b5be045",
+      "productId": "x-codex-api-1-10-100-pro-team-free",
+      "title": "codex-api 1刀/10刀/100刀不限时 PRO号池 非team free / 1刀试用",
+      "price": 1,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "invite",
+      "url": "https://shop.aitonse.com/products/aitonse",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-0fd135d8",
+      "productId": "x-codex-api-1-10-100-pro-team-free",
+      "title": "codex-api 1刀/10刀/100刀不限时 PRO号池 非team free / 10刀",
+      "price": 10,
+      "stock": 79,
+      "stockStatus": "in_stock",
+      "delivery": "invite",
+      "url": "https://shop.aitonse.com/products/aitonse",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-0fd13a19",
+      "productId": "x-codex-api-1-10-100-pro-team-free",
+      "title": "codex-api 1刀/10刀/100刀不限时 PRO号池 非team free / 20刀",
+      "price": 20,
+      "stock": 66,
+      "stockStatus": "in_stock",
+      "delivery": "invite",
+      "url": "https://shop.aitonse.com/products/aitonse",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    },
+    {
+      "id": "offer-aitonse-09edb708",
+      "productId": "x-codex-api-1-10-100-pro-team-free",
+      "title": "codex-api 1刀/10刀/100刀不限时 PRO号池 非team free / 100刀",
+      "price": 100,
+      "stock": 98,
+      "stockStatus": "in_stock",
+      "delivery": "invite",
+      "url": "https://shop.aitonse.com/products/aitonse",
+      "tags": [
+        "GPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:25.340Z"
+    }
+  ],
+  "full": true
+}

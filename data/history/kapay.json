@@ -1,0 +1,67 @@
+{
+  "shopId": "kapay",
+  "shopName": "Kapay 专业 AI 订阅",
+  "snapshots": [
+    {
+      "at": "2026-12-29T10:32:28.105Z",
+      "offers": [
+        {
+          "productId": "chatgpt-plus",
+          "title": "GPT Plus 20美金纯手工代充 人工交付",
+          "price": 168,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "GPT Plus 20美金纯手工代充 人工交付 / 开票买这个",
+          "price": 180,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "GPT PRO 100美金纯手工代充 人工交付",
+          "price": 780,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "GPT PRO 100美金纯手工代充 人工交付 / 开票买这个",
+          "price": 830,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "GPT PRO 200美金纯手工代充 人工交付",
+          "price": 1450,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "GPT PRO 200美金纯手工代充 人工交付 / 开票买这个",
+          "price": 1530,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "Gmail邮箱美区,带2FA",
+          "price": 20,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-claude-kyc",
+          "title": "CLaude普号,已过KYC",
+          "price": 150,
+          "stockStatus": "in_stock",
+          "delivery": "manual"
+        }
+      ]
+    }
+  ]
+}

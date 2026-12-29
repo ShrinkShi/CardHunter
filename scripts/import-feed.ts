@@ -17,7 +17,7 @@
  * - 导入的记录 isDemo=false，域名与链接必须是真实地址（.example 会被拒绝）；
  * - 不改变已有演示记录，演示店铺与真实店铺可以共存（各自带 isDemo 标记）。
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -207,6 +207,19 @@ for (const raw of incomingOffers) {
   void product;
 }
 
+// 完整 feed（采集器生成，feed.full=true）：先移除该店铺已下架 / 已改归类的旧报价
+let removed = 0;
+if (feed.full === true) {
+  const incomingKeys = new Set(importedOffers.map((offer) => `${offer.productId}|${offer.title}`));
+  for (let index = offers.length - 1; index >= 0; index -= 1) {
+    const existing = offers[index];
+    if (existing.shopId !== rawShop.id) continue;
+    if (incomingKeys.has(`${existing.productId}|${existing.title}`)) continue;
+    offers.splice(index, 1);
+    removed += 1;
+  }
+}
+
 // 合并：同 id 或（同店铺 + 同商品 + 同标题）视为同一条报价
 let added = 0;
 let updated = 0;
@@ -230,6 +243,20 @@ for (const offer of importedOffers) {
     }
     offers.push({ ...offer, id });
     added += 1;
+  }
+}
+
+// 清理没有任何报价的自定义商品（x- 开头），标准商品保留
+let prunedProducts = 0;
+if (feed.full === true) {
+  const usedProductIds = new Set(offers.map((offer) => offer.productId));
+  for (let index = products.length - 1; index >= 0; index -= 1) {
+    const product = products[index];
+    if (String(product.id).startsWith("x-") && !usedProductIds.has(product.id)) {
+      products.splice(index, 1);
+      productById.delete(product.id);
+      prunedProducts += 1;
+    }
   }
 }
 
@@ -300,7 +327,12 @@ if (errors.length > 0) {
 }
 
 if (dryRun) {
-  console.log(`（dry-run）将导入店铺 ${rawShop.name}：新增 ${added} 条报价、更新 ${updated} 条报价，当前共 ${offers.length} 条。`);
+  console.log(
+    `（dry-run）将导入店铺 ${rawShop.name}：新增 ${added} 条报价、更新 ${updated} 条报价` +
+      (removed > 0 ? `、移除旧报价 ${removed} 条` : "") +
+      (prunedProducts > 0 ? `、清理无报价自定义商品 ${prunedProducts} 个` : "") +
+      `，当前共 ${offers.length} 条。`,
+  );
   process.exit(0);
 }
 
@@ -310,8 +342,88 @@ writeJson("offers.json", offers);
 writeJson("aliases.json", aliases);
 writeJson("dataset-meta.json", meta);
 
+// ---------------------------------------------------------------------------
+// 5. 价格历史快照：data/history/<shopId>.json
+//    记录该店铺导入后的全部报价（productId / title / price / stockStatus / delivery）。
+//    与上一次快照完全一致时只刷新时间；否则追加新快照（最多保留 90 个）。
+// ---------------------------------------------------------------------------
+const HISTORY_DIR = resolve(ROOT, "data/history");
+const MAX_SNAPSHOTS = 90;
+
+interface HistoryOffer {
+  productId: string;
+  title: string;
+  price: number;
+  stockStatus: string;
+  delivery?: string;
+}
+
+interface HistoryFile {
+  shopId: string;
+  shopName: string;
+  snapshots: Array<{ at: string; offers: HistoryOffer[] }>;
+}
+
+function buildSnapshot(shopOffers: Json[]): HistoryOffer[] {
+  return shopOffers
+    .map((offer) => ({
+      productId: offer.productId,
+      title: offer.title,
+      price: offer.price,
+      stockStatus: offer.stockStatus,
+      delivery: offer.delivery,
+    }))
+    .sort(
+      (a, b) =>
+        String(a.productId).localeCompare(String(b.productId)) || String(a.title).localeCompare(String(b.title)),
+    );
+}
+
+function sameOffers(a: HistoryOffer[], b: HistoryOffer[]): boolean {
+  if (a.length !== b.length) return false;
+  return a.every(
+    (offer, index) =>
+      offer.productId === b[index]?.productId &&
+      offer.title === b[index]?.title &&
+      offer.price === b[index]?.price &&
+      offer.stockStatus === b[index]?.stockStatus,
+  );
+}
+
+const historyPath = resolve(HISTORY_DIR, `${rawShop.id}.json`);
+let history: HistoryFile;
+if (existsSync(historyPath)) {
+  try {
+    history = JSON.parse(readFileSync(historyPath, "utf8")) as HistoryFile;
+  } catch {
+    history = { shopId: rawShop.id, shopName: rawShop.name, snapshots: [] };
+  }
+  if (!Array.isArray(history.snapshots)) history.snapshots = [];
+} else {
+  history = { shopId: rawShop.id, shopName: rawShop.name, snapshots: [] };
+}
+history.shopId = rawShop.id;
+history.shopName = rawShop.name;
+
+const snapshotOffers = buildSnapshot(offers.filter((offer) => offer.shopId === rawShop.id));
+const lastSnapshot = history.snapshots[history.snapshots.length - 1];
+let historyNote: string;
+if (lastSnapshot && sameOffers(lastSnapshot.offers, snapshotOffers)) {
+  lastSnapshot.at = now;
+  historyNote = `价格无变化，刷新最近快照时间（共 ${history.snapshots.length} 个快照）`;
+} else {
+  history.snapshots.push({ at: now, offers: snapshotOffers });
+  if (history.snapshots.length > MAX_SNAPSHOTS) history.snapshots = history.snapshots.slice(-MAX_SNAPSHOTS);
+  historyNote = `新增价格快照（共 ${history.snapshots.length} 个快照）`;
+}
+mkdirSync(HISTORY_DIR, { recursive: true });
+writeFileSync(historyPath, `${JSON.stringify(history, null, 2)}\n`, "utf8");
+
 console.log(
-  `✓ 已导入「${rawShop.name}」（${rawShop.domain}）：新增 ${added} 条报价、更新 ${updated} 条报价；` +
-    `数据集现有 ${shops.length} 家店铺 / ${products.length} 款商品 / ${offers.length} 条报价。`,
+  `✓ 已导入「${rawShop.name}」（${rawShop.domain}）：新增 ${added} 条报价、更新 ${updated} 条报价` +
+    (removed > 0 ? `、移除旧报价 ${removed} 条` : "") +
+    (prunedProducts > 0 ? `、清理无报价自定义商品 ${prunedProducts} 个` : "") +
+    `；数据集现有 ${shops.length} 家店铺 / ${products.length} 款商品 / ${offers.length} 条报价。`,
 );
+console.log(`  价格历史：${historyNote}（data/history/${rawShop.id}.json）`);
 console.log("建议运行 npm run data:validate && npm test 复核数据。");

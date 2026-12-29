@@ -1,0 +1,712 @@
+{
+  "shop": {
+    "id": "burstpro",
+    "name": "BurstPro AI",
+    "domain": "burstpro-ai.online",
+    "url": "https://burstpro-ai.online",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "account",
+      "ai-subscription",
+      "other"
+    ],
+    "description": "BurstPro AI：独角数卡发卡站，商品信息通过公开商品接口自动采集（16 个在售商品）。",
+    "tags": [
+      "自动采集",
+      "独角数卡"
+    ],
+    "deliveryTypes": [
+      "account",
+      "manual",
+      "invite",
+      "cdkey",
+      "auto"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T10:32:21.387Z"
+  },
+  "products": [],
+  "offers": [
+    {
+      "id": "offer-burstpro-eb13e5af",
+      "productId": "x-plus-pro-cpamc-sub2api-json",
+      "title": "Plus Pro 成品號支持CpaMC、Sub2api-Json / 微軟信箱 代RT 附Json",
+      "price": 10,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://burstpro-ai.online/products/gptplus",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-7631507b",
+      "productId": "x-plus-pro-cpamc-sub2api-json",
+      "title": "Plus Pro 成品號支持CpaMC、Sub2api-Json / icloud/gmail信箱 代RT 附Json",
+      "price": 39.8,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://burstpro-ai.online/products/gptplus",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-2dd548f3",
+      "productId": "x-plus-pro-cpamc-sub2api-json",
+      "title": "Plus Pro 成品號支持CpaMC、Sub2api-Json / 混合各種信箱 代RT 附Json",
+      "price": 39.8,
+      "stock": 9,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://burstpro-ai.online/products/gptplus",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-764d9cfe",
+      "productId": "x-plus-pro-cpamc-sub2api-json",
+      "title": "Plus Pro 成品號支持CpaMC、Sub2api-Json / 混合各種信箱 代RT *僅Json",
+      "price": 36.8,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://burstpro-ai.online/products/gptplus",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-2fd7633b",
+      "productId": "x-chatgpt-pro-20x-gpt-20x-pro-10-16",
+      "title": "ChatGPT Pro 20x 即買即用 / GPT 20X PRO 正價成品號 訂閱到10/16",
+      "price": 1650,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://burstpro-ai.online/products/gptpro20x",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-e45772ff",
+      "productId": "chatgpt-pro",
+      "title": "ChatGPT Pro 20x 即買即用 / GPT Pro 20x速刷號",
+      "price": 380,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "manual",
+      "url": "https://burstpro-ai.online/products/gptpro20x",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-ab19db69",
+      "productId": "x-businessteam-pro5x-cpamc-sub2api-json-team-json",
+      "title": "BusinessTeam Pro5x支持CpaMC、Sub2api-Json / 速刷team*僅json反代使用",
+      "price": 38.8,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "invite",
+      "url": "https://burstpro-ai.online/products/gptteam",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-2f83e9a2",
+      "productId": "x-businessteam-pro5x-cpamc-sub2api-json-bug-team-5",
+      "title": "BusinessTeam Pro5x支持CpaMC、Sub2api-Json / 速刷Bug team(無5H限制)*僅json反代使用",
+      "price": 68.8,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "invite",
+      "url": "https://burstpro-ai.online/products/gptteam",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-e994710e",
+      "productId": "x-businessteam-pro5x-cpamc-sub2api-json-business-p",
+      "title": "BusinessTeam Pro5x支持CpaMC、Sub2api-Json / Business Pro 5X*僅json檔",
+      "price": 80,
+      "stock": 15,
+      "stockStatus": "in_stock",
+      "delivery": "invite",
+      "url": "https://burstpro-ai.online/products/gptteam",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-4ad0902f",
+      "productId": "x-businessteam-pro5x-cpamc-sub2api-json-business-p-2",
+      "title": "BusinessTeam Pro5x支持CpaMC、Sub2api-Json / Business Pro 5X (非輪轉)*僅json檔",
+      "price": 120,
+      "stock": 3,
+      "stockStatus": "low_stock",
+      "delivery": "invite",
+      "url": "https://burstpro-ai.online/products/gptteam",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-d675437d",
+      "productId": "x-businessteam-pro5x-cpamc-sub2api-json",
+      "title": "BusinessTeam Pro5x支持CpaMC、Sub2api-Json / 如果你有大量需求可以找管理TG: @b_s_talk",
+      "price": 9999,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "invite",
+      "url": "https://burstpro-ai.online/products/gptteam",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-39a07281",
+      "productId": "outlook-account",
+      "title": "free Codex 授權 RT & Json / outlook信箱 代RT Json 正常",
+      "price": 0.5,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/gptfree",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-129c4769",
+      "productId": "outlook-account",
+      "title": "free Codex 授權 RT & Json / 尚未電話驗證可使用網頁版-outlook信箱 代AT Json 正常郵箱API可能無法接碼,同意在下單",
+      "price": 0.15,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/gptfree",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-1f74546b",
+      "productId": "chatgpt-plus",
+      "title": "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值 / 正价PLUS",
+      "price": 135,
+      "stock": 56,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/ChatGPT-TopUp",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-b1317ea1",
+      "productId": "chatgpt-plus",
+      "title": "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值 / 正价PLUS(1年)",
+      "price": 1300,
+      "stock": 266,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/ChatGPT-TopUp",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-8734ee79",
+      "productId": "x-chatgpt-plus-pro-5x-pro-20x-pro-50x-cdk-pro5x",
+      "title": "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值 / 正价PRO5X",
+      "price": 660,
+      "stock": 75,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/ChatGPT-TopUp",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-50b7e913",
+      "productId": "x-chatgpt-plus-pro-5x-pro-20x-pro-50x-cdk-pro20x",
+      "title": "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值 / 正价PRO20X",
+      "price": 1300,
+      "stock": 88,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/ChatGPT-TopUp",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-7c3c9a99",
+      "productId": "x-chatgpt-plus-pro-5x-pro-20x-pro-50x-cdk-pro50x",
+      "title": "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值 / 正价PRO50X",
+      "price": 3100,
+      "stock": 916,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/ChatGPT-TopUp",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-58c3741d",
+      "productId": "x-chatgpt-plus-pro-5x-pro-20x-pro-50x-cdk-cdk",
+      "title": "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值 / 新帳號(沒有帳號的可以搭配CDK一起拍)",
+      "price": 10,
+      "stock": 510,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/ChatGPT-TopUp",
+      "tags": [
+        "ChatGPT",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-fa069a70",
+      "productId": "x-gpt-upi",
+      "title": "GPT UPI提链 無掃碼渠道請勿下單! / UPI提链卡密10次CDK",
+      "price": 3,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/ChatGPT-UPI",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-035b3cf4",
+      "productId": "x-gpt-upi",
+      "title": "GPT UPI提链 無掃碼渠道請勿下單! / UPI提链卡密50次CDK",
+      "price": 12,
+      "stock": 26,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/ChatGPT-UPI",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-333f8b01",
+      "productId": "x-gpt-upi",
+      "title": "GPT UPI提链 無掃碼渠道請勿下單! / UPI提链卡密200次CDK",
+      "price": 45,
+      "stock": 9,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/ChatGPT-UPI",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-a5a99f91",
+      "productId": "x-claude-pro-max-5x-max-20x-cdk-pro",
+      "title": "claude克劳德 Pro、Max 5X、Max 20X 一个月 正价直冲 CDK自助充值 / 正价Pro",
+      "price": 140,
+      "stock": 92,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/claude-TopUp",
+      "tags": [
+        "claude",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-b720ff75",
+      "productId": "x-claude-pro-max-5x-max-20x-cdk-max5x",
+      "title": "claude克劳德 Pro、Max 5X、Max 20X 一个月 正价直冲 CDK自助充值 / 正价Max5X",
+      "price": 900,
+      "stock": 94,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/claude-TopUp",
+      "tags": [
+        "claude",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-5f46c30f",
+      "productId": "x-claude-pro-max-5x-max-20x-cdk-max20x",
+      "title": "claude克劳德 Pro、Max 5X、Max 20X 一个月 正价直冲 CDK自助充值 / 正价Max20X",
+      "price": 1780,
+      "stock": 97,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/claude-TopUp",
+      "tags": [
+        "claude",
+        "人工处理"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-b795891f",
+      "productId": "x-gopay-gojek",
+      "title": "gopay GOJEK長效接碼 印尼",
+      "price": 8,
+      "stock": 4,
+      "stockStatus": "low_stock",
+      "delivery": "auto",
+      "url": "https://burstpro-ai.online/products/gopayGOJEK",
+      "tags": [
+        "SMS接碼服務",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-9b106944",
+      "productId": "outlook-account",
+      "title": "Outlook-令牌长效(已授权oauth2,IMAP GRAPH) / IMAP_Graph 双令牌通用",
+      "price": 0.12,
+      "stock": 181084,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/upstream-1-7-1779638100765",
+      "tags": [
+        "outlook hotmail 微软邮箱批发",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-25298c96",
+      "productId": "outlook-account",
+      "title": "Outlook-令牌长效(已授权oauth2,IMAP GRAPH) / IMAP_POP3",
+      "price": 0.1,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/upstream-1-7-1779638100765",
+      "tags": [
+        "outlook hotmail 微软邮箱批发",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-4c29f69a",
+      "productId": "outlook-account",
+      "title": "Outlook-令牌长效(已授权oauth2,IMAP GRAPH) / Graph api",
+      "price": 0.1,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/upstream-1-7-1779638100765",
+      "tags": [
+        "outlook hotmail 微软邮箱批发",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-33e529e2",
+      "productId": "outlook-account",
+      "title": "注册收件专用-outlook子邮箱-令牌长效_IMAP *注意該格式:邮箱----密码----令牌----client_id(令牌跟client_id位子) /",
+      "price": 0.06,
+      "stock": 227733,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://burstpro-ai.online/products/upstream-1-8-1779638816108",
+      "tags": [
+        "outlook hotmail 微软邮箱批发",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-33e529e2",
+      "productId": "outlook-account",
+      "title": "注册收件专用-outlook子邮箱-令牌长效_IMAP *注意該格式:邮箱----密码----令牌----client_id(令牌跟client_id位子) /",
+      "price": 0.06,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://burstpro-ai.online/products/upstream-1-8-1779638816108",
+      "tags": [
+        "outlook hotmail 微软邮箱批发",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-33e529e2",
+      "productId": "outlook-account",
+      "title": "注册收件专用-outlook子邮箱-令牌长效_IMAP *注意該格式:邮箱----密码----令牌----client_id(令牌跟client_id位子) /",
+      "price": 0.06,
+      "stock": 68014,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://burstpro-ai.online/products/upstream-1-8-1779638816108",
+      "tags": [
+        "outlook hotmail 微软邮箱批发",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-4b832502",
+      "productId": "outlook-account",
+      "title": "Outlook-令牌长效-已绑辅邮(已授权oauth2,IMAP GRAPH)",
+      "price": 0.14,
+      "stock": 229575,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/upstream-1-12-1779638817670",
+      "tags": [
+        "outlook hotmail 微软邮箱批发",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-d490b423",
+      "productId": "outlook-account",
+      "title": "hotmail-令牌长效-已绑辅邮(已授权oauth2,IMAP GRAPH)",
+      "price": 0.14,
+      "stock": 211809,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/upstream-1-13-1779638817472",
+      "tags": [
+        "outlook hotmail 微软邮箱批发",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-30fee5a5",
+      "productId": "outlook-account",
+      "title": "hotmail-令牌长效(已授权oauth2,IMAP GRAPH) / IMAP_GRAPH 双令牌通用",
+      "price": 0.12,
+      "stock": 305126,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/upstream-1-10-1779638817333",
+      "tags": [
+        "outlook hotmail 微软邮箱批发",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-befc8e7b",
+      "productId": "outlook-account",
+      "title": "hotmail-令牌长效(已授权oauth2,IMAP GRAPH) / Graph Api",
+      "price": 0.1,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/upstream-1-10-1779638817333",
+      "tags": [
+        "outlook hotmail 微软邮箱批发",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-97fcac97",
+      "productId": "outlook-account",
+      "title": "hotmail-令牌长效(已授权oauth2,IMAP GRAPH) / IMAP_POP3",
+      "price": 0.12,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://burstpro-ai.online/products/upstream-1-10-1779638817333",
+      "tags": [
+        "outlook hotmail 微软邮箱批发",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-89182348",
+      "productId": "x-paypal",
+      "title": "PayPal 美國虛擬卡*本商品不提供任何售後與教學 諮詢該商品一率不回復 / PayPal 虛擬卡-4513",
+      "price": 8,
+      "stock": 4578,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://burstpro-ai.online/products/PayPalCVV",
+      "tags": [
+        "Paypal",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-8918ac4d",
+      "productId": "x-paypal",
+      "title": "PayPal 美國虛擬卡*本商品不提供任何售後與教學 諮詢該商品一率不回復 / PayPal 虛擬卡-5481",
+      "price": 8,
+      "stock": 4612,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://burstpro-ai.online/products/PayPalCVV",
+      "tags": [
+        "Paypal",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-8918a790",
+      "productId": "x-paypal",
+      "title": "PayPal 美國虛擬卡*本商品不提供任何售後與教學 諮詢該商品一率不回復 / PayPal 虛擬卡-5349",
+      "price": 15,
+      "stock": 4735,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://burstpro-ai.online/products/PayPalCVV",
+      "tags": [
+        "Paypal",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-8918a78f",
+      "productId": "x-paypal",
+      "title": "PayPal 美國虛擬卡*本商品不提供任何售後與教學 諮詢該商品一率不回復 / PayPal 虛擬卡-5348",
+      "price": 15,
+      "stock": 2892,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://burstpro-ai.online/products/PayPalCVV",
+      "tags": [
+        "Paypal",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-8918b054",
+      "productId": "x-paypal",
+      "title": "PayPal 美國虛擬卡*本商品不提供任何售後與教學 諮詢該商品一率不回復 / PayPal 虛擬卡-5569",
+      "price": 8,
+      "stock": 2884,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://burstpro-ai.online/products/PayPalCVV",
+      "tags": [
+        "Paypal",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-89182bcd",
+      "productId": "x-paypal",
+      "title": "PayPal 美國虛擬卡*本商品不提供任何售後與教學 諮詢該商品一率不回復 / PayPal 虛擬卡-4716",
+      "price": 8,
+      "stock": 2787,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://burstpro-ai.online/products/PayPalCVV",
+      "tags": [
+        "Paypal",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-19ea9ac4",
+      "productId": "x-paypal-2",
+      "title": "PayPal接码 美国",
+      "price": 2.5,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://burstpro-ai.online/products/PayPalphoneus",
+      "tags": [
+        "Paypal",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    },
+    {
+      "id": "offer-burstpro-9859b1f5",
+      "productId": "x-codex-2",
+      "title": "美國號碼 Codex接码过验证 / 美國號碼 Codex接码",
+      "price": 2.5,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://burstpro-ai.online/products/CodexSMS",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:21.387Z"
+    }
+  ],
+  "full": true
+}

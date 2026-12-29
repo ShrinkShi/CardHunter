@@ -25,8 +25,9 @@ import {
   hash8,
   inferCategory,
   inferDelivery,
-  matchStandardProduct,
+  matchAllStandardProducts,
   slugifyAscii,
+  specImpliesDifferentTier,
   stripHtml,
 } from "./taxonomy";
 
@@ -119,6 +120,8 @@ export interface Feed {
   shop: FeedShop;
   products: FeedProduct[];
   offers: FeedOffer[];
+  /** true 表示这份 feed 是该店铺当前全部报价（采集器生成），导入时替换该店铺的旧报价。 */
+  full?: boolean;
 }
 
 export interface DatasetContext {
@@ -212,6 +215,17 @@ export function resolveStockStatus(
   return "in_stock";
 }
 
+/** 档位型 SKU 的自定义商品名：保留规格后缀，标题过长时压缩主体而不是截掉规格。 */
+function composeTierTitle(rawTitle: string, spec: string): string {
+  const base = cleanTitle(rawTitle);
+  const specClean = cleanTitle(spec);
+  if (!specClean) return base.slice(0, 80);
+  const combined = `${base} / ${specClean}`;
+  if (combined.length <= 80) return combined;
+  const maxBase = Math.max(16, 80 - specClean.length - 4);
+  return `${base.slice(0, maxBase).replace(/\s+$/g, "")}… / ${specClean}`.slice(0, 80);
+}
+
 function makeCustomProductId(baseTitle: string, taken: Set<string>): string {
   const ascii = slugifyAscii(baseTitle);
   let base = ascii.length >= 3 ? `x-${ascii}` : `x-${hash8(baseTitle)}`;
@@ -275,12 +289,25 @@ export function mapDujiaoProducts(
       const delivery = inferDelivery(rawFullTitle, product.fulfillment_type);
 
       // 1) 标准商品匹配（只在匹配到的 id 真实存在时采用）
-      let productId = matchStandardProduct(rawFullTitle);
-      if (productId && !ctx.existingProductIds.has(productId)) productId = null;
+      //    - 有 SKU 规格时优先看规格；规格暗示"另一个档位"（PRO 5X / Max / Team / 新帐号…）且未命中标准商品时，
+      //      不再回退用商品标题匹配，避免把 PRO 5X 的 SKU 归到 Plus；
+      //    - 商品标题同时命中多个标准商品（歧义）时，只信任规格。
+      const titleMatches = matchAllStandardProducts(rawTitle).filter((id) => ctx.existingProductIds.has(id));
+      let productId: string | null = null;
+      if (spec) {
+        const specMatches = matchAllStandardProducts(spec).filter((id) => ctx.existingProductIds.has(id));
+        if (specMatches.length === 1) productId = specMatches[0];
+        else if (specMatches.length === 0 && !specImpliesDifferentTier(spec) && titleMatches.length === 1) {
+          productId = titleMatches[0];
+        }
+      } else if (titleMatches.length === 1) {
+        productId = titleMatches[0];
+      }
 
-      // 2) 未匹配：生成 / 复用自定义商品（名称 = 清洗后的商品标题）
+      // 2) 未匹配：生成 / 复用自定义商品（名称 = 清洗后的商品标题；档位型规格用完整标题）
       if (!productId) {
-        const baseTitle = cleanTitle(rawTitle) || title;
+        const baseTitle =
+          (spec && specImpliesDifferentTier(spec) ? composeTierTitle(rawTitle, spec) : cleanTitle(rawTitle)) || title;
         const key = baseTitle.toLowerCase();
         const knownId = customIdByTitle.get(key) ?? ctx.existingProductNames.get(key);
         // 只用标题推断品类：店铺自定义分类名（如 "gpt"）容易把无关商品带偏
@@ -421,6 +448,7 @@ export async function collectDujiao(
     },
     products: mapped.products,
     offers: mapped.offers,
+    full: true,
   };
 
   const stats: CollectStats = {

@@ -138,22 +138,22 @@ CardHunter 提供三个只读 JSON 接口，均由 Next.js Route Handlers 实现
   "demo": false,
   "note": "数据集包含真实导入的卡网信息与/或演示数据；演示记录仍带 isDemo 标记。…",
   "stats": {
-    "shopCount": 15,
-    "activeShopCount": 13,
-    "productCount": 65,
-    "offerCount": 225,
-    "inStockOfferCount": 190,
+    "shopCount": 20,
+    "activeShopCount": 18,
+    "productCount": 109,
+    "offerCount": 347,
+    "inStockOfferCount": 272,
     "categoryCount": 11,
-    "lastUpdatedAt": "2026-12-29T10:05:04.128Z",
+    "lastUpdatedAt": "2026-12-29T10:32:25.340Z",
     "isDemo": true,
     "categories": [
       {
         "category": { "id": "ai-subscription", "name": "AI 订阅会员", "shortName": "AI 订阅", "keywords": [] },
-        "productCount": 21,
-        "offerCount": 91,
-        "inStockOfferCount": 78,
-        "minPrice": 28,
-        "shopCount": 10
+        "productCount": 40,
+        "offerCount": 141,
+        "inStockOfferCount": 124,
+        "minPrice": 0.05,
+        "shopCount": 14
       }
     ]
   },

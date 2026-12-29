@@ -20,7 +20,7 @@
 </div>
 
 > **数据说明**
-> 当前数据集 = **3 家真实卡网**（AC 卡网、MFTT 小铺、Kapay 专业 AI 订阅，经独角数卡公开商品接口采集）+ **12 家演示卡网**（虚构名称、`.example` 保留域名、`isDemo: true`）。共 15 家卡网、65 款商品、225 条报价（190 条有货）。采集数据是采集时刻的快照，价格与库存可能已变化，请以原站为准。采集与接入方法见 [docs/COLLECTORS.md](docs/COLLECTORS.md) 与 [docs/DATA.md](docs/DATA.md)。
+> 当前数据集 = **8 家真实卡网**（AC 卡网、MFTT 小铺、Kapay 专业 AI 订阅、小久卡网、BurstPro AI、CCDAWANG 卡网、Morimm 卡网、Aitonse 小铺，经独角数卡公开商品接口采集）+ **12 家演示卡网**（虚构名称、`.example` 保留域名、`isDemo: true`）。共 20 家卡网、109 款商品、347 条报价（272 条有货）。采集数据是采集时刻的快照，价格与库存可能已变化，请以原站为准。采集与接入方法见 [docs/COLLECTORS.md](docs/COLLECTORS.md) 与 [docs/DATA.md](docs/DATA.md)。
 
 ---
 
@@ -55,8 +55,10 @@ CardHunter 想解决的是「**我想买某个东西，哪家卡网在卖、多�
 | 使用指南 | 搜索原理、数据接入方式、风险边界的可读说明（`/guide`） |
 | 检索 API | `/api/search`、`/api/suggest`、`/api/overview`，见 [docs/API.md](docs/API.md) |
 | 数据工具 | 数据校验、统计、演示数据生成器、Feed 导入脚本（`npm run data:validate` 等） |
-| 采集器 | 独角数卡公开商品接口采集器（`npm run collect:all`）：自动匹配标准商品、为无法匹配的商品生成自定义条目、推断品类与交付方式，输出 feed JSON 后导入 |
-| 测试 | 63 个 Node 单元测试（分词 / 排序 / 筛选 / 分面 / 数据完整性 / 采集器映射）+ 20 项浏览器交互冒烟检查 |
+| 采集器 | 独角数卡公开商品接口采集器（`npm run collect:all`）：自动匹配标准商品（含多 SKU 档位拆分）、为无法匹配的商品生成自定义条目、推断品类与交付方式，输出 feed JSON 后导入；完整 feed 导入时替换该店旧报价并清理孤儿商品 |
+| 价格历史 | 每次导入记录快照到 `data/history/<shopId>.json`；商品页展示近 30 天「有货最低价」走势、历史最低价与较首次变化（快照 ≥2 个采集日后出曲线） |
+| 报价提示 | 从原站标题自动识别「需资格/搭配」「无质保」「下单前看说明」等限制条件，在报价行以提示徽标展示 |
+| 测试 | 73 个 Node 单元测试（分词 / 排序 / 筛选 / 分面 / 数据完整性 / 采集器映射 / 价格历史）+ 20 项浏览器交互冒烟检查 |
 | 其他 | 深色模式、响应式布局、SEO（metadata / sitemap / robots / JSON-LD）、无障碍标签 |
 
 ## 技术栈
@@ -117,14 +119,15 @@ npm run start
 | 文件 | 内容 |
 | --- | --- |
 | `categories.json` | 11 个品类（AI 订阅、AI API、影音、软件、网盘、网络、游戏、账号、学习、设计、其他） |
-| `shops.json` | 15 家卡网（12 家演示 + 3 家公开接口采集：AC 卡网、MFTT 小铺、Kapay 专业 AI 订阅） |
-| `products.json` | 65 款标准商品（51 款标准 + 14 款采集时自动生成的商品） |
-| `offers.json` | 225 条报价（167 条演示 + 58 条采集；190 条有货） |
+| `shops.json` | 20 家卡网（12 家演示 + 8 家公开接口采集） |
+| `products.json` | 109 款商品（51 款标准商品 + 58 款采集时自动生成的自定义商品） |
+| `offers.json` | 347 条报价（167 条演示 + 180 条采集；272 条有货） |
 | `aliases.json` | 同义词组、意图词、热门搜索词 |
 | `dataset-meta.json` | 数据集版本、演示标记与说明 |
 
 - 校验：`npm run data:validate`；统计：`npm run data:stats`；
 - 采集真实卡网：`npm run collect:all`（来源登记在 `config/collector-sources.json`）→ `npm run import:feed -- data/feeds/<id>.json`；
+- 价格历史：`data/history/<shopId>.json`（每次导入自动记录快照，最多保留 90 个）；
 - 接入其它数据：按 [docs/DATA.md](docs/DATA.md) 编辑 JSON 或使用 `npm run import:feed -- path/to/feed.json`；
 - 重新生成演示数据：`node scripts/seed-demo-data.mjs`（固定随机种子，结果可复现）。**注意**：它会覆盖 `src/data/*.json`，包括已导入的真实数据，仅在需要恢复纯演示数据时使用。
 
@@ -146,14 +149,17 @@ CardHunter/
 │  │  ├─ sitemap.ts / robots.ts / error.tsx / not-found.tsx
 │  ├─ components/             # 页面与业务组件（SearchInput、SearchExperience、ShopCard 等）
 │  ├─ lib/
-│  │  ├─ search/              # text.ts 分词、engine.ts 索引与打分、params.ts URL 状态
+│  │  ├─ search/              # text.ts 分词、engine.ts 索引与打分（createSearchEngine 工厂）、params.ts URL 状态
 │  │  ├─ data.ts              # 数据集加载、聚合与展示辅助
+│  │  ├─ history.ts           # 价格历史：每日有货最低价聚合、历史统计
+│  │  ├─ caveats.ts           # 报价限制条件识别（需资格/无质保/看说明）
 │  │  ├─ labels.ts / format.ts / types.ts
 │  └─ data/                   # JSON 数据集（见上）
 ├─ scripts/                   # 演示数据生成、校验、统计、Feed 导入、UI 冒烟
 │  └─ collect/                # 独角数卡采集器：taxonomy.ts / dujiao.ts / run-collectors.ts
 ├─ config/collector-sources.json  # 采集来源登记表（id / 名称 / baseUrl / enabled）
 ├─ data/feeds/                # 采集器输出的 feed JSON（审计与重复导入用）
+├─ data/history/              # 每次导入记录的价格历史快照（按店铺）
 ├─ tests/                     # node:test 单元测试 + fixtures/dataset.ts 夹具
 ├─ docs/                      # 详细文档
 ├─ assets/screenshots/        # README 截图
@@ -171,7 +177,7 @@ CardHunter/
 | `npm run build` / `npm run start` | 生产构建 / 启动生产服务 |
 | `npm run lint` | ESLint 检查 |
 | `npm run typecheck` | TypeScript 类型检查（`tsc --noEmit`） |
-| `npm test` | 运行 63 个单元测试（node:test + tsx；其中 15 个依赖演示数据的断言在混合数据集下自动跳过） |
+| `npm test` | 运行 73 个单元测试（node:test + tsx；其中 15 个依赖演示数据的断言在混合数据集下自动跳过） |
 | `npm run data:validate` | 校验数据集（ID、引用、价格、库存、演示边界） |
 | `npm run data:stats` | 打印数据集统计 |
 | `npm run import:feed -- <feed.json> [--dry-run]` | 导入外部 Feed（真实卡网数据） |
@@ -198,10 +204,10 @@ CardHunter/
 
 ## 后续可做
 
-- [x] 采集器：独角数卡公开商品接口采集器（AC 卡网 / MFTT 小铺 / Kapay 专业 AI 订阅）
+- [x] 采集器：独角数卡公开商品接口采集器（已接入 8 家真实卡网）
+- [x] 价格历史：导入时记录快照，商品页展示近 30 天走势与历史最低价
 - [ ] 更多发卡网系统适配：链动小铺、Kami、自建站等
-- [ ] 定时采集与变更检测（价格 / 库存变化记录与提醒）
-- [ ] 价格历史：记录报价随时间的变化，展示走势与「历史低价」
+- [ ] 定时采集（cron / GitHub Actions）与价格 / 库存变化提醒
 - [ ] 用户提交：卡网 / 商品提交与审核流程
 - [ ] 数据持久化：把 JSON 数据集迁移到数据库（如 Supabase / SQLite）以支持更大规模
 - [ ] 部署示例：Vercel / Docker / Cloudflare 的部署说明

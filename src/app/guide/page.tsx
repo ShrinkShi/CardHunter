@@ -144,6 +144,8 @@ export default function GuidePage() {
               <li><code>src/data/offers.json</code>：报价（商品、店铺、原站标题、价格、库存、交付方式、链接、更新时间）；</li>
               <li><code>src/data/aliases.json</code>：同义词组、意图词与热门搜索词；</li>
               <li><code>src/data/dataset-meta.json</code>：数据集版本、演示标记与说明。</li>
+              <li><code>data/feeds/&lt;店铺 id&gt;.json</code>：采集器输出的 feed（<code>full: true</code> 表示该店当前全部报价）；</li>
+              <li><code>data/history/&lt;店铺 id&gt;.json</code>：每次导入记录的价格历史快照，商品页「价格走势」据此计算。</li>
             </ul>
             <h3>接入方式</h3>
             <ol>
@@ -177,6 +179,12 @@ export default function GuidePage() {
               <li>「有货最低价」是信息聚合结果，不代表推荐，也不代表该报价一定可成交；</li>
               <li>低价商品可能是共享账号、拼车车位或来源不明的额度，购买前请确认是否独享、质保范围与退款规则；</li>
               <li>卡网本身存在跑路、售后不履约等风险，建议小额试单，保留订单与聊天记录。</li>
+              <li>
+                报价行上的提示徽标（「需资格/搭配」「无质保」「下单前看说明」）来自对原站标题的自动识别，提醒你低价可能附带条件，下单前请核对原站描述；
+              </li>
+              <li>
+                商品页的「价格走势」来自每次导入（采集）时的快照，按北京时间自然日统计有货最低价；快照不足两个采集日时只显示当前记录，不构成价格承诺。
+              </li>
             </ul>
 
             <h2 id="faq">常见问题</h2>

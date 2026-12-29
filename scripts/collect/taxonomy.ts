@@ -64,27 +64,27 @@ const CATEGORY_RULES: Array<{ id: string; test: RegExp }> = [
   },
   {
     id: "game",
-    test: /steam|\bpsn\b|playstation|xbox|nintendo|eshop|switch|任天堂|点卡|游戏|game|充值卡|礼品卡|gift\s*card/i,
+    test: /steam|\bpsn\b|playstation|xbox|nintendo|eshop|switch|任天堂|点卡|點卡|游戏|遊戲|game|充值卡|礼品卡|禮品卡|gift\s*card/i,
   },
   {
     id: "streaming",
-    test: /netflix|奈飞|网飞|spotify|声田|youtube|油管|disney|hbo|爱奇艺|iqiyi|腾讯视频|优酷|芒果|apple\s*music|流媒体|音乐会员|视频会员/i,
+    test: /netflix|奈飞|奈飛|网飞|spotify|声田|youtube|油管|disney|hbo|爱奇艺|愛奇藝|iqiyi|腾讯视频|騰訊視頻|优酷|芒果|apple\s*music|流媒体|音樂會員|视频会员|視頻會員/i,
   },
   {
     id: "software",
-    test: /office|microsoft\s*365|m365|windows|win\s*1[01]|adobe|creative\s*cloud|photoshop|jetbrains|intellij|pycharm|webstorm|autocad|matlab|sketch|正版软件|软件/i,
+    test: /office|microsoft\s*365|m365|windows|win\s*1[01]|adobe|creative\s*cloud|photoshop|jetbrains|intellij|pycharm|webstorm|autocad|matlab|sketch|正版软件|正版軟體|软件|軟體/i,
   },
   {
     id: "cloud",
-    test: /网盘|云盘|云存储|netdisk|icloud|google\s*one|onedrive|dropbox|阿里云盘|夸克|百度云|baidu/i,
+    test: /网盘|網盤|云盘|雲盤|云存储|netdisk|icloud|google\s*one|onedrive|dropbox|阿里云盘|夸克|百度云|baidu/i,
   },
-  { id: "network", test: /机场|节点|clash|v2ray|vmess|trojan|科学上网|梯子|\bvpn\b|加速器|代理/i },
+  { id: "network", test: /机场|機場|节点|節點|clash|v2ray|vmess|trojan|科学上网|科學上網|梯子|\bvpn\b|加速器|代理/i },
   {
     id: "learning",
-    test: /notion|grammarly|coursera|udemy|百度文库|知网|学习|课程|网课|文档|论文|教育/i,
+    test: /notion|grammarly|coursera|udemy|百度文库|知网|学习|學習|课程|課程|网课|文档|文檔|论文|教育/i,
   },
-  { id: "design", test: /canva|figma|剪映|capcut|设计|作图|美工|创客贴|稿定/i },
-  { id: "account", test: /gmail|outlook|hotmail|邮箱|apple\s*id|美区\s*id|账号|帐号|成品号|老号|account/i },
+  { id: "design", test: /canva|figma|剪映|capcut|设计|設計|作图|美工|创客贴|稿定/i },
+  { id: "account", test: /gmail|outlook|hotmail|邮箱|郵箱|apple\s*id|美区\s*id|美區\s*id|账号|帐号|帳號|成品号|成品號|老号|老號|account/i },
 ];
 
 /** 根据标题（+ 店铺分类名）推断 CardHunter 品类 ID，兜底为 other。 */
@@ -125,9 +125,9 @@ const PRODUCT_RULES: Array<{ id: string; test: RegExp }> = [
   { id: "spotify", test: /spotify|声田/i },
   { id: "youtube-premium", test: /youtube|油管/i },
   { id: "disney-plus", test: /disney/i },
-  { id: "iqiyi", test: /爱奇艺|iqiyi/i },
-  { id: "tencent-video", test: /腾讯视频/i },
-  { id: "microsoft-365", test: /microsoft\s*365|office\s*365|m365|office\s*(家庭|个人|商业)/i },
+  { id: "iqiyi", test: /爱奇艺|愛奇藝|iqiyi/i },
+  { id: "tencent-video", test: /腾讯视频|騰訊視頻/i },
+  { id: "microsoft-365", test: /microsoft\s*365|office\s*365|m365|微軟\s*365|office\s*(家庭|个人|商业|家用)/i },
   { id: "office-2021", test: /office\s*20(19|21|24)|office\s*永久/i },
   { id: "adobe-creative-cloud", test: /adobe|creative\s*cloud|ps\s*全家桶/i },
   { id: "jetbrains-all-products", test: /jetbrains|intellij|pycharm|webstorm/i },
@@ -158,21 +158,37 @@ const PRODUCT_RULES: Array<{ id: string; test: RegExp }> = [
 
 /** 返回匹配到的标准商品 id；没有把握时返回 null（由采集器创建自定义商品）。 */
 export function matchStandardProduct(title: string): string | null {
+  return matchAllStandardProducts(title)[0] ?? null;
+}
+
+/** 返回标题命中的全部标准商品 id（按规则顺序去重），用于识别"一个标题包含多个档位"的歧义商品。 */
+export function matchAllStandardProducts(title: string): string[] {
   const input = String(title ?? "");
+  const ids: string[] = [];
   for (const rule of PRODUCT_RULES) {
-    if (rule.test.test(input)) return rule.id;
+    if (rule.test.test(input) && !ids.includes(rule.id)) ids.push(rule.id);
   }
-  return null;
+  return ids;
+}
+
+/**
+ * SKU 规格是否暗示"另一个档位 / 另一种商品"（如 PRO 5X、Max、Team、新帐号）。
+ * 这类规格不能回退用商品标题匹配，否则会把 PRO 5X 的 SKU 误归到 Plus。
+ */
+const SPEC_TIER_RE = /(?:pro|max|ultra|team|business|enterprise)(?![a-z])|\b\d+x\b|新帐号|新帳號|新账号|新號|新号/i;
+
+export function specImpliesDifferentTier(spec: string): boolean {
+  return SPEC_TIER_RE.test(String(spec ?? ""));
 }
 
 /** 从标题推断交付方式；推断不出时按平台发货类型兜底（auto / manual / unknown）。 */
 export function inferDelivery(title: string, fulfillment?: string | null): DeliveryType {
   const text = String(title ?? "");
-  if (/邀请|席位|团队|team/i.test(text)) return "invite";
-  if (/卡密|cdk|激活码|兑换码|礼品卡|点卡|密钥/i.test(text)) return "cdkey";
+  if (/邀请|邀請|席位|团队|團隊|team/i.test(text)) return "invite";
+  if (/卡密|cdk|激活码|激活碼|兑换码|兌換碼|礼品卡|禮品卡|点卡|點卡|密钥|密鑰|授權|授权/i.test(text)) return "cdkey";
   // 「代充 自己账号」应归为代充，所以代充先于「账号」判断
-  if (/代充|直充|充值|续费|官方充值/i.test(text)) return "recharge";
-  if (/成品号|成品账号|独享号|老号|账号|帐号/i.test(text)) return "account";
+  if (/代充|直充|充值|续费|續費|官方充值/i.test(text)) return "recharge";
+  if (/成品号|成品號|成品账号|成品帳號|独享号|獨享號|老号|老號|账号|帐号|帳號/i.test(text)) return "account";
   if (fulfillment === "auto") return "auto";
   if (fulfillment === "manual") return "manual";
   return "unknown";

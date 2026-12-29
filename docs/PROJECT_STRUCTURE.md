@@ -29,6 +29,7 @@ CardHunter/
 │  │  ├─ OfferLine.tsx             # 报价行（卡网 + 交付方式 + 价格 + 库存）
 │  │  ├─ badges.tsx                # 库存 / 交付 / 店铺状态 / 演示 徽标
 │  │  ├─ CategoryIcon.tsx          # 品类图标映射
+│  │  ├─ PriceSparkline.tsx        # 价格走势折线图（SVG）
 │  │  ├─ SectionHeading.tsx / Logo.tsx / JsonLd.tsx / ThemeToggle.tsx
 │  ├─ lib/
 │  │  ├─ search/
@@ -37,6 +38,8 @@ CardHunter/
 │  │  │  ├─ engine.ts              # 索引、BM25、过滤、聚合、分面、排序、suggest
 │  │  │  └─ params.ts              # URL 状态解析与构建
 │  │  ├─ data.ts                   # 数据集加载、查找表、统计、聚合辅助（服务端 / 脚本使用）
+│  │  ├─ history.ts                # 价格历史：每日有货最低价、历史统计、读取 data/history
+│  │  ├─ caveats.ts                # 报价限制条件识别（需资格/搭配、无质保、看说明）
 │  │  ├─ labels.ts                 # 展示文案常量（客户端可安全引用）
 │  │  ├─ format.ts                 # 价格 / 时间格式化、cn
 │  │  └─ types.ts                  # 数据模型类型
@@ -55,11 +58,13 @@ CardHunter/
 │     └─ run-collectors.ts         # 依次运行 registry 中启用的来源
 ├─ config/collector-sources.json   # 采集来源登记表（id / name / baseUrl / platform / enabled）
 ├─ data/feeds/                     # 采集器输出的 feed JSON（data/feeds/<id>.json）
+├─ data/history/                   # 每次导入记录的价格历史快照（data/history/<shopId>.json）
 ├─ tests/
 │  ├─ fixtures/dataset.ts          # 引擎测试夹具数据集
 │  ├─ text.test.ts / search.test.ts / data.test.ts
 │  ├─ engine.test.ts               # 基于夹具的引擎行为测试
-│  └─ collector.test.ts            # 采集器规则与映射测试
+│  ├─ collector.test.ts            # 采集器规则与映射测试
+│  └─ history.test.ts              # 价格历史聚合测试
 ├─ docs/                           # 本文档、DEVELOPMENT、DATA、COLLECTORS、API
 ├─ assets/screenshots/             # README 截图
 ├─ .dev-records/                   # 开发过程记录

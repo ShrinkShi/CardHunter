@@ -43,13 +43,14 @@ npm run start        # 默认 3000 端口，可用 -- -p 3100 指定
 
 ## 测试
 
-### 单元测试（63 个）
+### 单元测试（73 个）
 
 - `tests/text.test.ts`（4）：归一化、分词（中文 bigram / 英文单词 / 单字）、带位置分词；
 - `tests/engine.test.ts`（19）：基于夹具数据集 `tests/fixtures/dataset.ts` 的引擎行为 —— 精确命中、有货最低价口径、仅看有货、中文别名与意图词、防误召回、无有货兜底、筛选、排序、分页、分面、店铺检索、`type` 过滤、浏览模式、无结果、价格区间容错、确定性、`suggest`、多实例隔离；
 - `tests/search.test.ts`（17）：默认引擎 + 仓库数据集的行为；其中 15 个依赖演示数据具体内容的断言，在数据集不是纯演示（`meta.demo=false`）时自动跳过；
 - `tests/data.test.ts`（12）：ID 唯一、引用完整、字段合法、演示边界、别名配置、`summarizePrices`、统计一致性、URL 状态解析与构建往返；
-- `tests/collector.test.ts`（11）：`cleanTitle` / `inferCategory` / `inferDelivery` / `matchStandardProduct`、库存解析、`mapDujiaoProducts`（标准商品匹配、多 SKU、自定义商品、幂等 id）、`collectDujiao`（注入假 fetch，不访问网络）。
+- `tests/collector.test.ts`（14）：`cleanTitle` / `inferCategory` / `inferDelivery` / `matchStandardProduct` / `matchAllStandardProducts` / `specImpliesDifferentTier`、库存解析、`mapDujiaoProducts`（标准商品匹配、多 SKU、多档位 SKU 拆分、自定义商品、幂等 id）、`collectDujiao`（注入假 fetch，不访问网络）、`offerCaveat` 提示识别；
+- `tests/history.test.ts`（7）：北京时间自然日分桶、每日有货最低价聚合（跨店铺取最低、缺货忽略、同日取最新快照）、时间窗口、历史最低/最高/首次对比、空序列、全缺货日不生成价格点。
 
 > 接入真实卡网后，`npm test` 会自动跳过依赖演示数据内容的断言（`meta.demo=false` 时），引擎行为的回归由夹具测试保证。
 
@@ -155,7 +156,12 @@ score_doc = BM25(expanded query terms) × (0.4 + 0.6 × coverage)
 
 ## 采集器
 
-采集器（独角数卡公开商品接口）位于 `scripts/collect/`，来源登记在 `config/collector-sources.json`，输出 feed 到 `data/feeds/<id>.json`，再用 `npm run import:feed` 导入。详细说明（字段映射、品类推断、标准商品匹配、幂等与合规）见 [COLLECTORS.md](COLLECTORS.md)。
+采集器（独角数卡公开商品接口）位于 `scripts/collect/`，来源登记在 `config/collector-sources.json`，输出 feed 到 `data/feeds/<id>.json`，再用 `npm run import:feed` 导入。详细说明（字段映射、品类推断、标准商品匹配、多 SKU 档位拆分、完整 feed 替换、幂等与合规）见 [COLLECTORS.md](COLLECTORS.md)。
+
+## 价格历史与报价提示
+
+- `src/lib/history.ts`：`buildDailyPricePoints`（纯函数，按北京时间自然日聚合多店铺快照中的有货最低价）、`summarizePriceHistory`（历史最低/最高/首次对比）、`getProductPriceHistory`（读取 `data/history/*.json`，进程内缓存）。快照由 `scripts/import-feed.ts` 在每次导入后写入（`data/history/<shopId>.json`，与上一快照一致时只刷新时间，最多保留 90 个）。商品页的「价格走势」区块在快照 ≥2 个采集日时显示 `PriceSparkline` 折线图与统计。
+- `src/lib/caveats.ts`：`offerCaveat(title)` 从原站标题识别「需资格/搭配」「无质保」「下单前看说明」，在 `OfferLine` 与商品页报价行以 `ch-badge-warn` 徽标展示，避免低价报价的条件被隐藏。
 
 ## 新增页面 / 组件
 

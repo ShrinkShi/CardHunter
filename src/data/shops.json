@@ -513,7 +513,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T10:05:00.184Z",
+    "lastCheckedAt": "2026-12-29T10:32:12.777Z",
     "featured": false,
     "isDemo": false
   },
@@ -526,8 +526,8 @@
     "status": "active",
     "categories": [
       "ai-subscription",
-      "ai-api",
-      "other"
+      "other",
+      "ai-api"
     ],
     "description": "MFTT 小铺：独角数卡发卡站，商品信息通过公开商品接口自动采集（20 个在售商品）。",
     "tags": [
@@ -544,7 +544,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T10:05:01.201Z",
+    "lastCheckedAt": "2026-12-29T10:32:15.189Z",
     "featured": false,
     "isDemo": false
   },
@@ -574,7 +574,165 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T10:05:04.128Z",
+    "lastCheckedAt": "2026-12-29T10:32:18.261Z",
+    "featured": false,
+    "isDemo": false
+  },
+  {
+    "id": "xiaojiu",
+    "name": "小久卡网",
+    "domain": "98-xj.com",
+    "url": "https://98-xj.com",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "ai-api"
+    ],
+    "description": "小久卡网：独角数卡发卡站，商品信息通过公开商品接口自动采集（20 个在售商品）。",
+    "tags": [
+      "自动采集",
+      "独角数卡"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "recharge",
+      "invite",
+      "auto"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T10:32:19.814Z",
+    "featured": false,
+    "isDemo": false
+  },
+  {
+    "id": "burstpro",
+    "name": "BurstPro AI",
+    "domain": "burstpro-ai.online",
+    "url": "https://burstpro-ai.online",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "account",
+      "ai-subscription",
+      "other"
+    ],
+    "description": "BurstPro AI：独角数卡发卡站，商品信息通过公开商品接口自动采集（16 个在售商品）。",
+    "tags": [
+      "自动采集",
+      "独角数卡"
+    ],
+    "deliveryTypes": [
+      "account",
+      "manual",
+      "invite",
+      "cdkey",
+      "auto"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T10:32:21.387Z",
+    "featured": false,
+    "isDemo": false
+  },
+  {
+    "id": "ccdawang",
+    "name": "CCDAWANG 卡网",
+    "domain": "ccdawang.win",
+    "url": "https://ccdawang.win",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "account"
+    ],
+    "description": "CCDAWANG 卡网：独角数卡发卡站，商品信息通过公开商品接口自动采集（6 个在售商品）。",
+    "tags": [
+      "自动采集",
+      "独角数卡"
+    ],
+    "deliveryTypes": [
+      "recharge",
+      "auto",
+      "cdkey"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T10:32:23.524Z",
+    "featured": false,
+    "isDemo": false
+  },
+  {
+    "id": "morimm",
+    "name": "Morimm 卡网",
+    "domain": "morimm.com",
+    "url": "https://morimm.com",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "other",
+      "ai-subscription",
+      "network",
+      "account"
+    ],
+    "description": "Morimm 卡网：独角数卡发卡站，商品信息通过公开商品接口自动采集（20 个在售商品）。",
+    "tags": [
+      "自动采集",
+      "独角数卡"
+    ],
+    "deliveryTypes": [
+      "auto",
+      "recharge",
+      "cdkey",
+      "manual"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T10:32:24.410Z",
+    "featured": false,
+    "isDemo": false
+  },
+  {
+    "id": "aitonse",
+    "name": "Aitonse 小铺",
+    "domain": "shop.aitonse.com",
+    "url": "https://shop.aitonse.com",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "other",
+      "account",
+      "ai-api"
+    ],
+    "description": "Aitonse 小铺：独角数卡发卡站，商品信息通过公开商品接口自动采集（5 个在售商品）。",
+    "tags": [
+      "自动采集",
+      "独角数卡"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "account",
+      "invite"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T10:32:25.340Z",
     "featured": false,
     "isDemo": false
   }

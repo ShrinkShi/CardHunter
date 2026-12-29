@@ -25,7 +25,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T10:05:04.128Z"
+    "lastCheckedAt": "2026-12-29T10:32:18.261Z"
   },
   "products": [],
   "offers": [
@@ -42,7 +42,7 @@
         "chatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T10:05:04.128Z"
+      "updatedAt": "2026-12-29T10:32:18.261Z"
     },
     {
       "id": "offer-kapay-fbc6ae19",
@@ -57,7 +57,7 @@
         "chatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T10:05:04.128Z"
+      "updatedAt": "2026-12-29T10:32:18.261Z"
     },
     {
       "id": "offer-kapay-aedff118",
@@ -72,7 +72,7 @@
         "chatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T10:05:04.128Z"
+      "updatedAt": "2026-12-29T10:32:18.261Z"
     },
     {
       "id": "offer-kapay-1fc7a3c2",
@@ -87,7 +87,7 @@
         "chatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T10:05:04.128Z"
+      "updatedAt": "2026-12-29T10:32:18.261Z"
     },
     {
       "id": "offer-kapay-52275ed9",
@@ -102,7 +102,7 @@
         "chatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T10:05:04.128Z"
+      "updatedAt": "2026-12-29T10:32:18.261Z"
     },
     {
       "id": "offer-kapay-e7fd4283",
@@ -117,7 +117,7 @@
         "chatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T10:05:04.128Z"
+      "updatedAt": "2026-12-29T10:32:18.261Z"
     },
     {
       "id": "offer-kapay-b9dd4ac1",
@@ -132,7 +132,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:05:04.128Z"
+      "updatedAt": "2026-12-29T10:32:18.261Z"
     },
     {
       "id": "offer-kapay-80af2fe7",
@@ -147,7 +147,8 @@
         "Claude",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T10:05:04.128Z"
+      "updatedAt": "2026-12-29T10:32:18.261Z"
     }
-  ]
+  ],
+  "full": true
 }

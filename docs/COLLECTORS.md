@@ -33,6 +33,11 @@ src/data/{shops,products,offers,aliases,dataset-meta}.json → 页面与检索
 | `ac-card` | AC 卡网 | https://ac-card.org | 9 条报价，AI 订阅为主 |
 | `mfttai` | MFTT 小铺 | https://shop.mfttai.com | 41 条报价，CDK / 卡密为主，库存数量对部分商品隐藏 |
 | `kapay` | Kapay 专业 AI 订阅 | https://kapay.shop | 8 条报价，人工交付代充为主 |
+| `xiaojiu` | 小久卡网 | https://98-xj.com | 24 条报价，Grok / Gemini / ChatGPT / Claude / Codex 卡冲与成品号 |
+| `burstpro` | BurstPro AI | https://burstpro-ai.online | 45 条报价，繁体标题，多档位 SKU（PLUS / PRO 5X / 20X / 50X） |
+| `ccdawang` | CCDAWANG 卡网 | https://ccdawang.win | 8 条报价，GPT Plus 半价号 / 成品 / CDK |
+| `morimm` | Morimm 卡网 | https://morimm.com | 27 条报价，ChatGPT / Gemini / Codex / Telegram 等 |
+| `aitonse` | Aitonse 小铺 | https://shop.aitonse.com | 20 条报价，Plus 卡密 / 成品号 / Team 为主 |
 
 > 采集数据是采集时刻的快照；重新采集后再次导入即可刷新。演示数据（12 家虚构店铺）与真实采集数据可以共存，各自带 `isDemo` 标记。
 
@@ -136,6 +141,61 @@ npm run data:validate && npm test
 
 匹配不到的高阶 / 长尾商品（如 `GPT 5x pro`、`Grok Ultra CDK`、`接码服务`）会生成**自定义商品**：名称 = 清洗后的标题，`id` 以 `x-` 开头，按标题去重（同一轮采集内以及跨店铺同名商品会复用同一个 id）。
 
+### 多 SKU 与档位匹配
+
+一个商品可能有多个 SKU 规格（例如 BurstPro 的 `ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X` 商品有 4 个档位 SKU）。匹配规则：
+
+1. **规格优先**：SKU 规格能唯一匹配到标准商品时，采用规格的匹配结果（如 `正价PLUS` → `chatgpt-plus`）；
+2. **规格暗示其它档位时不回退**：规格包含 `PRO / MAX / ULTRA / TEAM / BUSINESS / ENTERPRISE / 5X / 20X / 50X / 新帐号` 等档位词，但规格本身没匹配到标准商品时，**不再**用商品标题回退匹配 —— 否则 `PRO 5X` 的 SKU 会被误归到 `chatgpt-plus`，把「有货最低价」拉低到错误的价格；
+3. **歧义标题只信规格**：商品标题同时命中多个标准商品时，只在规格能唯一确定时归类；
+4. 其余情况生成自定义商品；档位型规格用「标题 / 规格」作为商品名（过长时压缩标题主体，保留规格后缀）。
+
+示例：`GPT 5x pro`、`Grok Ultra CDK`、`ChatGPT Codex 额度点 CDK` 等都会成为独立的自定义商品，而不是被塞进 `chatgpt-pro` / `grok-supergrok`。
+
+### 完整 feed 替换与清理
+
+采集器生成的 feed 带 `"full": true`（表示这份 feed 是该店铺当前**全部**报价）。`import:feed` 遇到 `full: true` 时会：
+
+- 先移除该店铺中不在本次 feed 里的旧报价（商品下架、或归类变化导致 id 变化）；
+- 合并新报价（按 id / 店铺+商品+标题去重更新）；
+- 清理不再被任何报价引用的自定义商品（`x-` 开头），标准商品保留。
+
+手工 feed 不设 `full`（默认 `false`），只做增量合并，不会删除已有报价。
+
+### 报价提示徽标（`src/lib/caveats.ts`）
+
+低价报价常附带条件。采集/展示时会从**原站标题**识别并显示提示徽标：
+
+| 徽标 | 触发关键词（示例） |
+| --- | --- |
+| 需资格/搭配 | 半价号、半价资格、资格号、必须有、需有、搭配、新帐号/新账号/新号 |
+| 无质保 | 无质保、无售后、不提供…售后、不回复、不处理、不管 |
+| 下单前看说明 | 请先阅读、慎拍、勿拍、勿下单、请勿 |
+
+徽标出现在搜索结果报价行（`OfferLine`）和商品页报价行，提醒用户点进原站核对条件。
+
+### 价格历史快照（`data/history/<shopId>.json`）
+
+每次 `import:feed` 写入数据后，会把该店铺**导入后的全部报价**记录为一个快照：
+
+```json
+{
+  "shopId": "ac-card",
+  "shopName": "AC 卡网",
+  "snapshots": [
+    {
+      "at": "2026-12-29T10:26:00.000Z",
+      "offers": [{ "productId": "chatgpt-plus", "title": "GPT PLUS 一个月 成品号", "price": 90, "stockStatus": "in_stock", "delivery": "account" }]
+    }
+  ]
+}
+```
+
+- 与上一次快照完全一致（productId / title / price / stockStatus）时只刷新 `at`，不追加；
+- 每个店铺最多保留 90 个快照；
+- 商品页的「价格走势」按**北京时间自然日**聚合：同一天同一店铺取最后一次快照，跨店铺取当天有货最低价；缺货快照不参与最低价；
+- 快照 ≥2 个采集日时显示折线图与历史最低 / 历史最高 / 较首次变化；只有 1 个采集日时显示当前记录并提示下次采集后出走势。
+
 ### 把自定义商品合并为标准商品
 
 1. 在 `src/data/products.json` 里新建标准商品（或复用已有 id）；
@@ -145,8 +205,9 @@ npm run data:validate && npm test
 ## 幂等与重复采集
 
 - 报价 id 由 `shopId + productId + title` 的哈希决定，重复采集同一商品 → 导入时按 id **更新**，不会重复累加；
+- 完整 feed（`full: true`）导入时先移除该店已下架 / 已改归类的旧报价，并清理无报价的自定义商品（见上）；
 - 自定义商品按名称去重；若已有自定义商品的品类与本次推断不一致，feed 会带上该商品条目，导入时更新品类；
-- 导入脚本对每条 feed 自增 `dataset-meta.version` 并刷新 `generatedAt`。
+- 导入脚本对每条 feed 自增 `dataset-meta.version` 并刷新 `generatedAt`；同时追加价格历史快照。
 
 ## 新增来源
 

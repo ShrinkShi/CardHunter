@@ -1,0 +1,74 @@
+{
+  "shopId": "ac-card",
+  "shopName": "AC 卡网",
+  "snapshots": [
+    {
+      "at": "2026-12-29T10:32:26.857Z",
+      "offers": [
+        {
+          "productId": "chatgpt-plus",
+          "title": "GPT PLUS 一个月",
+          "price": 125,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "GPT PLUS 一个月 成品号",
+          "price": 90,
+          "stockStatus": "in_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini pro 1个月会员充值",
+          "price": 138,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-f296b818",
+          "title": "币安买u教程",
+          "price": 99999,
+          "stockStatus": "in_stock",
+          "delivery": "manual"
+        },
+        {
+          "productId": "x-gemini-20x-ultra",
+          "title": "gemini 20x ultra",
+          "price": 1250,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gemini-5x-ultra",
+          "title": "gemini 5x ultra",
+          "price": 750,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gpt-20x-pro",
+          "title": "GPT 20x pro",
+          "price": 1080,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gpt-50x",
+          "title": "GPT 50x",
+          "price": 3150,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gpt-5x-pro",
+          "title": "GPT 5x pro",
+          "price": 650,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "name": "CardHunter",
-  "version": 10,
-  "generatedAt": "2026-12-29T10:05:08.446Z",
+  "version": 42,
+  "generatedAt": "2026-12-29T10:32:31.093Z",
   "demo": false,
   "note": "数据集包含真实导入的卡网信息与/或演示数据；演示记录仍带 isDemo 标记。价格与库存以原站为准。"
 }

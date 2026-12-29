@@ -1,0 +1,395 @@
+{
+  "shop": {
+    "id": "xiaojiu",
+    "name": "小久卡网",
+    "domain": "98-xj.com",
+    "url": "https://98-xj.com",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "ai-api"
+    ],
+    "description": "小久卡网：独角数卡发卡站，商品信息通过公开商品接口自动采集（20 个在售商品）。",
+    "tags": [
+      "自动采集",
+      "独角数卡"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "recharge",
+      "invite",
+      "auto"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T10:32:19.814Z"
+  },
+  "products": [],
+  "offers": [
+    {
+      "id": "offer-xiaojiu-d3711999",
+      "productId": "x-grok-plus-cdk-2",
+      "title": "美区 Grok Plus CDK / 美区 Grok Plus CDK",
+      "price": 51,
+      "stock": 91,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://98-xj.com/products/grok2",
+      "tags": [
+        "Grok",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-e3286eea",
+      "productId": "grok-supergrok",
+      "title": "美区 Grok Premium CDK / 美区 Grok Premium CDK",
+      "price": 200,
+      "stock": 204,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://98-xj.com/products/grok1",
+      "tags": [
+        "Grok",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-d128dafa",
+      "productId": "x-grok-super-cdk-2",
+      "title": "美区 Grok Super CDK / 美区 Grok Super CDK",
+      "price": 660,
+      "stock": 171,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://98-xj.com/products/grok3",
+      "tags": [
+        "Grok",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-8aa353b3",
+      "productId": "x-grok-plus",
+      "title": "美区 Grok plus 一年(质保订阅) / plus 一年会员",
+      "price": 555,
+      "stock": 89,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://98-xj.com/products/plus%20year",
+      "tags": [
+        "Grok",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-8b728a1a",
+      "productId": "x-grok-ultra-cdk-grok-ultra-cdk",
+      "title": "美区 Grok Ultra CDK / 美区 Grok Ultra CDK",
+      "price": 1288,
+      "stock": 352,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://98-xj.com/products/grok4",
+      "tags": [
+        "Grok",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-be190362",
+      "productId": "grok-supergrok",
+      "title": "美区 Grok Premium 一年(质保订阅) / Premium 一年会员",
+      "price": 2080,
+      "stock": 98,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://98-xj.com/products/Premium%20year",
+      "tags": [
+        "Grok",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-257e41cb",
+      "productId": "gemini-advanced",
+      "title": "Gemini Ultra 20x 30TB 一个月(质保订阅/新老号可充)",
+      "price": 1360,
+      "stock": 82,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://98-xj.com/products/gemini-ultra-20x-all",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-890ba328",
+      "productId": "gemini-advanced",
+      "title": "土区Gemini Ultra 20x 30TB 一个月(质保订阅/只能冲新号)",
+      "price": 1250,
+      "stock": 1213,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://98-xj.com/products/gemini-ultra-20x",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-6399f8f2",
+      "productId": "gemini-advanced",
+      "title": "Gemini Ultra 5x 20TB 一个月(质保订阅)",
+      "price": 635,
+      "stock": 26,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://98-xj.com/products/gemini-ultra-5x",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-6169eda1",
+      "productId": "gemini-advanced",
+      "title": "Gemini Pro 5TB 一个月(质保订阅)",
+      "price": 125,
+      "stock": 196,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://98-xj.com/products/gemini-pro-5tb",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-257afe5a",
+      "productId": "chatgpt-pro",
+      "title": "GPT Pro 500 菲区卡冲 / GPT Pro 500",
+      "price": 3020,
+      "stock": 150,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://98-xj.com/products/pro%20max",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-5f0ac86d",
+      "productId": "claude-max",
+      "title": "Claude max 20x / claude max20x",
+      "price": 1450,
+      "stock": 40,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://98-xj.com/products/claude%20max20x",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-3d3c2cf0",
+      "productId": "claude-max",
+      "title": "Claude max5x (质保订阅) / Claude max5x",
+      "price": 720,
+      "stock": 301,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://98-xj.com/products/claude%20max5x",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-f7ed64ba",
+      "productId": "claude-pro",
+      "title": "Claude pro / Claude pro",
+      "price": 142,
+      "stock": 590,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://98-xj.com/products/claude%20pro",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-2012afbd",
+      "productId": "x-chat-gpt-business-30-5x-team-plus",
+      "title": "Chat gpt business母号代充(质保30天) / 5x team+plus",
+      "price": 910,
+      "stock": 90,
+      "stockStatus": "in_stock",
+      "delivery": "invite",
+      "url": "https://98-xj.com/products/gpt%20team",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-38395def",
+      "productId": "x-chat-gpt-business-30-team",
+      "title": "Chat gpt business母号代充(质保30天) / 双标准team",
+      "price": 315,
+      "stock": 87,
+      "stockStatus": "in_stock",
+      "delivery": "invite",
+      "url": "https://98-xj.com/products/gpt%20team",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-79f8c815",
+      "productId": "x-codex",
+      "title": "Codex额度 / codex 1000额度",
+      "price": 275,
+      "stock": 79,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://98-xj.com/products/codex",
+      "tags": [
+        "Codex",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-612545a9",
+      "productId": "x-codex",
+      "title": "Codex额度 / codex 500额度",
+      "price": 142,
+      "stock": 197,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://98-xj.com/products/codex",
+      "tags": [
+        "Codex",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-60f1ba0b",
+      "productId": "x-codex",
+      "title": "Codex额度 / codex 250额度",
+      "price": 73,
+      "stock": 414,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://98-xj.com/products/codex",
+      "tags": [
+        "Codex",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-7ca86b3b",
+      "productId": "x-codex",
+      "title": "Codex额度 / codex 2500额度",
+      "price": 680,
+      "stock": 175,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://98-xj.com/products/codex",
+      "tags": [
+        "Codex",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-4f10b15d",
+      "productId": "chatgpt-go",
+      "title": "gpt go 印区卡冲 官方正规代充 / gpt go",
+      "price": 35,
+      "stock": 1280,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://98-xj.com/products/go",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-39bf71c3",
+      "productId": "chatgpt-pro",
+      "title": "GPT Pro 100 智利区卡冲 / GPT Pro 100",
+      "price": 630,
+      "stock": 125,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://98-xj.com/products/gpt",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-b1c9f7fd",
+      "productId": "chatgpt-pro",
+      "title": "GPT Pro 200 菲律宾区卡冲 / GPT Pro 200",
+      "price": 1000,
+      "stock": 376,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://98-xj.com/products/Gpt%20pro10x",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    },
+    {
+      "id": "offer-xiaojiu-df75662f",
+      "productId": "x-gpt-pro-100-pro-100",
+      "title": "GPT Pro 100 菲律宾区卡冲 / Pro 100",
+      "price": 650,
+      "stock": 247,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://98-xj.com/products/gpt%20pro%205x",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:19.814Z"
+    }
+  ],
+  "full": true
+}

@@ -25,6 +25,46 @@
       "platform": "dujiaoka",
       "enabled": true,
       "note": "独角数卡新版前台，公开商品接口 /api/v1/public/products；多为人工交付"
+    },
+    {
+      "id": "xiaojiu",
+      "name": "小久卡网",
+      "baseUrl": "https://98-xj.com",
+      "platform": "dujiaoka",
+      "enabled": true,
+      "note": "独角数卡新版前台；Grok / Gemini / ChatGPT / Claude / Codex 卡冲与成品号"
+    },
+    {
+      "id": "burstpro",
+      "name": "BurstPro AI",
+      "baseUrl": "https://burstpro-ai.online",
+      "platform": "dujiaoka",
+      "enabled": true,
+      "note": "独角数卡新版前台；繁体标题，含 ChatGPT / Claude / 接码 / 邮箱批发等"
+    },
+    {
+      "id": "ccdawang",
+      "name": "CCDAWANG 卡网",
+      "baseUrl": "https://ccdawang.win",
+      "platform": "dujiaoka",
+      "enabled": true,
+      "note": "独角数卡新版前台；GPT Plus 半价号 / 成品 / CDK 为主"
+    },
+    {
+      "id": "morimm",
+      "name": "Morimm 卡网",
+      "baseUrl": "https://morimm.com",
+      "platform": "dujiaoka",
+      "enabled": true,
+      "note": "独角数卡新版前台；ChatGPT / Gemini / Codex / Telegram 等"
+    },
+    {
+      "id": "aitonse",
+      "name": "Aitonse 小铺",
+      "baseUrl": "https://shop.aitonse.com",
+      "platform": "dujiaoka",
+      "enabled": true,
+      "note": "独角数卡新版前台；Plus 卡密 / 成品号 / Team 为主"
     }
   ]
 }

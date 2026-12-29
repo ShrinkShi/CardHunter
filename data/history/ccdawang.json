@@ -1,0 +1,67 @@
+{
+  "shopId": "ccdawang",
+  "shopName": "CCDAWANG 卡网",
+  "snapshots": [
+    {
+      "at": "2026-12-29T10:32:29.894Z",
+      "offers": [
+        {
+          "productId": "chatgpt-plus",
+          "title": "gpt plus半价号官方充值(菲律宾区) / 必须要半价号一个月",
+          "price": 55,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "gpt plus非黑冲cdk秒冲(菲律宾区) / 正规充值一卡一冲",
+          "price": 112,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "史诗级老谷歌邮箱(任何国家通用) / 2006-2016",
+          "price": 19.9,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gpt-20x-cdk",
+          "title": "gpt 20x非黑冲cdk秒冲(菲律宾区)",
+          "price": 1020,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-gpt-5x-cdk",
+          "title": "gpt 5x非黑冲cdk秒冲(智利区)",
+          "price": 625,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-plus-ic",
+          "title": "plus半价资格号ic邮箱(成品) / 半价资格号(一个月)",
+          "price": 5.5,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-plus-ic",
+          "title": "plus半价资格号ic邮箱(成品) / 两个月",
+          "price": 8,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-plus-ic",
+          "title": "plus半价资格号ic邮箱(成品) / 三个月",
+          "price": 12,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        }
+      ]
+    }
+  ]
+}

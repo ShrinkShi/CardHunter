@@ -1,0 +1,154 @@
+{
+  "shop": {
+    "id": "ccdawang",
+    "name": "CCDAWANG 卡网",
+    "domain": "ccdawang.win",
+    "url": "https://ccdawang.win",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "account"
+    ],
+    "description": "CCDAWANG 卡网：独角数卡发卡站，商品信息通过公开商品接口自动采集（6 个在售商品）。",
+    "tags": [
+      "自动采集",
+      "独角数卡"
+    ],
+    "deliveryTypes": [
+      "recharge",
+      "auto",
+      "cdkey"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T10:32:23.524Z"
+  },
+  "products": [],
+  "offers": [
+    {
+      "id": "offer-ccdawang-c7fabab6",
+      "productId": "chatgpt-plus",
+      "title": "gpt plus半价号官方充值(菲律宾区) / 必须要半价号一个月",
+      "price": 55,
+      "stock": 60,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://ccdawang.win/products/plusbanjiahao",
+      "tags": [
+        "gpt",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:23.524Z"
+    },
+    {
+      "id": "offer-ccdawang-7091b796",
+      "productId": "x-plus-ic",
+      "title": "plus半价资格号ic邮箱(成品) / 半价资格号(一个月)",
+      "price": 5.5,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://ccdawang.win/products/plusbanjia",
+      "tags": [
+        "gpt",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:23.524Z"
+    },
+    {
+      "id": "offer-ccdawang-7b3c79b1",
+      "productId": "x-plus-ic",
+      "title": "plus半价资格号ic邮箱(成品) / 两个月",
+      "price": 8,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://ccdawang.win/products/plusbanjia",
+      "tags": [
+        "gpt",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:23.524Z"
+    },
+    {
+      "id": "offer-ccdawang-7b3c06d6",
+      "productId": "x-plus-ic",
+      "title": "plus半价资格号ic邮箱(成品) / 三个月",
+      "price": 12,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://ccdawang.win/products/plusbanjia",
+      "tags": [
+        "gpt",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:23.524Z"
+    },
+    {
+      "id": "offer-ccdawang-4fd9b193",
+      "productId": "chatgpt-plus",
+      "title": "gpt plus非黑冲cdk秒冲(菲律宾区) / 正规充值一卡一冲",
+      "price": 112,
+      "stock": 74,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://ccdawang.win/products/feiqu",
+      "tags": [
+        "gpt",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:23.524Z"
+    },
+    {
+      "id": "offer-ccdawang-b64ac287",
+      "productId": "x-gpt-5x-cdk",
+      "title": "gpt 5x非黑冲cdk秒冲(智利区)",
+      "price": 625,
+      "stock": 79,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://ccdawang.win/products/gptx5",
+      "tags": [
+        "gpt",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:23.524Z"
+    },
+    {
+      "id": "offer-ccdawang-127d41d9",
+      "productId": "x-gpt-20x-cdk",
+      "title": "gpt 20x非黑冲cdk秒冲(菲律宾区)",
+      "price": 1020,
+      "stock": 92,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://ccdawang.win/products/gpt%2020x",
+      "tags": [
+        "gpt",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:23.524Z"
+    },
+    {
+      "id": "offer-ccdawang-6dde929b",
+      "productId": "gmail-account",
+      "title": "史诗级老谷歌邮箱(任何国家通用) / 2006-2016",
+      "price": 19.9,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://ccdawang.win/products/gugeyoux",
+      "tags": [
+        "谷歌账号",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T10:32:23.524Z"
+    }
+  ],
+  "full": true
+}

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ExternalLink, ShieldCheck } from "lucide-react";
 import { CategoryIcon } from "@/components/CategoryIcon";
 import { JsonLd } from "@/components/JsonLd";
+import { PriceSparkline } from "@/components/PriceSparkline";
 import { ProductCard } from "@/components/ProductCard";
 import { DeliveryBadge, DemoBadge, StockBadge } from "@/components/badges";
 import {
@@ -16,7 +17,9 @@ import {
   products,
   summarizePrices,
 } from "@/lib/data";
-import { formatPrice, formatShortDate, latestIso, timeValue } from "@/lib/format";
+import { offerCaveat } from "@/lib/caveats";
+import { cn, formatPrice, formatShortDate, latestIso, timeValue } from "@/lib/format";
+import { getProductPriceHistory } from "@/lib/history";
 import { PLATFORM_LABELS } from "@/lib/labels";
 
 export function generateStaticParams() {
@@ -50,6 +53,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
       timeValue(b.updatedAt) - timeValue(a.updatedAt),
   );
   const latestUpdate = latestIso(offers.map((offer) => offer.updatedAt));
+  const priceHistory = getProductPriceHistory(product.id, { days: 30 });
 
   const related = getProductSummaries((item) => item.category === product.category && item.id !== product.id)
     .sort(
@@ -174,6 +178,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
           <ul className="divide-y divide-line">
             {sortedOffers.map((offer) => {
               const shop = getShop(offer.shopId);
+              const caveat = offerCaveat(offer.title);
               return (
                 <li
                   key={offer.id}
@@ -189,6 +194,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
                       ) : null}
                       {shop ? <span className="ch-badge ch-badge-muted">{PLATFORM_LABELS[shop.platform]}</span> : null}
                       {offer.warranty ? <span className="ch-badge ch-badge-ok">{offer.warranty}</span> : null}
+                      {caveat ? <span className="ch-badge ch-badge-warn">{caveat}</span> : null}
                       {offer.isDemo ? <span className="ch-badge ch-badge-warn">演示</span> : null}
                     </p>
                   </div>
@@ -231,6 +237,76 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
           排序说明：有货（含有货与库存紧张）报价排在缺货/库存未知之前，同状态下按价格从低到高。缺货报价不会计入“有货最低价”。
         </p>
       </section>
+
+      {priceHistory.shopCount > 0 ? (
+        <section className="mt-9" aria-labelledby="history-heading">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <p className="ch-kicker">价格走势</p>
+              <h2 id="history-heading" className="ch-display mt-1 text-2xl text-ink">
+                近 30 天有货最低价
+              </h2>
+            </div>
+            <p className="text-xs text-faint">
+              来自 {priceHistory.shopCount} 家卡网的 {priceHistory.pointCount} 个采集日快照
+            </p>
+          </div>
+
+          <div className="ch-card mt-4 p-5">
+            {priceHistory.points.length >= 2 ? (
+              <div className="grid gap-6 md:grid-cols-[1.5fr_1fr] md:items-center">
+                <PriceSparkline points={priceHistory.points} />
+                <dl className="grid grid-cols-2 gap-3">
+                  <div>
+                    <dt className="text-xs text-faint">历史最低</dt>
+                    <dd className="ch-mono mt-0.5 text-xl font-bold text-ink">{formatPrice(priceHistory.lowest)}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-xs text-faint">最近最低</dt>
+                    <dd className="ch-mono mt-0.5 text-xl font-bold text-ink">{formatPrice(priceHistory.latest)}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-xs text-faint">历史最高</dt>
+                    <dd className="ch-mono mt-0.5 text-xl font-bold text-ink">{formatPrice(priceHistory.highest)}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-xs text-faint">较首次</dt>
+                    <dd
+                      className={cn(
+                        "ch-mono mt-0.5 text-xl font-bold",
+                        (priceHistory.changePct ?? 0) > 0
+                          ? "text-amber"
+                          : (priceHistory.changePct ?? 0) < 0
+                            ? "text-brand"
+                            : "text-ink",
+                      )}
+                    >
+                      {priceHistory.changePct === null
+                        ? "—"
+                        : `${priceHistory.changePct > 0 ? "+" : ""}${priceHistory.changePct}%`}
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+            ) : (
+              <div className="text-sm leading-7 text-muted">
+                {priceHistory.points.length === 1 ? (
+                  <>
+                    已记录 {priceHistory.points[0].at} 的有货最低价{" "}
+                    <span className="ch-mono font-semibold text-ink">{formatPrice(priceHistory.latest)}</span>（
+                    {priceHistory.points[0].shopCount} 家卡网）。
+                  </>
+                ) : (
+                  <>近 30 天内该商品没有可用的有货快照。</>
+                )}
+                <p className="mt-1 text-xs leading-5 text-faint">
+                  价格历史来自每次导入（采集）时的快照；再次采集并导入后，这里会显示走势曲线与历史最低价。
+                </p>
+              </div>
+            )}
+          </div>
+        </section>
+      ) : null}
 
       {related.length > 0 ? (
         <section className="mt-12" aria-labelledby="related-heading">

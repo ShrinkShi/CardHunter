@@ -4,11 +4,14 @@ import {
   cleanTitle,
   inferCategory,
   inferDelivery,
+  matchAllStandardProducts,
   matchStandardProduct,
+  specImpliesDifferentTier,
   stripHtml,
   slugifyAscii,
   hash8,
 } from "../scripts/collect/taxonomy";
+import { offerCaveat } from "../src/lib/caveats";
 import {
   collectDujiao,
   mapDujiaoProducts,
@@ -114,6 +117,62 @@ test("matchStandardProduct：高置信度匹配标准商品，无法判断时返
   assert.equal(matchStandardProduct("Windows 11 激活码"), "windows-11-key");
   assert.equal(matchStandardProduct("百度网盘 SVIP 代充"), "baidu-netdisk-svip");
   assert.equal(matchStandardProduct("神秘服务 月卡"), null);
+});
+
+test("多档位 SKU：规格暗示其它档位时不再回退到标题匹配", () => {
+  const title = "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值";
+  assert.deepEqual(matchAllStandardProducts(title), ["chatgpt-plus"]);
+  assert.equal(specImpliesDifferentTier("正价PRO5X"), true);
+  assert.equal(specImpliesDifferentTier("新帳號(沒有帳號的可以搭配CDK一起拍)"), true);
+  assert.equal(specImpliesDifferentTier("菲区"), false);
+  assert.equal(specImpliesDifferentTier("开票买这个"), false);
+  assert.equal(specImpliesDifferentTier("正价PLUS"), false);
+});
+
+test("mapDujiaoProducts：多档位商品按 SKU 拆到不同商品，Plus 不被 PRO 5X 拉低价格", () => {
+  const ctx = makeCtx();
+  const payload: DujiaoProduct[] = [
+    {
+      slug: "multi-tier",
+      title: { "zh-CN": "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值" },
+      price_amount: "10",
+      category: { name: { "zh-CN": "ChatGPT" } },
+      fulfillment_type: "auto",
+      stock_status: "in_stock",
+      skus: [
+        { spec_values: { "zh-CN": "新帳號(沒有帳號的可以搭配CDK一起拍)" }, price_amount: "10", auto_stock_available: 5, is_active: true },
+        { spec_values: { "zh-CN": "正价PLUS" }, price_amount: "135", auto_stock_available: 5, is_active: true },
+        { spec_values: { "zh-CN": "正价PRO5X" }, price_amount: "660", auto_stock_available: 5, is_active: true },
+      ],
+    },
+  ];
+  const { products, offers } = mapDujiaoProducts(payload, {
+    shopId: "shop-x",
+    shopName: "测试卡网",
+    baseUrl: "https://shop-x.com",
+    nowIso: NOW,
+    ctx,
+  });
+  assert.equal(offers.length, 3);
+  const plus = offers.find((offer) => offer.productId === "chatgpt-plus");
+  assert.ok(plus, "正价PLUS 规格应归入 chatgpt-plus");
+  assert.equal(plus!.price, 135);
+  const others = offers.filter((offer) => offer.productId !== "chatgpt-plus");
+  assert.equal(others.length, 2);
+  assert.notEqual(others[0]!.productId, others[1]!.productId, "不同档位规格应生成不同的自定义商品");
+  assert.equal(products.length, 2);
+  assert.ok(products.every((product) => product.id.startsWith("x-")));
+  assert.ok(products.some((product) => product.name.includes("PRO5X")), "档位型规格的自定义商品名应包含规格");
+});
+
+test("offerCaveat：识别需资格号 / 无质保 / 下单前看说明", () => {
+  assert.equal(offerCaveat("gpt plus半价号官方充值(菲律宾区)"), "需资格/搭配");
+  assert.equal(offerCaveat("GPT PLUS 菲区半价代充 账号必须有单月半价资格"), "需资格/搭配");
+  assert.equal(offerCaveat("Plus 成品号 印尼老哥2号牌(无质保)"), "无质保");
+  assert.equal(offerCaveat("GPT 普号 未接码 | 账密带2fa 包首登其他不管"), "无质保");
+  assert.equal(offerCaveat("请先阅读说明再下单"), "下单前看说明");
+  assert.equal(offerCaveat("ChatGPT Plus 卡密 月卡"), null);
+  assert.equal(offerCaveat(""), null);
 });
 
 test("slugifyAscii / hash8：稳定可复现", () => {

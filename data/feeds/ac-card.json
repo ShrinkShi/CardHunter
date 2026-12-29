@@ -7,7 +7,8 @@
     "platform": "dujiaoka",
     "status": "active",
     "categories": [
-      "ai-subscription"
+      "ai-subscription",
+      "other"
     ],
     "description": "AC 卡网：独角数卡发卡站，商品信息通过公开商品接口自动采集（9 个在售商品）。",
     "tags": [
@@ -25,22 +26,9 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T10:05:00.184Z"
+    "lastCheckedAt": "2026-12-29T10:32:12.777Z"
   },
-  "products": [
-    {
-      "id": "x-f296b818",
-      "name": "币安买u教程",
-      "category": "other",
-      "aliases": [
-        "币安买u教程"
-      ],
-      "description": "买U教程 一、平台购买，下载币安app 安卓下载地址 https://www.binance.com/zh-TC/download 苹果下载地址（需国外ID） https://apps.apple.com/app/id1436799971 1、买u 下载app注册登录后，实名，进行c2c买币（买USDT），完成购买US",
-      "tags": [
-        "自动采集"
-      ]
-    }
-  ],
+  "products": [],
   "offers": [
     {
       "id": "offer-ac-card-7c006c26",
@@ -55,14 +43,14 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:05:00.184Z"
+      "updatedAt": "2026-12-29T10:32:12.777Z"
     },
     {
       "id": "offer-ac-card-d2669a1e",
       "productId": "chatgpt-plus",
       "title": "GPT PLUS 一个月",
       "price": 125,
-      "stock": 66,
+      "stock": 65,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://ac-card.org/products/gpt",
@@ -70,7 +58,7 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:05:00.184Z"
+      "updatedAt": "2026-12-29T10:32:12.777Z"
     },
     {
       "id": "offer-ac-card-3642aab2",
@@ -85,7 +73,7 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:05:00.184Z"
+      "updatedAt": "2026-12-29T10:32:12.777Z"
     },
     {
       "id": "offer-ac-card-c339f20c",
@@ -100,7 +88,7 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:05:00.184Z"
+      "updatedAt": "2026-12-29T10:32:12.777Z"
     },
     {
       "id": "offer-ac-card-24cdecc3",
@@ -115,7 +103,7 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:05:00.184Z"
+      "updatedAt": "2026-12-29T10:32:12.777Z"
     },
     {
       "id": "offer-ac-card-73c339dd",
@@ -130,7 +118,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:05:00.184Z"
+      "updatedAt": "2026-12-29T10:32:12.777Z"
     },
     {
       "id": "offer-ac-card-21ef62fc",
@@ -145,7 +133,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:05:00.184Z"
+      "updatedAt": "2026-12-29T10:32:12.777Z"
     },
     {
       "id": "offer-ac-card-a1d91d16",
@@ -160,7 +148,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T10:05:00.184Z"
+      "updatedAt": "2026-12-29T10:32:12.777Z"
     },
     {
       "id": "offer-ac-card-31273a83",
@@ -175,7 +163,8 @@
         "gpt",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T10:05:00.184Z"
+      "updatedAt": "2026-12-29T10:32:12.777Z"
     }
-  ]
+  ],
+  "full": true
 }

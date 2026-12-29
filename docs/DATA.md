@@ -13,6 +13,13 @@ CardHunter 的数据集是仓库内的 JSON 文件（`src/data/`），不需要�
 | `aliases.json` | 同义词组、意图词、热门搜索词 |
 | `dataset-meta.json` | 数据集版本、演示标记、说明 |
 
+此外还有两类由脚本维护的数据目录（不属于 `src/data`）：
+
+| 目录 | 说明 |
+| --- | --- |
+| `data/feeds/<shopId>.json` | 采集器输出的 feed（`full: true` 表示该店当前全部报价），用于审计与重复导入 |
+| `data/history/<shopId>.json` | 每次导入记录的价格历史快照；商品页「价格走势」据此计算（详见 [COLLECTORS.md](COLLECTORS.md#价格历史快照datahistoryshopidjson)） |
+
 类型定义见 `src/lib/types.ts`。
 
 ## categories.json
@@ -225,6 +232,7 @@ npm run data:validate && npm test
 - `products` 可选：按 `id` 合并更新已存在的标准商品（保留原 `aliases` 等字段），新商品追加；`category` 必须是已有品类 ID；
 - `offers` 必填 `productId` / `title` / `price` / `url`；`stockStatus` 可省略，由 `stock` 推导（`null` → unknown，0 → out_of_stock，1–5 → low_stock，>5 → in_stock）；
 - 报价按 `id`，或「同店铺 + 同商品 + 同标题」去重更新，其余追加；
+- 若 feed 带 `"full": true`（采集器生成），导入前会移除该店铺中不在 feed 里的旧报价，并清理无报价的自定义商品（`x-` 开头）；
 - 店铺的 `categories` 与 `deliveryTypes` 若未提供，会从导入的报价推导；
 - 导入记录 `isDemo: false`；已有演示记录保持不变，两者可以共存（`dataset-meta.demo` 会在存在真实店铺时变为 `false`）；
 - 任何一条记录校验失败时，整个导入不会写入文件。

@@ -1,0 +1,151 @@
+{
+  "shopId": "aitonse",
+  "shopName": "Aitonse 小铺",
+  "snapshots": [
+    {
+      "at": "2026-12-29T10:32:31.093Z",
+      "offers": [
+        {
+          "productId": "x-codex-api-1-10-100-pro-team-free",
+          "title": "codex-api 1刀/10刀/100刀不限时 PRO号池 非team free / 100刀",
+          "price": 100,
+          "stockStatus": "in_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "x-codex-api-1-10-100-pro-team-free",
+          "title": "codex-api 1刀/10刀/100刀不限时 PRO号池 非team free / 10刀",
+          "price": 10,
+          "stockStatus": "in_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "x-codex-api-1-10-100-pro-team-free",
+          "title": "codex-api 1刀/10刀/100刀不限时 PRO号池 非team free / 1刀试用",
+          "price": 1,
+          "stockStatus": "out_of_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "x-codex-api-1-10-100-pro-team-free",
+          "title": "codex-api 1刀/10刀/100刀不限时 PRO号池 非team free / 20刀",
+          "price": 20,
+          "stockStatus": "in_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "x-plus-2",
+          "title": "Plus 成品号 印尼老哥2号牌(无质保) / 10个起 ┃6.4/ 个",
+          "price": 64,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-plus-2",
+          "title": "Plus 成品号 印尼老哥2号牌(无质保) / 1个起 ┃ 6.9/ 个",
+          "price": 6.9,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-plus-2",
+          "title": "Plus 成品号 印尼老哥2号牌(无质保) / 50个起 ┃ 6/ 个",
+          "price": 300,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-plus-2",
+          "title": "Plus 成品号 印尼老哥2号牌(无质保) / 5个起 ┃6.6 / 个",
+          "price": 33,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-plus-josn-1",
+          "title": "Plus josn 卡密印尼老哥1号牌(无质保) / 10个起 ┃ 6.4/ 个",
+          "price": 64,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-plus-josn-1",
+          "title": "Plus josn 卡密印尼老哥1号牌(无质保) / 1个起 ┃ 5 / 个",
+          "price": 5,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-plus-josn-1",
+          "title": "Plus josn 卡密印尼老哥1号牌(无质保) / 50个起 ┃ 6 / 个",
+          "price": 300,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-plus-josn-1",
+          "title": "Plus josn 卡密印尼老哥1号牌(无质保) / 5个起 ┃ 5/ 个",
+          "price": 25,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-plus-json-4",
+          "title": "Plus json 卡密 印尼老哥4号牌(无质保) / 10个起 ┃8.3/ 个",
+          "price": 83,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-plus-json-4",
+          "title": "Plus json 卡密 印尼老哥4号牌(无质保) / 1个起 ┃ 8.9/ 个",
+          "price": 8.9,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-plus-json-4",
+          "title": "Plus json 卡密 印尼老哥4号牌(无质保) / 50个起 ┃ 8/ 个",
+          "price": 400,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-plus-json-4",
+          "title": "Plus json 卡密 印尼老哥4号牌(无质保) / 5个起 ┃8.6 / 个",
+          "price": 43,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-team-bug-200",
+          "title": "team 成品bug号 200刀(无质保) / 十个",
+          "price": 1.8,
+          "stockStatus": "out_of_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "x-team-bug-200",
+          "title": "team 成品bug号 200刀(无质保) / 五十个",
+          "price": 1.7,
+          "stockStatus": "out_of_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "x-team-bug-200",
+          "title": "team 成品bug号 200刀(无质保) / 一百个",
+          "price": 1.6,
+          "stockStatus": "out_of_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "x-team-bug-200",
+          "title": "team 成品bug号 200刀(无质保) / 一个",
+          "price": 2,
+          "stockStatus": "out_of_stock",
+          "delivery": "invite"
+        }
+      ]
+    }
+  ]
+}
