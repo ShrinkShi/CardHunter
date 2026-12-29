@@ -26,7 +26,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T11:08:30.873Z"
+    "lastCheckedAt": "2026-12-29T11:50:07.713Z"
   },
   "products": [],
   "offers": [
@@ -43,7 +43,7 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:30.873Z"
+      "updatedAt": "2026-12-29T11:50:07.713Z"
     },
     {
       "id": "offer-ac-card-d2669a1e",
@@ -58,11 +58,11 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:30.873Z"
+      "updatedAt": "2026-12-29T11:50:07.713Z"
     },
     {
-      "id": "offer-ac-card-3642aab2",
-      "productId": "x-gpt-5x-pro",
+      "id": "offer-ac-card-2b065a4d",
+      "productId": "chatgpt-pro-5x",
       "title": "GPT 5x pro",
       "price": 650,
       "stock": 18,
@@ -73,11 +73,11 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:30.873Z"
+      "updatedAt": "2026-12-29T11:50:07.713Z"
     },
     {
-      "id": "offer-ac-card-c339f20c",
-      "productId": "x-gpt-20x-pro",
+      "id": "offer-ac-card-f7c379a7",
+      "productId": "chatgpt-pro-20x",
       "title": "GPT 20x pro",
       "price": 1080,
       "stock": 8,
@@ -88,11 +88,11 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:30.873Z"
+      "updatedAt": "2026-12-29T11:50:07.713Z"
     },
     {
-      "id": "offer-ac-card-24cdecc3",
-      "productId": "x-gpt-50x",
+      "id": "offer-ac-card-c697a37c",
+      "productId": "chatgpt-pro-50x",
       "title": "GPT 50x",
       "price": 3150,
       "stock": 8,
@@ -103,7 +103,7 @@
         "gpt",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:30.873Z"
+      "updatedAt": "2026-12-29T11:50:07.713Z"
     },
     {
       "id": "offer-ac-card-73c339dd",
@@ -118,11 +118,11 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:30.873Z"
+      "updatedAt": "2026-12-29T11:50:07.713Z"
     },
     {
-      "id": "offer-ac-card-21ef62fc",
-      "productId": "x-gemini-5x-ultra",
+      "id": "offer-ac-card-c7618f17",
+      "productId": "gemini-ultra-5x",
       "title": "gemini 5x ultra",
       "price": 750,
       "stock": 9,
@@ -133,11 +133,11 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:30.873Z"
+      "updatedAt": "2026-12-29T11:50:07.713Z"
     },
     {
-      "id": "offer-ac-card-a1d91d16",
-      "productId": "x-gemini-20x-ultra",
+      "id": "offer-ac-card-7d19d0d1",
+      "productId": "gemini-ultra-20x",
       "title": "gemini 20x ultra",
       "price": 1250,
       "stock": 10,
@@ -148,7 +148,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:30.873Z"
+      "updatedAt": "2026-12-29T11:50:07.713Z"
     },
     {
       "id": "offer-ac-card-31273a83",
@@ -163,7 +163,7 @@
         "gpt",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T11:08:30.873Z"
+      "updatedAt": "2026-12-29T11:50:07.713Z"
     }
   ],
   "full": true

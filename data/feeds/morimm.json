@@ -28,7 +28,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T11:08:39.520Z"
+    "lastCheckedAt": "2026-12-29T11:50:17.870Z"
   },
   "products": [],
   "offers": [
@@ -45,7 +45,7 @@
         "飞机号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-5c47355c",
@@ -60,14 +60,14 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-146bffe5",
       "productId": "chatgpt-plus",
       "title": "ChatGPT PLUS 菲区正规代充 同步官方售后",
       "price": 114,
-      "stock": 113,
+      "stock": 115,
       "stockStatus": "in_stock",
       "delivery": "recharge",
       "url": "https://morimm.com/products/gptplus",
@@ -75,7 +75,7 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-759b27ce",
@@ -90,7 +90,7 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-b8f14f2e",
@@ -105,11 +105,11 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
-      "id": "offer-morimm-31ba2910",
-      "productId": "x-chatgpt-pro5x-100",
+      "id": "offer-morimm-c93bb21a",
+      "productId": "chatgpt-pro-5x",
       "title": "ChatGPT Pro5X (100刀) 卡付代充 同步官方售后 / 智利区",
       "price": 620,
       "stock": 5,
@@ -120,11 +120,11 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
-      "id": "offer-morimm-e12ac55e",
-      "productId": "x-chatgpt-pro5x-100-2",
+      "id": "offer-morimm-0dded069",
+      "productId": "chatgpt-pro-5x",
       "title": "ChatGPT Pro5X (100刀) 卡付代充 同步官方售后 / 菲区",
       "price": 650,
       "stock": 7,
@@ -135,7 +135,7 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-d9411978",
@@ -150,7 +150,7 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-e0c897e1",
@@ -165,7 +165,7 @@
         "codex 接🐴",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-dbd78b1a",
@@ -180,7 +180,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-728b408a",
@@ -188,18 +188,18 @@
       "title": "Telegram +81日本 新号",
       "price": 10,
       "stock": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "low_stock",
       "delivery": "auto",
       "url": "https://morimm.com/products/telegram_jp",
       "tags": [
         "飞机号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
-      "id": "offer-morimm-8eba4751",
-      "productId": "x-chatgpt-pro-20x-200",
+      "id": "offer-morimm-2d4c19ed",
+      "productId": "chatgpt-pro-20x",
       "title": "ChatGpt Pro 20x (200刀)菲区官方代充 同步官方售后",
       "price": 1020,
       "stock": 4,
@@ -210,7 +210,7 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-9b774ad4",
@@ -225,7 +225,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-d1887c9a",
@@ -240,7 +240,7 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-f3d0a007",
@@ -255,11 +255,11 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
-      "id": "offer-morimm-40654b24",
-      "productId": "x-gemini-ultra-5x",
+      "id": "offer-morimm-c8d73a7f",
+      "productId": "gemini-ultra-5x",
       "title": "Gemini Ultra 5x 正规卡付代充",
       "price": 640,
       "stock": 2,
@@ -270,11 +270,11 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
-      "id": "offer-morimm-36b8c92a",
-      "productId": "x-ios-gemini-ultra-20x-ios",
+      "id": "offer-morimm-3fbd55d5",
+      "productId": "gemini-ultra-20x",
       "title": "iOS Gemini Ultra 20x 月卡iOS官方代充 质保订阅",
       "price": 1280,
       "stock": null,
@@ -285,7 +285,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-b59c26f8",
@@ -300,7 +300,7 @@
         "TG会员星币",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-b59c275b",
@@ -315,7 +315,7 @@
         "TG会员星币",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-691422e8",
@@ -330,7 +330,7 @@
         "TG会员星币",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-39286096",
@@ -345,7 +345,7 @@
         "TG会员星币",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-121522ea",
@@ -360,7 +360,7 @@
         "TG会员星币",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-3d32f1b7",
@@ -375,14 +375,14 @@
         "TG会员星币",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-15224d29",
       "productId": "x-tg-30",
       "title": "TG专用直连代理 30天卡 不限速 独享 在线发货 / 20G流量",
       "price": 13.8,
-      "stock": 3656,
+      "stock": 3652,
       "stockStatus": "in_stock",
       "delivery": "manual",
       "url": "https://morimm.com/products/224c1be62ce998e0-218",
@@ -390,14 +390,14 @@
         "TG专用内置直连代理",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-155896ac",
       "productId": "x-tg-30",
       "title": "TG专用直连代理 30天卡 不限速 独享 在线发货 / 50G流量",
       "price": 31.88,
-      "stock": 3656,
+      "stock": 3652,
       "stockStatus": "in_stock",
       "delivery": "manual",
       "url": "https://morimm.com/products/224c1be62ce998e0-218",
@@ -405,14 +405,14 @@
         "TG专用内置直连代理",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-b53674f8",
       "productId": "x-tg-30",
       "title": "TG专用直连代理 30天卡 不限速 独享 在线发货 / 100G流量",
       "price": 62.88,
-      "stock": 3656,
+      "stock": 3652,
       "stockStatus": "in_stock",
       "delivery": "manual",
       "url": "https://morimm.com/products/224c1be62ce998e0-218",
@@ -420,7 +420,7 @@
         "TG专用内置直连代理",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     },
     {
       "id": "offer-morimm-a0fb6e36",
@@ -435,7 +435,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:08:39.520Z"
+      "updatedAt": "2026-12-29T11:50:17.870Z"
     }
   ],
   "full": true

@@ -20,7 +20,7 @@
 </div>
 
 > **数据说明**
-> 当前数据集 = **9 家真实卡网**（AC 卡网、MFTT 小铺、Kapay 专业 AI 订阅、小久卡网、BurstPro AI、CCDAWANG 卡网、Morimm 卡网、Aitonse 小铺、猫咔 CatCard，经公开商品接口采集）+ **12 家演示卡网**（虚构名称、`.example` 保留域名、`isDemo: true`）。共 21 家卡网、138 款商品、386 条报价（298 条有货）。采集数据是采集时刻的快照，价格与库存可能已变化，请以原站为准。采集与接入方法见 [docs/COLLECTORS.md](docs/COLLECTORS.md) 与 [docs/DATA.md](docs/DATA.md)。
+> 当前数据集 = **9 家真实卡网**（AC 卡网、MFTT 小铺、Kapay 专业 AI 订阅、小久卡网、BurstPro AI、CCDAWANG 卡网、Morimm 卡网、Aitonse 小铺、猫咔 CatCard，经公开商品接口采集）+ **12 家演示卡网**（虚构名称、`.example` 保留域名、`isDemo: true`）。共 21 家卡网、108 款商品、386 条报价（298 条有货）。采集数据是采集时刻的快照，价格与库存可能已变化，请以原站为准。采集与接入方法见 [docs/COLLECTORS.md](docs/COLLECTORS.md) 与 [docs/DATA.md](docs/DATA.md)。
 
 ---
 
@@ -55,10 +55,10 @@ CardHunter 想解决的是「**我想买某个东西，哪家卡网在卖、多�
 | 使用指南 | 搜索原理、数据接入方式、风险边界的可读说明（`/guide`） |
 | 检索 API | `/api/search`、`/api/suggest`、`/api/overview`，见 [docs/API.md](docs/API.md) |
 | 数据工具 | 数据校验、统计、演示数据生成器、Feed 导入脚本（`npm run data:validate` 等）；自定义商品合并工具（`npm run merge:product`，映射写入 `config/product-overrides.json`，后续采集自动归入标准商品） |
-| 采集器 | 两种公开接口采集器（`npm run collect:all`）：独角数卡 `/api/v1/public/products` 与公开商品接口 `/api/products`（猫咔 CatCard 等）；自动匹配标准商品（规格优先、多倍档位 5X/20X 不归入基础档位）、为无法匹配的商品生成自定义条目、推断品类与交付方式，输出 feed JSON 后导入；完整 feed 导入时替换该店旧报价并清理孤儿商品 |
+| 采集器 | 两种公开接口采集器（`npm run collect:all`）：独角数卡 `/api/v1/public/products` 与公开商品接口 `/api/products`（猫咔 CatCard 等）；自动匹配标准商品（规格优先；多倍档位 5X/20X/50X 有专属标准商品，如 ChatGPT Pro 20X、Gemini Ultra 5x，没有专属商品时不归入基础档位）、为无法匹配的商品生成自定义条目、推断品类与交付方式，输出 feed JSON 后导入；完整 feed 导入时替换该店旧报价并清理孤儿商品 |
 | 价格历史 | 每次导入记录快照到 `data/history/<shopId>.json`；商品页展示近 30 天「有货最低价」走势、历史最低价与较首次变化（快照 ≥2 个采集日后出曲线） |
 | 报价提示 | 从原站标题自动识别「需资格/搭配」「无质保」「下单前看说明」等限制条件，在报价行以提示徽标展示 |
-| 测试 | 79 个 Node 单元测试（分词 / 排序 / 筛选 / 分面 / 数据完整性 / 采集器映射 / 价格历史 / 合并映射）+ 20 项浏览器交互冒烟检查 |
+| 测试 | 80 个 Node 单元测试（分词 / 排序 / 筛选 / 分面 / 数据完整性 / 采集器映射 / 价格历史 / 合并映射）+ 20 项浏览器交互冒烟检查 |
 | 其他 | 深色模式、响应式布局、SEO（metadata / sitemap / robots / JSON-LD）、无障碍标签 |
 
 ## 技术栈
@@ -120,7 +120,7 @@ npm run start
 | --- | --- |
 | `categories.json` | 11 个品类（AI 订阅、AI API、影音、软件、网盘、网络、游戏、账号、学习、设计、其他） |
 | `shops.json` | 21 家卡网（12 家演示 + 9 家公开接口采集） |
-| `products.json` | 138 款商品（51 款标准商品 + 87 款采集时自动生成的自定义商品） |
+| `products.json` | 108 款商品（63 款标准商品，含 Grok Plus/Super/Ultra/Premium、ChatGPT Pro 5X/20X/50X、ChatGPT Codex 额度、Gemini Plus/Ultra 5x/Ultra 20x、Claude Ultra 等档位商品 + 45 款采集时自动生成的自定义商品） |
 | `offers.json` | 386 条报价（167 条演示 + 219 条采集；298 条有货） |
 | `aliases.json` | 同义词组、意图词、热门搜索词 |
 | `dataset-meta.json` | 数据集版本、演示标记与说明 |
@@ -179,7 +179,7 @@ CardHunter/
 | `npm run build` / `npm run start` | 生产构建 / 启动生产服务 |
 | `npm run lint` | ESLint 检查 |
 | `npm run typecheck` | TypeScript 类型检查（`tsc --noEmit`） |
-| `npm test` | 运行 79 个单元测试（node:test + tsx；其中 16 个依赖演示数据的断言在混合数据集下自动跳过） |
+| `npm test` | 运行 80 个单元测试（node:test + tsx；其中 16 个依赖演示数据的断言在混合数据集下自动跳过） |
 | `npm run data:validate` | 校验数据集（ID、引用、价格、库存、演示边界） |
 | `npm run data:stats` | 打印数据集统计 |
 | `npm run import:feed -- <feed.json> [--dry-run]` | 导入外部 Feed（真实卡网数据） |

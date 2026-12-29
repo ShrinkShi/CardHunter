@@ -3577,8 +3577,8 @@
       "gpt",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:30.873Z",
-    "firstSeenAt": "2026-12-29T11:08:44.070Z",
+    "updatedAt": "2026-12-29T11:50:07.713Z",
+    "firstSeenAt": "2026-12-29T11:50:22.484Z",
     "isDemo": false
   },
   {
@@ -3597,68 +3597,8 @@
       "gpt",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:30.873Z",
-    "firstSeenAt": "2026-12-29T11:08:44.070Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-ac-card-3642aab2",
-    "productId": "x-gpt-5x-pro",
-    "shopId": "ac-card",
-    "title": "GPT 5x pro",
-    "price": 650,
-    "currency": "CNY",
-    "stock": 18,
-    "stockStatus": "in_stock",
-    "delivery": "auto",
-    "minQuantity": 1,
-    "url": "https://ac-card.org/products/5x%20pro",
-    "tags": [
-      "gpt",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:30.873Z",
-    "firstSeenAt": "2026-12-29T11:08:44.070Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-ac-card-c339f20c",
-    "productId": "x-gpt-20x-pro",
-    "shopId": "ac-card",
-    "title": "GPT 20x pro",
-    "price": 1080,
-    "currency": "CNY",
-    "stock": 8,
-    "stockStatus": "in_stock",
-    "delivery": "auto",
-    "minQuantity": 1,
-    "url": "https://ac-card.org/products/pro",
-    "tags": [
-      "gpt",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:30.873Z",
-    "firstSeenAt": "2026-12-29T11:08:44.070Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-ac-card-24cdecc3",
-    "productId": "x-gpt-50x",
-    "shopId": "ac-card",
-    "title": "GPT 50x",
-    "price": 3150,
-    "currency": "CNY",
-    "stock": 8,
-    "stockStatus": "in_stock",
-    "delivery": "auto",
-    "minQuantity": 1,
-    "url": "https://ac-card.org/products/%E6%88%90%E5%93%81%E5%8F%B7",
-    "tags": [
-      "gpt",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:30.873Z",
-    "firstSeenAt": "2026-12-29T11:08:44.070Z",
+    "updatedAt": "2026-12-29T11:50:07.713Z",
+    "firstSeenAt": "2026-12-29T11:50:22.484Z",
     "isDemo": false
   },
   {
@@ -3677,48 +3617,8 @@
       "Gemini",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:30.873Z",
-    "firstSeenAt": "2026-12-29T11:08:44.070Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-ac-card-21ef62fc",
-    "productId": "x-gemini-5x-ultra",
-    "shopId": "ac-card",
-    "title": "gemini 5x ultra",
-    "price": 750,
-    "currency": "CNY",
-    "stock": 9,
-    "stockStatus": "in_stock",
-    "delivery": "auto",
-    "minQuantity": 1,
-    "url": "https://ac-card.org/products/gemini%205x",
-    "tags": [
-      "Gemini",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:30.873Z",
-    "firstSeenAt": "2026-12-29T11:08:44.070Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-ac-card-a1d91d16",
-    "productId": "x-gemini-20x-ultra",
-    "shopId": "ac-card",
-    "title": "gemini 20x ultra",
-    "price": 1250,
-    "currency": "CNY",
-    "stock": 10,
-    "stockStatus": "in_stock",
-    "delivery": "auto",
-    "minQuantity": 1,
-    "url": "https://ac-card.org/products/gemini%2020x",
-    "tags": [
-      "Gemini",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:30.873Z",
-    "firstSeenAt": "2026-12-29T11:08:44.070Z",
+    "updatedAt": "2026-12-29T11:50:07.713Z",
+    "firstSeenAt": "2026-12-29T11:50:22.484Z",
     "isDemo": false
   },
   {
@@ -3737,8 +3637,8 @@
       "gpt",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:30.873Z",
-    "firstSeenAt": "2026-12-29T11:08:44.070Z",
+    "updatedAt": "2026-12-29T11:50:07.713Z",
+    "firstSeenAt": "2026-12-29T11:50:22.484Z",
     "isDemo": false
   },
   {
@@ -3757,8 +3657,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -3777,8 +3677,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -3797,8 +3697,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -3817,8 +3717,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -3837,8 +3737,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -3857,8 +3757,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -3877,8 +3777,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -3897,8 +3797,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -3917,8 +3817,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -3937,8 +3837,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -3957,8 +3857,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -3977,8 +3877,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -3997,8 +3897,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -4017,8 +3917,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -4037,8 +3937,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -4057,8 +3957,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -4077,8 +3977,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -4097,108 +3997,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-mfttai-2b65aafe",
-    "productId": "x-chatgpt-codex-cdk",
-    "shopId": "mfttai",
-    "title": "ChatGPT Codex 额度点 CDK / 250 额度点",
-    "price": 72,
-    "currency": "CNY",
-    "stock": null,
-    "stockStatus": "in_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://shop.mfttai.com/products/kafu_gpt_credits",
-    "tags": [
-      "GPT Codex 额度",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-mfttai-06aa961c",
-    "productId": "x-chatgpt-codex-cdk",
-    "shopId": "mfttai",
-    "title": "ChatGPT Codex 额度点 CDK / 500 额度点",
-    "price": 140,
-    "currency": "CNY",
-    "stock": null,
-    "stockStatus": "in_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://shop.mfttai.com/products/kafu_gpt_credits",
-    "tags": [
-      "GPT Codex 额度",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-mfttai-d96e1ac8",
-    "productId": "x-chatgpt-codex-cdk",
-    "shopId": "mfttai",
-    "title": "ChatGPT Codex 额度点 CDK / 1000 额度点",
-    "price": 275,
-    "currency": "CNY",
-    "stock": null,
-    "stockStatus": "low_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://shop.mfttai.com/products/kafu_gpt_credits",
-    "tags": [
-      "GPT Codex 额度",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-mfttai-c5afefa9",
-    "productId": "x-chatgpt-codex-cdk",
-    "shopId": "mfttai",
-    "title": "ChatGPT Codex 额度点 CDK / 2000 额度点",
-    "price": 550,
-    "currency": "CNY",
-    "stock": null,
-    "stockStatus": "low_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://shop.mfttai.com/products/kafu_gpt_credits",
-    "tags": [
-      "GPT Codex 额度",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-mfttai-46931f6e",
-    "productId": "x-chatgpt-codex-cdk",
-    "shopId": "mfttai",
-    "title": "ChatGPT Codex 额度点 CDK / 2500 额度点",
-    "price": 700,
-    "currency": "CNY",
-    "stock": null,
-    "stockStatus": "low_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://shop.mfttai.com/products/kafu_gpt_credits",
-    "tags": [
-      "GPT Codex 额度",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -4217,88 +4017,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-mfttai-c7a77492",
-    "productId": "x-grok-plus-cdk",
-    "shopId": "mfttai",
-    "title": "Grok Plus CDK",
-    "price": 51,
-    "currency": "CNY",
-    "stock": null,
-    "stockStatus": "in_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://shop.mfttai.com/products/kafu_us_grok_8",
-    "tags": [
-      "Grok 卡付",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-mfttai-4a032a88",
-    "productId": "x-grok-super-cdk",
-    "shopId": "mfttai",
-    "title": "Grok Super CDK",
-    "price": 660,
-    "currency": "CNY",
-    "stock": null,
-    "stockStatus": "low_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://shop.mfttai.com/products/kafu_us_grok_100",
-    "tags": [
-      "Grok 卡付",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-mfttai-23641ada",
-    "productId": "x-grok-ultra-cdk",
-    "shopId": "mfttai",
-    "title": "Grok Ultra CDK",
-    "price": 1270,
-    "currency": "CNY",
-    "stock": null,
-    "stockStatus": "low_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://shop.mfttai.com/products/kafu_us_grok_200",
-    "tags": [
-      "Grok 卡付",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-mfttai-405663d1",
-    "productId": "x-gemini-cdk",
-    "shopId": "mfttai",
-    "title": "Gemini 卡冲 CDK / gemini plus月卡",
-    "price": 39,
-    "currency": "CNY",
-    "stock": null,
-    "stockStatus": "in_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://shop.mfttai.com/products/kafu_gemini",
-    "tags": [
-      "Gemini",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -4317,48 +4037,8 @@
       "Gemini",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-mfttai-26b6c701",
-    "productId": "gemini-advanced",
-    "shopId": "mfttai",
-    "title": "Gemini 卡冲 CDK / gemini ultra5x月卡",
-    "price": 640,
-    "currency": "CNY",
-    "stock": null,
-    "stockStatus": "low_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://shop.mfttai.com/products/kafu_gemini",
-    "tags": [
-      "Gemini",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-mfttai-fb8073ae",
-    "productId": "gemini-advanced",
-    "shopId": "mfttai",
-    "title": "Gemini 卡冲 CDK / gemini ultra20x月卡",
-    "price": 1400,
-    "currency": "CNY",
-    "stock": null,
-    "stockStatus": "low_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://shop.mfttai.com/products/kafu_gemini",
-    "tags": [
-      "Gemini",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -4377,8 +4057,8 @@
       "Gemini",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -4397,8 +4077,8 @@
       "chatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:34.039Z",
-    "firstSeenAt": "2026-12-29T11:08:46.125Z",
+    "updatedAt": "2026-12-29T11:50:11.627Z",
+    "firstSeenAt": "2026-12-29T11:50:24.577Z",
     "isDemo": false
   },
   {
@@ -4417,8 +4097,8 @@
       "chatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:34.039Z",
-    "firstSeenAt": "2026-12-29T11:08:46.125Z",
+    "updatedAt": "2026-12-29T11:50:11.627Z",
+    "firstSeenAt": "2026-12-29T11:50:24.577Z",
     "isDemo": false
   },
   {
@@ -4437,8 +4117,8 @@
       "chatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:34.039Z",
-    "firstSeenAt": "2026-12-29T11:08:46.125Z",
+    "updatedAt": "2026-12-29T11:50:11.627Z",
+    "firstSeenAt": "2026-12-29T11:50:24.577Z",
     "isDemo": false
   },
   {
@@ -4457,8 +4137,8 @@
       "chatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:34.039Z",
-    "firstSeenAt": "2026-12-29T11:08:46.125Z",
+    "updatedAt": "2026-12-29T11:50:11.627Z",
+    "firstSeenAt": "2026-12-29T11:50:24.577Z",
     "isDemo": false
   },
   {
@@ -4477,8 +4157,8 @@
       "chatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:34.039Z",
-    "firstSeenAt": "2026-12-29T11:08:46.125Z",
+    "updatedAt": "2026-12-29T11:50:11.627Z",
+    "firstSeenAt": "2026-12-29T11:50:24.577Z",
     "isDemo": false
   },
   {
@@ -4497,8 +4177,8 @@
       "chatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:34.039Z",
-    "firstSeenAt": "2026-12-29T11:08:46.125Z",
+    "updatedAt": "2026-12-29T11:50:11.627Z",
+    "firstSeenAt": "2026-12-29T11:50:24.577Z",
     "isDemo": false
   },
   {
@@ -4517,8 +4197,8 @@
       "Gemini",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:34.039Z",
-    "firstSeenAt": "2026-12-29T11:08:46.125Z",
+    "updatedAt": "2026-12-29T11:50:11.627Z",
+    "firstSeenAt": "2026-12-29T11:50:24.577Z",
     "isDemo": false
   },
   {
@@ -4537,68 +4217,8 @@
       "Claude",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:34.039Z",
-    "firstSeenAt": "2026-12-29T11:08:46.125Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-xiaojiu-d3711999",
-    "productId": "x-grok-plus-cdk-2",
-    "shopId": "xiaojiu",
-    "title": "美区 Grok Plus CDK / 美区 Grok Plus CDK",
-    "price": 51,
-    "currency": "CNY",
-    "stock": 90,
-    "stockStatus": "in_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://98-xj.com/products/grok2",
-    "tags": [
-      "Grok",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-xiaojiu-d128dafa",
-    "productId": "x-grok-super-cdk-2",
-    "shopId": "xiaojiu",
-    "title": "美区 Grok Super CDK / 美区 Grok Super CDK",
-    "price": 660,
-    "currency": "CNY",
-    "stock": 171,
-    "stockStatus": "in_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://98-xj.com/products/grok3",
-    "tags": [
-      "Grok",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-xiaojiu-8aa353b3",
-    "productId": "x-grok-plus",
-    "shopId": "xiaojiu",
-    "title": "美区 Grok plus 一年(质保订阅) / plus 一年会员",
-    "price": 555,
-    "currency": "CNY",
-    "stock": 89,
-    "stockStatus": "in_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://98-xj.com/products/plus%20year",
-    "tags": [
-      "Grok",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:11.627Z",
+    "firstSeenAt": "2026-12-29T11:50:24.577Z",
     "isDemo": false
   },
   {
@@ -4608,7 +4228,7 @@
     "title": "Gemini Pro 5TB 一个月(质保订阅)",
     "price": 125,
     "currency": "CNY",
-    "stock": 196,
+    "stock": 195,
     "stockStatus": "in_stock",
     "delivery": "recharge",
     "minQuantity": 1,
@@ -4617,8 +4237,8 @@
       "Gemini",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
     "isDemo": false
   },
   {
@@ -4637,8 +4257,8 @@
       "ChatGPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
     "isDemo": false
   },
   {
@@ -4648,7 +4268,7 @@
     "title": "Claude max 20x / claude max20x",
     "price": 1450,
     "currency": "CNY",
-    "stock": 40,
+    "stock": 39,
     "stockStatus": "in_stock",
     "delivery": "recharge",
     "minQuantity": 1,
@@ -4657,8 +4277,8 @@
       "Claude",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
     "isDemo": false
   },
   {
@@ -4677,8 +4297,8 @@
       "Claude",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
     "isDemo": false
   },
   {
@@ -4697,88 +4317,8 @@
       "Claude",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-xiaojiu-79f8c815",
-    "productId": "x-codex",
-    "shopId": "xiaojiu",
-    "title": "Codex额度 / codex 1000额度",
-    "price": 275,
-    "currency": "CNY",
-    "stock": 79,
-    "stockStatus": "in_stock",
-    "delivery": "auto",
-    "minQuantity": 1,
-    "url": "https://98-xj.com/products/codex",
-    "tags": [
-      "Codex",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-xiaojiu-612545a9",
-    "productId": "x-codex",
-    "shopId": "xiaojiu",
-    "title": "Codex额度 / codex 500额度",
-    "price": 142,
-    "currency": "CNY",
-    "stock": 197,
-    "stockStatus": "in_stock",
-    "delivery": "auto",
-    "minQuantity": 1,
-    "url": "https://98-xj.com/products/codex",
-    "tags": [
-      "Codex",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-xiaojiu-60f1ba0b",
-    "productId": "x-codex",
-    "shopId": "xiaojiu",
-    "title": "Codex额度 / codex 250额度",
-    "price": 73,
-    "currency": "CNY",
-    "stock": 413,
-    "stockStatus": "in_stock",
-    "delivery": "auto",
-    "minQuantity": 1,
-    "url": "https://98-xj.com/products/codex",
-    "tags": [
-      "Codex",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-xiaojiu-7ca86b3b",
-    "productId": "x-codex",
-    "shopId": "xiaojiu",
-    "title": "Codex额度 / codex 2500额度",
-    "price": 680,
-    "currency": "CNY",
-    "stock": 175,
-    "stockStatus": "in_stock",
-    "delivery": "auto",
-    "minQuantity": 1,
-    "url": "https://98-xj.com/products/codex",
-    "tags": [
-      "Codex",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
     "isDemo": false
   },
   {
@@ -4797,8 +4337,8 @@
       "ChatGPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
     "isDemo": false
   },
   {
@@ -4817,8 +4357,8 @@
       "ChatGPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
     "isDemo": false
   },
   {
@@ -4837,8 +4377,8 @@
       "ChatGPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
     "isDemo": false
   },
   {
@@ -4857,8 +4397,8 @@
       "ChatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -4877,8 +4417,8 @@
       "ChatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -4897,28 +4437,8 @@
       "ChatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-burstpro-e45772ff",
-    "productId": "chatgpt-pro",
-    "shopId": "burstpro",
-    "title": "ChatGPT Pro 20x 即買即用 / GPT Pro 20x速刷號",
-    "price": 380,
-    "currency": "CNY",
-    "stock": 0,
-    "stockStatus": "out_of_stock",
-    "delivery": "manual",
-    "minQuantity": 1,
-    "url": "https://burstpro-ai.online/products/gptpro20x",
-    "tags": [
-      "ChatGPT",
-      "人工处理"
-    ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -4937,8 +4457,8 @@
       "ChatGPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -4957,8 +4477,8 @@
       "ChatGPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -4977,8 +4497,8 @@
       "ChatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -4997,8 +4517,8 @@
       "ChatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5017,8 +4537,8 @@
       "ChatGPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5037,8 +4557,8 @@
       "ChatGPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5057,8 +4577,8 @@
       "ChatGPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5077,8 +4597,8 @@
       "SMS接碼服務",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5088,7 +4608,7 @@
     "title": "Outlook-令牌长效(已授权oauth2,IMAP GRAPH) / IMAP_Graph 双令牌通用",
     "price": 0.12,
     "currency": "CNY",
-    "stock": 181064,
+    "stock": 181048,
     "stockStatus": "in_stock",
     "delivery": "cdkey",
     "minQuantity": 1,
@@ -5097,8 +4617,8 @@
       "outlook hotmail 微软邮箱批发",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5117,8 +4637,8 @@
       "outlook hotmail 微软邮箱批发",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5137,8 +4657,8 @@
       "outlook hotmail 微软邮箱批发",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5157,8 +4677,8 @@
       "outlook hotmail 微软邮箱批发",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5168,7 +4688,7 @@
     "title": "Outlook-令牌长效-已绑辅邮(已授权oauth2,IMAP GRAPH)",
     "price": 0.14,
     "currency": "CNY",
-    "stock": 229555,
+    "stock": 229546,
     "stockStatus": "in_stock",
     "delivery": "cdkey",
     "minQuantity": 1,
@@ -5177,8 +4697,8 @@
       "outlook hotmail 微软邮箱批发",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5188,7 +4708,7 @@
     "title": "hotmail-令牌长效-已绑辅邮(已授权oauth2,IMAP GRAPH)",
     "price": 0.14,
     "currency": "CNY",
-    "stock": 211809,
+    "stock": 211799,
     "stockStatus": "in_stock",
     "delivery": "cdkey",
     "minQuantity": 1,
@@ -5197,8 +4717,8 @@
       "outlook hotmail 微软邮箱批发",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5208,7 +4728,7 @@
     "title": "hotmail-令牌长效(已授权oauth2,IMAP GRAPH) / IMAP_GRAPH 双令牌通用",
     "price": 0.12,
     "currency": "CNY",
-    "stock": 305114,
+    "stock": 304604,
     "stockStatus": "in_stock",
     "delivery": "cdkey",
     "minQuantity": 1,
@@ -5217,8 +4737,8 @@
       "outlook hotmail 微软邮箱批发",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5237,8 +4757,8 @@
       "outlook hotmail 微软邮箱批发",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5257,8 +4777,8 @@
       "outlook hotmail 微软邮箱批发",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5277,8 +4797,8 @@
       "Paypal",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5297,8 +4817,8 @@
       "Paypal",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5317,8 +4837,8 @@
       "Paypal",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5337,8 +4857,8 @@
       "Paypal",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5357,8 +4877,8 @@
       "Paypal",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5377,8 +4897,8 @@
       "Paypal",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5397,8 +4917,8 @@
       "Paypal",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5417,8 +4937,8 @@
       "ChatGPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -5437,8 +4957,8 @@
       "gpt",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:38.567Z",
-    "firstSeenAt": "2026-12-29T11:08:49.234Z",
+    "updatedAt": "2026-12-29T11:50:16.993Z",
+    "firstSeenAt": "2026-12-29T11:50:27.777Z",
     "isDemo": false
   },
   {
@@ -5457,8 +4977,8 @@
       "gpt",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:38.567Z",
-    "firstSeenAt": "2026-12-29T11:08:49.234Z",
+    "updatedAt": "2026-12-29T11:50:16.993Z",
+    "firstSeenAt": "2026-12-29T11:50:27.777Z",
     "isDemo": false
   },
   {
@@ -5477,8 +4997,8 @@
       "gpt",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:38.567Z",
-    "firstSeenAt": "2026-12-29T11:08:49.234Z",
+    "updatedAt": "2026-12-29T11:50:16.993Z",
+    "firstSeenAt": "2026-12-29T11:50:27.777Z",
     "isDemo": false
   },
   {
@@ -5497,8 +5017,8 @@
       "gpt",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:38.567Z",
-    "firstSeenAt": "2026-12-29T11:08:49.234Z",
+    "updatedAt": "2026-12-29T11:50:16.993Z",
+    "firstSeenAt": "2026-12-29T11:50:27.777Z",
     "isDemo": false
   },
   {
@@ -5517,48 +5037,8 @@
       "gpt",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:38.567Z",
-    "firstSeenAt": "2026-12-29T11:08:49.234Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-ccdawang-b64ac287",
-    "productId": "x-gpt-5x-cdk",
-    "shopId": "ccdawang",
-    "title": "gpt 5x非黑冲cdk秒冲(智利区)",
-    "price": 625,
-    "currency": "CNY",
-    "stock": 79,
-    "stockStatus": "in_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://ccdawang.win/products/gptx5",
-    "tags": [
-      "gpt",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:38.567Z",
-    "firstSeenAt": "2026-12-29T11:08:49.234Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-ccdawang-127d41d9",
-    "productId": "x-gpt-20x-cdk",
-    "shopId": "ccdawang",
-    "title": "gpt 20x非黑冲cdk秒冲(菲律宾区)",
-    "price": 1020,
-    "currency": "CNY",
-    "stock": 92,
-    "stockStatus": "in_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://ccdawang.win/products/gpt%2020x",
-    "tags": [
-      "gpt",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:38.567Z",
-    "firstSeenAt": "2026-12-29T11:08:49.234Z",
+    "updatedAt": "2026-12-29T11:50:16.993Z",
+    "firstSeenAt": "2026-12-29T11:50:27.777Z",
     "isDemo": false
   },
   {
@@ -5577,8 +5057,8 @@
       "谷歌账号",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:38.567Z",
-    "firstSeenAt": "2026-12-29T11:08:49.234Z",
+    "updatedAt": "2026-12-29T11:50:16.993Z",
+    "firstSeenAt": "2026-12-29T11:50:27.777Z",
     "isDemo": false
   },
   {
@@ -5597,8 +5077,8 @@
       "飞机号",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5617,8 +5097,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5628,7 +5108,7 @@
     "title": "ChatGPT PLUS 菲区正规代充 同步官方售后",
     "price": 114,
     "currency": "CNY",
-    "stock": 113,
+    "stock": 115,
     "stockStatus": "in_stock",
     "delivery": "recharge",
     "minQuantity": 1,
@@ -5637,8 +5117,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5657,8 +5137,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5677,8 +5157,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5697,8 +5177,8 @@
       "Gemini",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5709,7 +5189,7 @@
     "price": 10,
     "currency": "CNY",
     "stock": null,
-    "stockStatus": "in_stock",
+    "stockStatus": "low_stock",
     "delivery": "auto",
     "minQuantity": 1,
     "url": "https://morimm.com/products/telegram_jp",
@@ -5717,8 +5197,8 @@
       "飞机号",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5737,8 +5217,8 @@
       "Gemini",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5757,8 +5237,8 @@
       "Gemini",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5777,8 +5257,8 @@
       "TG会员星币",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5797,8 +5277,8 @@
       "TG会员星币",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5817,8 +5297,8 @@
       "TG会员星币",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5837,8 +5317,8 @@
       "TG会员星币",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5857,8 +5337,8 @@
       "TG会员星币",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5877,8 +5357,8 @@
       "TG会员星币",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5888,7 +5368,7 @@
     "title": "TG专用直连代理 30天卡 不限速 独享 在线发货 / 20G流量",
     "price": 13.8,
     "currency": "CNY",
-    "stock": 3656,
+    "stock": 3652,
     "stockStatus": "in_stock",
     "delivery": "manual",
     "minQuantity": 1,
@@ -5897,8 +5377,8 @@
       "TG专用内置直连代理",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5908,7 +5388,7 @@
     "title": "TG专用直连代理 30天卡 不限速 独享 在线发货 / 50G流量",
     "price": 31.88,
     "currency": "CNY",
-    "stock": 3656,
+    "stock": 3652,
     "stockStatus": "in_stock",
     "delivery": "manual",
     "minQuantity": 1,
@@ -5917,8 +5397,8 @@
       "TG专用内置直连代理",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5928,7 +5408,7 @@
     "title": "TG专用直连代理 30天卡 不限速 独享 在线发货 / 100G流量",
     "price": 62.88,
     "currency": "CNY",
-    "stock": 3656,
+    "stock": 3652,
     "stockStatus": "in_stock",
     "delivery": "manual",
     "minQuantity": 1,
@@ -5937,8 +5417,8 @@
       "TG专用内置直连代理",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5957,8 +5437,8 @@
       "谷歌邮箱",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -5977,8 +5457,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -5997,8 +5477,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6017,8 +5497,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6037,8 +5517,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6057,8 +5537,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6077,8 +5557,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6097,8 +5577,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6117,8 +5597,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6137,8 +5617,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6157,8 +5637,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6177,8 +5657,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6197,8 +5677,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6217,8 +5697,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6237,8 +5717,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6257,8 +5737,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6277,8 +5757,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6297,8 +5777,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6317,8 +5797,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6337,8 +5817,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6357,28 +5837,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:40.529Z",
-    "firstSeenAt": "2026-12-29T11:08:51.278Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-xiaojiu-8b728a1a",
-    "productId": "x-grok-ultra-cdk-grok-ultra-cdk",
-    "shopId": "xiaojiu",
-    "title": "美区 Grok Ultra CDK / 美区 Grok Ultra CDK",
-    "price": 1288,
-    "currency": "CNY",
-    "stock": 352,
-    "stockStatus": "in_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://98-xj.com/products/grok4",
-    "tags": [
-      "Grok",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:18.861Z",
+    "firstSeenAt": "2026-12-29T11:50:29.915Z",
     "isDemo": false
   },
   {
@@ -6397,8 +5857,8 @@
       "ChatGPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
     "isDemo": false
   },
   {
@@ -6417,28 +5877,8 @@
       "ChatGPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-xiaojiu-df75662f",
-    "productId": "x-gpt-pro-100-pro-100",
-    "shopId": "xiaojiu",
-    "title": "GPT Pro 100 菲律宾区卡冲 / Pro 100",
-    "price": 650,
-    "currency": "CNY",
-    "stock": 247,
-    "stockStatus": "in_stock",
-    "delivery": "auto",
-    "minQuantity": 1,
-    "url": "https://98-xj.com/products/gpt%20pro%205x",
-    "tags": [
-      "ChatGPT",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
     "isDemo": false
   },
   {
@@ -6457,28 +5897,8 @@
       "ChatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-burstpro-2fd7633b",
-    "productId": "x-chatgpt-pro-20x-gpt-20x-pro-10-16",
-    "shopId": "burstpro",
-    "title": "ChatGPT Pro 20x 即買即用 / GPT 20X PRO 正價成品號 訂閱到10/16",
-    "price": 1650,
-    "currency": "CNY",
-    "stock": 0,
-    "stockStatus": "out_of_stock",
-    "delivery": "account",
-    "minQuantity": 1,
-    "url": "https://burstpro-ai.online/products/gptpro20x",
-    "tags": [
-      "ChatGPT",
-      "人工处理"
-    ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -6497,8 +5917,8 @@
       "ChatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -6517,8 +5937,8 @@
       "ChatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -6537,8 +5957,8 @@
       "ChatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -6557,68 +5977,8 @@
       "ChatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-burstpro-8734ee79",
-    "productId": "x-chatgpt-plus-pro-5x-pro-20x-pro-50x-cdk-pro5x",
-    "shopId": "burstpro",
-    "title": "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值 / 正价PRO5X",
-    "price": 660,
-    "currency": "CNY",
-    "stock": 75,
-    "stockStatus": "in_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://burstpro-ai.online/products/ChatGPT-TopUp",
-    "tags": [
-      "ChatGPT",
-      "人工处理"
-    ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-burstpro-50b7e913",
-    "productId": "x-chatgpt-plus-pro-5x-pro-20x-pro-50x-cdk-pro20x",
-    "shopId": "burstpro",
-    "title": "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值 / 正价PRO20X",
-    "price": 1300,
-    "currency": "CNY",
-    "stock": 88,
-    "stockStatus": "in_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://burstpro-ai.online/products/ChatGPT-TopUp",
-    "tags": [
-      "ChatGPT",
-      "人工处理"
-    ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-burstpro-7c3c9a99",
-    "productId": "x-chatgpt-plus-pro-5x-pro-20x-pro-50x-cdk-pro50x",
-    "shopId": "burstpro",
-    "title": "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值 / 正价PRO50X",
-    "price": 3100,
-    "currency": "CNY",
-    "stock": 916,
-    "stockStatus": "in_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://burstpro-ai.online/products/ChatGPT-TopUp",
-    "tags": [
-      "ChatGPT",
-      "人工处理"
-    ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -6637,8 +5997,8 @@
       "ChatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -6657,8 +6017,8 @@
       "claude",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -6677,8 +6037,8 @@
       "claude",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -6697,8 +6057,8 @@
       "claude",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -6716,8 +6076,8 @@
     "tags": [
       "代理"
     ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -6727,16 +6087,16 @@
     "title": "谷歌邮箱账号(全新 Gmail,随机地区)",
     "price": 8.8,
     "currency": "CNY",
-    "stock": 7,
-    "stockStatus": "in_stock",
+    "stock": 5,
+    "stockStatus": "low_stock",
     "delivery": "account",
     "minQuantity": 1,
     "url": "https://catcard.uk/products/115/",
     "tags": [
       "购买后24小时内仅质保首次登录成功。"
     ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -6752,8 +6112,8 @@
     "minQuantity": 1,
     "url": "https://catcard.uk/products/122/",
     "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -6763,14 +6123,14 @@
     "title": "ChatGPT Plus 代充一个月·官方直充·质保订阅",
     "price": 125,
     "currency": "CNY",
-    "stock": 26,
+    "stock": 24,
     "stockStatus": "in_stock",
     "delivery": "recharge",
     "minQuantity": 1,
     "url": "https://catcard.uk/products/46/",
     "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -6788,8 +6148,8 @@
     "tags": [
       "质保首登"
     ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -6805,8 +6165,8 @@
     "minQuantity": 1,
     "url": "https://catcard.uk/products/114/",
     "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -6822,8 +6182,8 @@
     "minQuantity": 1,
     "url": "https://catcard.uk/products/85/",
     "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -6841,8 +6201,8 @@
     "tags": [
       "暂停供应"
     ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -6858,8 +6218,8 @@
     "minQuantity": 1,
     "url": "https://catcard.uk/products/63/",
     "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -6875,76 +6235,8 @@
     "minQuantity": 1,
     "url": "https://catcard.uk/products/93/",
     "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-catcard-57ed7bf5",
-    "productId": "x-codex-3",
-    "shopId": "catcard",
-    "title": "Codex 点数充值 / 250 点",
-    "price": 73,
-    "currency": "CNY",
-    "stock": 3,
-    "stockStatus": "low_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://catcard.uk/products/117/",
-    "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-catcard-58210793",
-    "productId": "x-codex-3",
-    "shopId": "catcard",
-    "title": "Codex 点数充值 / 500 点",
-    "price": 142,
-    "currency": "CNY",
-    "stock": 3,
-    "stockStatus": "low_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://catcard.uk/products/118/",
-    "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-catcard-558f2ba5",
-    "productId": "x-codex-3",
-    "shopId": "catcard",
-    "title": "Codex 点数充值 / 2500 点",
-    "price": 275,
-    "currency": "CNY",
-    "stock": 2,
-    "stockStatus": "low_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://catcard.uk/products/119/",
-    "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-catcard-5c342b03",
-    "productId": "x-codex-3",
-    "shopId": "catcard",
-    "title": "Codex 点数充值 / 5000 点",
-    "price": 680,
-    "currency": "CNY",
-    "stock": 2,
-    "stockStatus": "low_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://catcard.uk/products/120/",
-    "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -6963,8 +6255,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -6983,8 +6275,8 @@
       "GPT IOS",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -7003,8 +6295,8 @@
       "GPT IOS",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -7023,8 +6315,8 @@
       "GPT IOS",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -7043,8 +6335,8 @@
       "GPT IOS",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -7063,8 +6355,8 @@
       "GPT 接码",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -7083,8 +6375,8 @@
       "GPT 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -7103,68 +6395,8 @@
       "GPT IOS",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-xiaojiu-b524e2cf",
-    "productId": "x-gemini-ultra-20x-30tb",
-    "shopId": "xiaojiu",
-    "title": "Gemini Ultra 20x 30TB 一个月(质保订阅/新老号可充)",
-    "price": 1360,
-    "currency": "CNY",
-    "stock": 82,
-    "stockStatus": "in_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://98-xj.com/products/gemini-ultra-20x-all",
-    "tags": [
-      "Gemini",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-xiaojiu-1f32336b",
-    "productId": "x-gemini-ultra-20x-30tb-2",
-    "shopId": "xiaojiu",
-    "title": "土区Gemini Ultra 20x 30TB 一个月(质保订阅/只能冲新号)",
-    "price": 1250,
-    "currency": "CNY",
-    "stock": 1213,
-    "stockStatus": "in_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://98-xj.com/products/gemini-ultra-20x",
-    "tags": [
-      "Gemini",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-xiaojiu-22407708",
-    "productId": "x-gemini-ultra-5x-20tb",
-    "shopId": "xiaojiu",
-    "title": "Gemini Ultra 5x 20TB 一个月(质保订阅)",
-    "price": 635,
-    "currency": "CNY",
-    "stock": 26,
-    "stockStatus": "in_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://98-xj.com/products/gemini-ultra-5x",
-    "tags": [
-      "Gemini",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
@@ -7183,48 +6415,8 @@
       "ChatGPT",
       "人工处理"
     ],
-    "updatedAt": "2026-12-29T11:08:36.731Z",
-    "firstSeenAt": "2026-12-29T11:08:48.207Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-morimm-31ba2910",
-    "productId": "x-chatgpt-pro5x-100",
-    "shopId": "morimm",
-    "title": "ChatGPT Pro5X (100刀) 卡付代充 同步官方售后 / 智利区",
-    "price": 620,
-    "currency": "CNY",
-    "stock": 5,
-    "stockStatus": "low_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://morimm.com/products/gpt_pro100",
-    "tags": [
-      "GPT",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-morimm-e12ac55e",
-    "productId": "x-chatgpt-pro5x-100-2",
-    "shopId": "morimm",
-    "title": "ChatGPT Pro5X (100刀) 卡付代充 同步官方售后 / 菲区",
-    "price": 650,
-    "currency": "CNY",
-    "stock": 7,
-    "stockStatus": "in_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://morimm.com/products/gpt_pro100",
-    "tags": [
-      "GPT",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
     "isDemo": false
   },
   {
@@ -7243,8 +6435,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -7263,28 +6455,8 @@
       "codex 接🐴",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-morimm-8eba4751",
-    "productId": "x-chatgpt-pro-20x-200",
-    "shopId": "morimm",
-    "title": "ChatGpt Pro 20x (200刀)菲区官方代充 同步官方售后",
-    "price": 1020,
-    "currency": "CNY",
-    "stock": 4,
-    "stockStatus": "low_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://morimm.com/products/gptPro200",
-    "tags": [
-      "GPT",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -7303,48 +6475,8 @@
       "GPT",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-morimm-40654b24",
-    "productId": "x-gemini-ultra-5x",
-    "shopId": "morimm",
-    "title": "Gemini Ultra 5x 正规卡付代充",
-    "price": 640,
-    "currency": "CNY",
-    "stock": 2,
-    "stockStatus": "low_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://morimm.com/products/gemini_ultra5x",
-    "tags": [
-      "Gemini",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-morimm-36b8c92a",
-    "productId": "x-ios-gemini-ultra-20x-ios",
-    "shopId": "morimm",
-    "title": "iOS Gemini Ultra 20x 月卡iOS官方代充 质保订阅",
-    "price": 1280,
-    "currency": "CNY",
-    "stock": null,
-    "stockStatus": "out_of_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://morimm.com/products/Gemini_ultra20x",
-    "tags": [
-      "Gemini",
-      "自动发货"
-    ],
-    "updatedAt": "2026-12-29T11:08:39.520Z",
-    "firstSeenAt": "2026-12-29T11:08:50.238Z",
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
     "isDemo": false
   },
   {
@@ -7354,7 +6486,7 @@
     "title": "短效接码 OpenAI Codex 接码",
     "price": 1.5,
     "currency": "CNY",
-    "stock": 43,
+    "stock": 42,
     "stockStatus": "in_stock",
     "delivery": "unknown",
     "minQuantity": 1,
@@ -7363,8 +6495,8 @@
       "GPT",
       "无售后"
     ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -7374,14 +6506,14 @@
     "title": "中转站额度 / 1刀",
     "price": 1,
     "currency": "CNY",
-    "stock": 18,
+    "stock": 13,
     "stockStatus": "in_stock",
     "delivery": "unknown",
     "minQuantity": 1,
     "url": "https://catcard.uk/products/62/",
     "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -7397,8 +6529,8 @@
     "minQuantity": 1,
     "url": "https://catcard.uk/products/61/",
     "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -7414,8 +6546,8 @@
     "minQuantity": 1,
     "url": "https://catcard.uk/products/82/",
     "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -7431,8 +6563,8 @@
     "minQuantity": 1,
     "url": "https://catcard.uk/products/66/",
     "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -7448,8 +6580,8 @@
     "minQuantity": 1,
     "url": "https://catcard.uk/products/74/",
     "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -7467,8 +6599,8 @@
     "tags": [
       "未过KYC"
     ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -7484,27 +6616,8 @@
     "minQuantity": 1,
     "url": "https://catcard.uk/products/121/",
     "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-catcard-b564b758",
-    "productId": "x-grok-plus-cdk-1-3",
-    "shopId": "catcard",
-    "title": "卡充 美区 Grok Plus CDK · 1 个月",
-    "price": 51,
-    "currency": "CNY",
-    "stock": 0,
-    "stockStatus": "out_of_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://catcard.uk/products/123/",
-    "tags": [
-      "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
-    ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -7522,27 +6635,8 @@
     "tags": [
       "Google"
     ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-catcard-7083bc4d",
-    "productId": "x-grok-super-cdk-1-2",
-    "shopId": "catcard",
-    "title": "卡充 美区 Grok Super CDK · 1 个月",
-    "price": 660,
-    "currency": "CNY",
-    "stock": 0,
-    "stockStatus": "out_of_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://catcard.uk/products/125/",
-    "tags": [
-      "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
-    ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -7558,8 +6652,8 @@
     "minQuantity": 1,
     "url": "https://catcard.uk/products/45/",
     "tags": [],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -7577,84 +6671,8 @@
     "tags": [
       "暂停供应"
     ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-catcard-ea6caddb",
-    "productId": "x-grok-plus-cdk-1-4",
-    "shopId": "catcard",
-    "title": "卡充 美区 Grok Plus CDK · 1 年",
-    "price": 555,
-    "currency": "CNY",
-    "stock": 0,
-    "stockStatus": "out_of_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://catcard.uk/products/126/",
-    "tags": [
-      "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
-    ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-catcard-6cd5405b",
-    "productId": "x-claude-claude-ultra",
-    "shopId": "catcard",
-    "title": "Claude 一个月Claude Ultra充值",
-    "price": 1850,
-    "currency": "CNY",
-    "stock": null,
-    "stockStatus": "out_of_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://catcard.uk/products/92/",
-    "tags": [
-      "暂停供应"
-    ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-catcard-2e33c79f",
-    "productId": "x-grok-ultra-cdk-1-2",
-    "shopId": "catcard",
-    "title": "卡充 美区 Grok Ultra CDK · 1 个月",
-    "price": 1288,
-    "currency": "CNY",
-    "stock": 0,
-    "stockStatus": "out_of_stock",
-    "delivery": "cdkey",
-    "minQuantity": 1,
-    "url": "https://catcard.uk/products/127/",
-    "tags": [
-      "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
-    ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-catcard-93555a7e",
-    "productId": "x-gemini-plus",
-    "shopId": "catcard",
-    "title": "Gemini Plus 正价代充一个月(质保订阅)",
-    "price": 35,
-    "currency": "CNY",
-    "stock": 148,
-    "stockStatus": "in_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://catcard.uk/products/116/",
-    "tags": [
-      "质保订阅，订阅期间如有异常，请凭订单号联系客服处理。"
-    ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -7672,8 +6690,8 @@
     "tags": [
       "质保订阅，订阅期间如有异常，请凭订单号联系客服处理。"
     ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -7692,27 +6710,8 @@
       "自备链接",
       "暂停供应"
     ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-catcard-a0544e2c",
-    "productId": "x-gemini-ultra-5x-2",
-    "shopId": "catcard",
-    "title": "Gemini Ultra 5x 正价代充一个月(质保订阅)",
-    "price": 680,
-    "currency": "CNY",
-    "stock": 43,
-    "stockStatus": "in_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://catcard.uk/products/111/",
-    "tags": [
-      "质保订阅，订阅期间如有异常，请凭订单号联系客服处理。"
-    ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -7731,27 +6730,8 @@
       "已过KYC",
       "不带IP"
     ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
-    "isDemo": false
-  },
-  {
-    "id": "offer-catcard-38b5f327",
-    "productId": "x-gemini-ultra-20x",
-    "shopId": "catcard",
-    "title": "Gemini Ultra 20x 正价代充一个月(质保订阅)",
-    "price": 1350,
-    "currency": "CNY",
-    "stock": 11,
-    "stockStatus": "in_stock",
-    "delivery": "recharge",
-    "minQuantity": 1,
-    "url": "https://catcard.uk/products/112/",
-    "tags": [
-      "质保订阅，订阅期间如有异常，请凭订单号联系客服处理。"
-    ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
@@ -7769,13 +6749,233 @@
     "tags": [
       "暂停供应"
     ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
-    "id": "offer-mfttai-20d47968",
-    "productId": "x-grok-premium-cdk",
+    "id": "offer-ac-card-2b065a4d",
+    "productId": "chatgpt-pro-5x",
+    "shopId": "ac-card",
+    "title": "GPT 5x pro",
+    "price": 650,
+    "currency": "CNY",
+    "stock": 18,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://ac-card.org/products/5x%20pro",
+    "tags": [
+      "gpt",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:07.713Z",
+    "firstSeenAt": "2026-12-29T11:50:22.484Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-ac-card-f7c379a7",
+    "productId": "chatgpt-pro-20x",
+    "shopId": "ac-card",
+    "title": "GPT 20x pro",
+    "price": 1080,
+    "currency": "CNY",
+    "stock": 8,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://ac-card.org/products/pro",
+    "tags": [
+      "gpt",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:07.713Z",
+    "firstSeenAt": "2026-12-29T11:50:22.484Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-ac-card-c697a37c",
+    "productId": "chatgpt-pro-50x",
+    "shopId": "ac-card",
+    "title": "GPT 50x",
+    "price": 3150,
+    "currency": "CNY",
+    "stock": 8,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://ac-card.org/products/%E6%88%90%E5%93%81%E5%8F%B7",
+    "tags": [
+      "gpt",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:07.713Z",
+    "firstSeenAt": "2026-12-29T11:50:22.484Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-ac-card-c7618f17",
+    "productId": "gemini-ultra-5x",
+    "shopId": "ac-card",
+    "title": "gemini 5x ultra",
+    "price": 750,
+    "currency": "CNY",
+    "stock": 9,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://ac-card.org/products/gemini%205x",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:07.713Z",
+    "firstSeenAt": "2026-12-29T11:50:22.484Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-ac-card-7d19d0d1",
+    "productId": "gemini-ultra-20x",
+    "shopId": "ac-card",
+    "title": "gemini 20x ultra",
+    "price": 1250,
+    "currency": "CNY",
+    "stock": 10,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://ac-card.org/products/gemini%2020x",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:07.713Z",
+    "firstSeenAt": "2026-12-29T11:50:22.484Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-mfttai-805404b5",
+    "productId": "chatgpt-codex-credits",
+    "shopId": "mfttai",
+    "title": "ChatGPT Codex 额度点 CDK / 250 额度点",
+    "price": 72,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://shop.mfttai.com/products/kafu_gpt_credits",
+    "tags": [
+      "GPT Codex 额度",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-mfttai-5b98efd3",
+    "productId": "chatgpt-codex-credits",
+    "shopId": "mfttai",
+    "title": "ChatGPT Codex 额度点 CDK / 500 额度点",
+    "price": 140,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://shop.mfttai.com/products/kafu_gpt_credits",
+    "tags": [
+      "GPT Codex 额度",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-mfttai-cc27ab5f",
+    "productId": "chatgpt-codex-credits",
+    "shopId": "mfttai",
+    "title": "ChatGPT Codex 额度点 CDK / 1000 额度点",
+    "price": 275,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "low_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://shop.mfttai.com/products/kafu_gpt_credits",
+    "tags": [
+      "GPT Codex 额度",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-mfttai-b8698040",
+    "productId": "chatgpt-codex-credits",
+    "shopId": "mfttai",
+    "title": "ChatGPT Codex 额度点 CDK / 2000 额度点",
+    "price": 550,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "low_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://shop.mfttai.com/products/kafu_gpt_credits",
+    "tags": [
+      "GPT Codex 额度",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-mfttai-394cb005",
+    "productId": "chatgpt-codex-credits",
+    "shopId": "mfttai",
+    "title": "ChatGPT Codex 额度点 CDK / 2500 额度点",
+    "price": 700,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "low_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://shop.mfttai.com/products/kafu_gpt_credits",
+    "tags": [
+      "GPT Codex 额度",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-mfttai-6741b08e",
+    "productId": "grok-plus",
+    "shopId": "mfttai",
+    "title": "Grok Plus CDK",
+    "price": 51,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://shop.mfttai.com/products/kafu_us_grok_8",
+    "tags": [
+      "Grok 卡付",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-mfttai-8e89b484",
+    "productId": "grok-premium",
     "shopId": "mfttai",
     "title": "Grok Premium CDK",
     "price": 200,
@@ -7789,13 +6989,133 @@
       "Grok 卡付",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:32.025Z",
-    "firstSeenAt": "2026-12-29T11:08:45.095Z",
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
     "isDemo": false
   },
   {
-    "id": "offer-xiaojiu-a102222a",
-    "productId": "x-grok-premium-cdk-2",
+    "id": "offer-mfttai-eb5c0be4",
+    "productId": "grok-super",
+    "shopId": "mfttai",
+    "title": "Grok Super CDK",
+    "price": 660,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "low_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://shop.mfttai.com/products/kafu_us_grok_100",
+    "tags": [
+      "Grok 卡付",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-mfttai-958f17b6",
+    "productId": "grok-ultra",
+    "shopId": "mfttai",
+    "title": "Grok Ultra CDK",
+    "price": 1270,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "low_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://shop.mfttai.com/products/kafu_us_grok_200",
+    "tags": [
+      "Grok 卡付",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-mfttai-b01f95be",
+    "productId": "gemini-plus",
+    "shopId": "mfttai",
+    "title": "Gemini 卡冲 CDK / gemini plus月卡",
+    "price": 39,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://shop.mfttai.com/products/kafu_gemini",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-mfttai-2743ae0a",
+    "productId": "x-gemini-cdk-gemini-ultra5x",
+    "shopId": "mfttai",
+    "title": "Gemini 卡冲 CDK / gemini ultra5x月卡",
+    "price": 640,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "low_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://shop.mfttai.com/products/kafu_gemini",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-mfttai-59e732c4",
+    "productId": "x-gemini-cdk-gemini-ultra20x",
+    "shopId": "mfttai",
+    "title": "Gemini 卡冲 CDK / gemini ultra20x月卡",
+    "price": 1400,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "low_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://shop.mfttai.com/products/kafu_gemini",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:08.673Z",
+    "firstSeenAt": "2026-12-29T11:50:23.533Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-xiaojiu-e4e249d6",
+    "productId": "grok-plus",
+    "shopId": "xiaojiu",
+    "title": "美区 Grok Plus CDK / 美区 Grok Plus CDK",
+    "price": 51,
+    "currency": "CNY",
+    "stock": 89,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://98-xj.com/products/grok2",
+    "tags": [
+      "Grok",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-xiaojiu-7dcefe07",
+    "productId": "grok-premium",
     "shopId": "xiaojiu",
     "title": "美区 Grok Premium CDK / 美区 Grok Premium CDK",
     "price": 200,
@@ -7809,13 +7129,73 @@
       "Grok",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
     "isDemo": false
   },
   {
-    "id": "offer-xiaojiu-c89af4a4",
-    "productId": "x-grok-premium",
+    "id": "offer-xiaojiu-6e78f997",
+    "productId": "grok-super",
+    "shopId": "xiaojiu",
+    "title": "美区 Grok Super CDK / 美区 Grok Super CDK",
+    "price": 660,
+    "currency": "CNY",
+    "stock": 171,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://98-xj.com/products/grok3",
+    "tags": [
+      "Grok",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-xiaojiu-56e813ee",
+    "productId": "grok-plus",
+    "shopId": "xiaojiu",
+    "title": "美区 Grok plus 一年(质保订阅) / plus 一年会员",
+    "price": 555,
+    "currency": "CNY",
+    "stock": 89,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://98-xj.com/products/plus%20year",
+    "tags": [
+      "Grok",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-xiaojiu-5f1b1082",
+    "productId": "grok-ultra",
+    "shopId": "xiaojiu",
+    "title": "美区 Grok Ultra CDK / 美区 Grok Ultra CDK",
+    "price": 1288,
+    "currency": "CNY",
+    "stock": 352,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://98-xj.com/products/grok4",
+    "tags": [
+      "Grok",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-xiaojiu-7ca7273f",
+    "productId": "grok-premium",
     "shopId": "xiaojiu",
     "title": "美区 Grok Premium 一年(质保订阅) / Premium 一年会员",
     "price": 2080,
@@ -7829,13 +7209,432 @@
       "Grok",
       "自动发货"
     ],
-    "updatedAt": "2026-12-29T11:08:35.617Z",
-    "firstSeenAt": "2026-12-29T11:08:47.176Z",
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
     "isDemo": false
   },
   {
-    "id": "offer-catcard-c54a7a2e",
-    "productId": "x-grok-premium-cdk-1",
+    "id": "offer-xiaojiu-166922c4",
+    "productId": "gemini-ultra-20x",
+    "shopId": "xiaojiu",
+    "title": "Gemini Ultra 20x 30TB 一个月(质保订阅/新老号可充)",
+    "price": 1360,
+    "currency": "CNY",
+    "stock": 82,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://98-xj.com/products/gemini-ultra-20x-all",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-xiaojiu-6032a661",
+    "productId": "gemini-ultra-20x",
+    "shopId": "xiaojiu",
+    "title": "土区Gemini Ultra 20x 30TB 一个月(质保订阅/只能冲新号)",
+    "price": 1250,
+    "currency": "CNY",
+    "stock": 1213,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://98-xj.com/products/gemini-ultra-20x",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-xiaojiu-3c32dd9e",
+    "productId": "gemini-ultra-5x",
+    "shopId": "xiaojiu",
+    "title": "Gemini Ultra 5x 20TB 一个月(质保订阅)",
+    "price": 635,
+    "currency": "CNY",
+    "stock": 26,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://98-xj.com/products/gemini-ultra-5x",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-xiaojiu-bc3cd083",
+    "productId": "chatgpt-codex-credits",
+    "shopId": "xiaojiu",
+    "title": "Codex额度 / codex 1000额度",
+    "price": 275,
+    "currency": "CNY",
+    "stock": 79,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://98-xj.com/products/codex",
+    "tags": [
+      "Codex",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-xiaojiu-91b2f857",
+    "productId": "chatgpt-codex-credits",
+    "shopId": "xiaojiu",
+    "title": "Codex额度 / codex 500额度",
+    "price": 142,
+    "currency": "CNY",
+    "stock": 197,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://98-xj.com/products/codex",
+    "tags": [
+      "Codex",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-xiaojiu-917f6cb9",
+    "productId": "chatgpt-codex-credits",
+    "shopId": "xiaojiu",
+    "title": "Codex额度 / codex 250额度",
+    "price": 73,
+    "currency": "CNY",
+    "stock": 413,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://98-xj.com/products/codex",
+    "tags": [
+      "Codex",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-xiaojiu-beec73a9",
+    "productId": "chatgpt-codex-credits",
+    "shopId": "xiaojiu",
+    "title": "Codex额度 / codex 2500额度",
+    "price": 680,
+    "currency": "CNY",
+    "stock": 175,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://98-xj.com/products/codex",
+    "tags": [
+      "Codex",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-xiaojiu-028d4610",
+    "productId": "chatgpt-pro",
+    "shopId": "xiaojiu",
+    "title": "GPT Pro 100 菲律宾区卡冲 / Pro 100",
+    "price": 650,
+    "currency": "CNY",
+    "stock": 247,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://98-xj.com/products/gpt%20pro%205x",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:13.195Z",
+    "firstSeenAt": "2026-12-29T11:50:25.658Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-burstpro-ca796bf7",
+    "productId": "chatgpt-pro-20x",
+    "shopId": "burstpro",
+    "title": "ChatGPT Pro 20x 即買即用 / GPT 20X PRO 正價成品號 訂閱到10/16",
+    "price": 1650,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "account",
+    "minQuantity": 1,
+    "url": "https://burstpro-ai.online/products/gptpro20x",
+    "tags": [
+      "ChatGPT",
+      "人工处理"
+    ],
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-burstpro-ee5dcfa6",
+    "productId": "chatgpt-pro-20x",
+    "shopId": "burstpro",
+    "title": "ChatGPT Pro 20x 即買即用 / GPT Pro 20x速刷號",
+    "price": 380,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "manual",
+    "minQuantity": 1,
+    "url": "https://burstpro-ai.online/products/gptpro20x",
+    "tags": [
+      "ChatGPT",
+      "人工处理"
+    ],
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-burstpro-0d8b14ac",
+    "productId": "chatgpt-pro-5x",
+    "shopId": "burstpro",
+    "title": "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值 / 正价PRO5X",
+    "price": 660,
+    "currency": "CNY",
+    "stock": 75,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://burstpro-ai.online/products/ChatGPT-TopUp",
+    "tags": [
+      "ChatGPT",
+      "人工处理"
+    ],
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-burstpro-c5306806",
+    "productId": "chatgpt-pro-20x",
+    "shopId": "burstpro",
+    "title": "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值 / 正价PRO20X",
+    "price": 1300,
+    "currency": "CNY",
+    "stock": 88,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://burstpro-ai.online/products/ChatGPT-TopUp",
+    "tags": [
+      "ChatGPT",
+      "人工处理"
+    ],
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-burstpro-f0b5198c",
+    "productId": "chatgpt-pro-50x",
+    "shopId": "burstpro",
+    "title": "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值 / 正价PRO50X",
+    "price": 3100,
+    "currency": "CNY",
+    "stock": 916,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://burstpro-ai.online/products/ChatGPT-TopUp",
+    "tags": [
+      "ChatGPT",
+      "人工处理"
+    ],
+    "updatedAt": "2026-12-29T11:50:14.453Z",
+    "firstSeenAt": "2026-12-29T11:50:26.738Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-ccdawang-16623f21",
+    "productId": "chatgpt-pro-5x",
+    "shopId": "ccdawang",
+    "title": "gpt 5x非黑冲cdk秒冲(智利区)",
+    "price": 625,
+    "currency": "CNY",
+    "stock": 79,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://ccdawang.win/products/gptx5",
+    "tags": [
+      "gpt",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:16.993Z",
+    "firstSeenAt": "2026-12-29T11:50:27.777Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-ccdawang-17d47993",
+    "productId": "chatgpt-pro-20x",
+    "shopId": "ccdawang",
+    "title": "gpt 20x非黑冲cdk秒冲(菲律宾区)",
+    "price": 1020,
+    "currency": "CNY",
+    "stock": 92,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://ccdawang.win/products/gpt%2020x",
+    "tags": [
+      "gpt",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:16.993Z",
+    "firstSeenAt": "2026-12-29T11:50:27.777Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-morimm-c93bb21a",
+    "productId": "chatgpt-pro-5x",
+    "shopId": "morimm",
+    "title": "ChatGPT Pro5X (100刀) 卡付代充 同步官方售后 / 智利区",
+    "price": 620,
+    "currency": "CNY",
+    "stock": 5,
+    "stockStatus": "low_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://morimm.com/products/gpt_pro100",
+    "tags": [
+      "GPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-morimm-0dded069",
+    "productId": "chatgpt-pro-5x",
+    "shopId": "morimm",
+    "title": "ChatGPT Pro5X (100刀) 卡付代充 同步官方售后 / 菲区",
+    "price": 650,
+    "currency": "CNY",
+    "stock": 7,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://morimm.com/products/gpt_pro100",
+    "tags": [
+      "GPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-morimm-2d4c19ed",
+    "productId": "chatgpt-pro-20x",
+    "shopId": "morimm",
+    "title": "ChatGpt Pro 20x (200刀)菲区官方代充 同步官方售后",
+    "price": 1020,
+    "currency": "CNY",
+    "stock": 4,
+    "stockStatus": "low_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://morimm.com/products/gptPro200",
+    "tags": [
+      "GPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-morimm-c8d73a7f",
+    "productId": "gemini-ultra-5x",
+    "shopId": "morimm",
+    "title": "Gemini Ultra 5x 正规卡付代充",
+    "price": 640,
+    "currency": "CNY",
+    "stock": 2,
+    "stockStatus": "low_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://morimm.com/products/gemini_ultra5x",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-morimm-3fbd55d5",
+    "productId": "gemini-ultra-20x",
+    "shopId": "morimm",
+    "title": "iOS Gemini Ultra 20x 月卡iOS官方代充 质保订阅",
+    "price": 1280,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "out_of_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://morimm.com/products/Gemini_ultra20x",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T11:50:17.870Z",
+    "firstSeenAt": "2026-12-29T11:50:28.836Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-catcard-23a8e996",
+    "productId": "grok-plus",
+    "shopId": "catcard",
+    "title": "卡充 美区 Grok Plus CDK · 1 个月",
+    "price": 51,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://catcard.uk/products/123/",
+    "tags": [
+      "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
+    ],
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-catcard-0e79b24c",
+    "productId": "grok-premium",
     "shopId": "catcard",
     "title": "卡充 美区 Grok Premium CDK · 1 个月",
     "price": 200,
@@ -7848,13 +7647,108 @@
     "tags": [
       "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
     ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   },
   {
-    "id": "offer-catcard-e434f28f",
-    "productId": "x-grok-premium-cdk-1-2",
+    "id": "offer-catcard-253cc62c",
+    "productId": "grok-super",
+    "shopId": "catcard",
+    "title": "卡充 美区 Grok Super CDK · 1 个月",
+    "price": 660,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://catcard.uk/products/125/",
+    "tags": [
+      "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
+    ],
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-catcard-9c3b7918",
+    "productId": "grok-plus",
+    "shopId": "catcard",
+    "title": "卡充 美区 Grok Plus CDK · 1 年",
+    "price": 555,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://catcard.uk/products/126/",
+    "tags": [
+      "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
+    ],
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-catcard-678b1c5b",
+    "productId": "claude-ultra",
+    "shopId": "catcard",
+    "title": "Claude 一个月Claude Ultra充值",
+    "price": 1850,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "out_of_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://catcard.uk/products/92/",
+    "tags": [
+      "暂停供应"
+    ],
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-catcard-8eec287e",
+    "productId": "grok-ultra",
+    "shopId": "catcard",
+    "title": "卡充 美区 Grok Ultra CDK · 1 个月",
+    "price": 1288,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://catcard.uk/products/127/",
+    "tags": [
+      "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
+    ],
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-catcard-dd494a79",
+    "productId": "gemini-plus",
+    "shopId": "catcard",
+    "title": "Gemini Plus 正价代充一个月(质保订阅)",
+    "price": 35,
+    "currency": "CNY",
+    "stock": 148,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://catcard.uk/products/116/",
+    "tags": [
+      "质保订阅，订阅期间如有异常，请凭订单号联系客服处理。"
+    ],
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-catcard-ab1b030e",
+    "productId": "grok-premium",
     "shopId": "catcard",
     "title": "卡充 美区 Grok Premium CDK · 1 年",
     "price": 2080,
@@ -7867,8 +7761,114 @@
     "tags": [
       "订阅提前失效的质保期为 30 天，账号封禁不在保障范围内。请凭订单号联系猫咔客服。"
     ],
-    "updatedAt": "2026-12-29T11:08:41.618Z",
-    "firstSeenAt": "2026-12-29T11:08:52.334Z",
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-catcard-9684cc23",
+    "productId": "chatgpt-codex-credits",
+    "shopId": "catcard",
+    "title": "Codex 点数充值 / 250 点",
+    "price": 73,
+    "currency": "CNY",
+    "stock": 3,
+    "stockStatus": "low_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://catcard.uk/products/117/",
+    "tags": [],
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-catcard-96b857c1",
+    "productId": "chatgpt-codex-credits",
+    "shopId": "catcard",
+    "title": "Codex 点数充值 / 500 点",
+    "price": 142,
+    "currency": "CNY",
+    "stock": 3,
+    "stockStatus": "low_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://catcard.uk/products/118/",
+    "tags": [],
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-catcard-67108193",
+    "productId": "chatgpt-codex-credits",
+    "shopId": "catcard",
+    "title": "Codex 点数充值 / 2500 点",
+    "price": 275,
+    "currency": "CNY",
+    "stock": 2,
+    "stockStatus": "low_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://catcard.uk/products/119/",
+    "tags": [],
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-catcard-6db580f1",
+    "productId": "chatgpt-codex-credits",
+    "shopId": "catcard",
+    "title": "Codex 点数充值 / 5000 点",
+    "price": 680,
+    "currency": "CNY",
+    "stock": 2,
+    "stockStatus": "low_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://catcard.uk/products/120/",
+    "tags": [],
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-catcard-b2499668",
+    "productId": "gemini-ultra-5x",
+    "shopId": "catcard",
+    "title": "Gemini Ultra 5x 正价代充一个月(质保订阅)",
+    "price": 680,
+    "currency": "CNY",
+    "stock": 43,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://catcard.uk/products/111/",
+    "tags": [
+      "质保订阅，订阅期间如有异常，请凭订单号联系客服处理。"
+    ],
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-catcard-1d8658e2",
+    "productId": "gemini-ultra-20x",
+    "shopId": "catcard",
+    "title": "Gemini Ultra 20x 正价代充一个月(质保订阅)",
+    "price": 1350,
+    "currency": "CNY",
+    "stock": 11,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://catcard.uk/products/112/",
+    "tags": [
+      "质保订阅，订阅期间如有异常，请凭订单号联系客服处理。"
+    ],
+    "updatedAt": "2026-12-29T11:50:19.857Z",
+    "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
   }
 ]

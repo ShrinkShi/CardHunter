@@ -119,6 +119,24 @@ const PRODUCT_RULES: Array<{ id: string; test: RegExp }> = [
   { id: "gemini-api-key", test: /gemini.{0,10}(api|key)|google.{0,10}api\s*key/i },
   { id: "openai-api-key", test: /(openai|chatgpt|gpt).{0,12}(api\s*key|apikey|api\b|key\b)/i },
   { id: "api-relay-credit", test: /中转|relay/i },
+  // ChatGPT Codex 额度 / 点数（不匹配 "Codex 接码" / "codex-api" 这类服务）
+  {
+    id: "chatgpt-codex-credits",
+    test: /chatgpt\s*codex|codex.{0,8}(额度|点数|點數|credit)|(额度|点数|點數).{0,8}codex/i,
+  },
+  // 多倍档位（50X / 20X / 5X）要排在基础档位之前；用后行断言避免把 "BusinessTeam Pro5x" 归到 ChatGPT Pro
+  {
+    id: "chatgpt-pro-50x",
+    test: /(?<!team\s)(?<!business\s)(?:(?:chatgpt|gpt)\s*(?:pro\s*)?|pro\s*)50\s*x/i,
+  },
+  {
+    id: "chatgpt-pro-20x",
+    test: /(?<!team\s)(?<!business\s)(?:(?:chatgpt|gpt)\s*(?:pro\s*)?|pro\s*)20\s*x/i,
+  },
+  {
+    id: "chatgpt-pro-5x",
+    test: /(?<!team\s)(?<!business\s)(?:(?:chatgpt|gpt)\s*(?:pro\s*)?|pro\s*)5\s*x/i,
+  },
   { id: "chatgpt-team", test: /chatgpt\s*team|gpt\s*team|chatgpt\s*团队|team\s*席位/i },
   { id: "chatgpt-pro", test: /chatgpt\s*pro|gpt\s*pro/i },
   { id: "chatgpt-go", test: /chatgpt\s*go|gpt\s*go/i },
@@ -126,13 +144,22 @@ const PRODUCT_RULES: Array<{ id: string; test: RegExp }> = [
     id: "chatgpt-plus",
     test: /chatgpt\s*plus|gpt\s*plus|gpt\s*4o?\s*plus|chatgpt\s*(会员|订阅)|plus\s*会员/i,
   },
+  { id: "claude-ultra", test: /claude\s*ultra/i },
   { id: "claude-max", test: /claude\s*max/i },
   { id: "claude-pro", test: /claude\s*pro/i },
+  // Gemini 各档位（多倍档位与 Plus 排在通用规则之前）
+  { id: "gemini-ultra-20x", test: /gemini\s*(?:ultra\s*)?20\s*x|gemini\s*20\s*x\s*ultra/i },
+  { id: "gemini-ultra-5x", test: /gemini\s*(?:ultra\s*)?5\s*x|gemini\s*5\s*x\s*ultra/i },
+  { id: "gemini-plus", test: /gemini\s*plus/i },
   {
     id: "gemini-advanced",
     test: /gemini\s*(advanced|pro|ultra)|google\s*ai\s*pro|gemini\s*(会员|订阅)/i,
   },
   { id: "grok-supergrok", test: /supergrok|grok\s*pro(?![a-z])/i },
+  { id: "grok-plus", test: /grok\s*plus/i },
+  { id: "grok-super", test: /grok\s*super(?!grok)/i },
+  { id: "grok-ultra", test: /grok\s*ultra/i },
+  { id: "grok-premium", test: /grok\s*premium/i },
   { id: "cursor-pro", test: /cursor/i },
   { id: "perplexity-pro", test: /perplexity/i },
   { id: "github-copilot-pro", test: /copilot/i },

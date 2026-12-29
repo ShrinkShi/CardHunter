@@ -69,6 +69,74 @@
           "delivery": "auto"
         }
       ]
+    },
+    {
+      "at": "2026-12-29T11:50:22.484Z",
+      "offers": [
+        {
+          "productId": "chatgpt-plus",
+          "title": "GPT PLUS 一个月",
+          "price": 125,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "GPT PLUS 一个月 成品号",
+          "price": 90,
+          "stockStatus": "in_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "chatgpt-pro-20x",
+          "title": "GPT 20x pro",
+          "price": 1080,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-pro-50x",
+          "title": "GPT 50x",
+          "price": 3150,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-pro-5x",
+          "title": "GPT 5x pro",
+          "price": 650,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini pro 1个月会员充值",
+          "price": 138,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "gemini-ultra-20x",
+          "title": "gemini 20x ultra",
+          "price": 1250,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gemini-ultra-5x",
+          "title": "gemini 5x ultra",
+          "price": 750,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-f296b818",
+          "title": "币安买u教程",
+          "price": 99999,
+          "stockStatus": "in_stock",
+          "delivery": "manual"
+        }
+      ]
     }
   ]
 }

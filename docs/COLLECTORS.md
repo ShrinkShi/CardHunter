@@ -151,11 +151,34 @@ npm run data:validate && npm test
 
 1. **规格能唯一确定标准商品 → 直接采用**（如 `正价PLUS` → `chatgpt-plus`；`菲区` 这类非档位规格可回退标题）；
 2. **规格暗示其它档位时不回退标题**：规格含 `PRO / MAX / ULTRA / TEAM / BUSINESS / ENTERPRISE / 5X / 20X / 50X / 新帐号` 等档位词但未命中标准商品时，不再用商品标题回退匹配 —— 否则 `PRO 5X` 的 SKU 会被误归到 `chatgpt-plus`，把「有货最低价」拉低到错误的价格；
-3. **多倍档位（5X / 20X / 50X…）不归入基础档位**：标题或规格里出现 `5X`、`20X`、`50X` 这类倍率时（如 `Gemini Ultra 5x`、`ChatGPT Pro 20x`、`正价PRO5X`），一律生成自定义商品；标题含多倍档位、但规格明确提到基础档位词（如 `正价PLUS`）时，仍归入 `chatgpt-plus`；
+3. **多倍档位（5X / 20X / 50X…）优先匹配专属标准商品**：如 `ChatGPT Pro 20X`、`Gemini Ultra 5x`、`Gemini Ultra 20x`、`ChatGPT Pro 5X/50X`（规则在基础档位之前，名称含倍率）；没有专属标准商品时，不归入基础档位商品，而是生成自定义商品；标题含多倍档位、但规格明确提到基础档位词（如 `正价PLUS`）时，仍归入 `chatgpt-plus`；
 4. **歧义标题只信规格**：商品标题同时命中多个标准商品时，只在规格能唯一确定时归类；
 5. 其余情况生成自定义商品；档位型商品名用「标题 / 规格」（过长时压缩标题主体，保留规格后缀）。
 
-示例：`GPT 5x pro`、`Grok Ultra CDK`、`Gemini Ultra 5x`、`ChatGPT Codex 额度点 CDK` 等都会成为独立的自定义商品，而不是被塞进 `chatgpt-pro` / `grok-supergrok` / `gemini-advanced`。
+### 档位标准商品（跨店聚合）
+
+以下 12 个档位商品已加入 `src/data/products.json` 并配有匹配规则，采集时自动归入、跨店聚合：
+
+| 标准商品 id | 名称 | 匹配示例 |
+| --- | --- | --- |
+| `grok-plus` | Grok Plus | Grok Plus CDK、美区 Grok plus 一年 |
+| `grok-super` | Grok Super | Grok Super CDK（`Grok SuperGrok` 仍归 `grok-supergrok`） |
+| `grok-ultra` | Grok Ultra | Grok Ultra CDK |
+| `grok-premium` | Grok Premium | Grok Premium CDK |
+| `chatgpt-pro-5x` | ChatGPT Pro 5X | GPT 5x pro、gpt 5x 非黑冲 cdk、正价PRO5X |
+| `chatgpt-pro-20x` | ChatGPT Pro 20X | GPT 20x pro、ChatGPT Pro 20x 即買即用、正价PRO20X |
+| `chatgpt-pro-50x` | ChatGPT Pro 50X | GPT 50x、正价PRO50X |
+| `chatgpt-codex-credits` | ChatGPT Codex 额度 | ChatGPT Codex 额度点 CDK、Codex额度、Codex 点数充值（不含 `Codex 接码`、`codex-api` 号池） |
+| `gemini-plus` | Gemini Plus | Gemini Plus 正价代充、gemini plus 月卡 |
+| `gemini-ultra-5x` | Gemini Ultra 5x | Gemini Ultra 5x 20TB、gemini 5x ultra |
+| `gemini-ultra-20x` | Gemini Ultra 20x | Gemini Ultra 20x 30TB、gemini 20x ultra |
+| `claude-ultra` | Claude Ultra | Claude 一个月 Claude Ultra 充值 |
+
+> 这 12 个商品直接写在 `src/data/products.json`（不在演示数据生成器里）；`scripts/seed-demo-data.mjs` 只负责恢复纯演示数据，重新运行它会覆盖这些标准商品与已采集的数据，请先提交或备份。
+>
+> 其余无法高置信度归类的标题（如 `Grok Super CDK` 以外的长尾、`接码服务`、`PayPal` 等）仍会成为自定义商品，可用 `npm run merge:product` 合并。
+
+示例：`Grok Plus/Super/Ultra`、`Gemini Ultra 5x/20x`、`ChatGPT Pro 5X/20X/50X`、`ChatGPT Codex 额度` 等会聚合到对应标准商品（例如「Grok Super」→ 1 个商品、3 家卡网报价）；`BusinessTeam Pro5x` 这类标题不会被误归到 `chatgpt-pro-5x`（规则对 `team`/`business` 前缀做了排除）。
 
 ### 标题标签处理（`cleanTitle`）
 

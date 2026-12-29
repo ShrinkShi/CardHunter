@@ -74,22 +74,102 @@ const BRAND_WORDS = new Set([
   "steam", "psn", "xbox", "nintendo", "google ai",
 ]);
 
-/** 规格是否提到了该标准商品的档位词（如 "正价PLUS" 提到 "plus"、"team 定制" 提到 "team"）。 */
-function specMentionsTierWord(spec: string, productId: string, ctx: DatasetContext): boolean {
-  let productName = "";
+/** 商品 id → 小写商品名（来自 ctx.existingProductNames 的反向索引）。 */
+function buildNameIndex(ctx: DatasetContext): Map<string, string> {
+  const index = new Map<string, string>();
   for (const [name, id] of ctx.existingProductNames) {
-    if (id === productId) {
-      productName = name;
-      break;
-    }
+    if (!index.has(id)) index.set(id, name);
   }
-  if (!productName) return false;
-  const words = productName
+  return index;
+}
+
+/** 标准商品名里的"档位词"（去掉品牌词与单字）：ChatGPT Plus → [plus]；ChatGPT Pro 5X → [pro, 5x]。 */
+function tierWordsOf(productName: string): string[] {
+  return productName
     .toLowerCase()
     .split(/[\s/]+/)
     .filter((word) => word.length >= 2 && !BRAND_WORDS.has(word));
+}
+
+/** 规格里出现了多少个该标准商品的档位词（用于在多档位标题 / 多倍档位候选中消歧）。 */
+function scoreTierWords(spec: string, productName: string): number {
   const lower = spec.toLowerCase();
-  return words.some((word) => lower.includes(word));
+  return tierWordsOf(productName).filter((word) => lower.includes(word)).length;
+}
+
+function pickByTierWords(candidates: string[], spec: string, names: Map<string, string>): string | null {
+  if (!spec) return null;
+  let best: string | null = null;
+  let bestScore = 0;
+  let tie = false;
+  for (const id of candidates) {
+    const score = scoreTierWords(spec, names.get(id) ?? "");
+    if (score > bestScore) {
+      bestScore = score;
+      best = id;
+      tie = false;
+    } else if (score === bestScore && score > 0) {
+      tie = true;
+    }
+  }
+  return bestScore > 0 && !tie ? best : null;
+}
+
+/**
+ * 自动把（标题 + 规格）解析为标准商品 id；无法高置信度判断时返回 null（由调用方生成自定义商品）。
+ * 证据优先级：规格唯一命中 > 专属多倍档位标准商品 > 标题唯一命中 > 规格档位词消歧。
+ */
+export function resolveStandardProduct(
+  rawTitle: string,
+  spec: string,
+  ctx: DatasetContext,
+  names: Map<string, string>,
+): string | null {
+  const exists = (id: string) => ctx.existingProductIds.has(id);
+  const titleMatches = matchAllStandardProducts(rawTitle).filter(exists);
+  const nameOf = (id: string) => names.get(id) ?? "";
+
+  // 1) 规格能唯一确定标准商品 → 直接采用（规格是最具体的证据）
+  if (spec) {
+    const specMatches = matchAllStandardProducts(spec).filter(exists);
+    if (specMatches.length === 1) return specMatches[0];
+  }
+
+  const titleHasMultiplier = hasTierMultiplier(rawTitle);
+
+  // 2) 标题含多倍档位（5X / 20X / 50X…）
+  if (titleHasMultiplier) {
+    const multMatches = titleMatches.filter((id) => hasTierMultiplier(nameOf(id)));
+    if (multMatches.length === 1) return multMatches[0];
+    if (multMatches.length > 1) {
+      const picked = pickByTierWords(multMatches, spec, names);
+      if (picked) return picked;
+    }
+    // 没有专属多倍档位商品（或无法消歧）：用规格里的档位词在全部标题命中里消歧
+    if (spec) {
+      const picked = pickByTierWords(titleMatches, spec, names);
+      if (picked) return picked;
+      if (specImpliesDifferentTier(spec)) return null;
+    }
+    if (titleMatches.length === 1 && spec && scoreTierWords(spec, nameOf(titleMatches[0])) > 0) {
+      return titleMatches[0];
+    }
+    return null;
+  }
+
+  // 3) 标题不含多倍档位，但规格暗示另一个档位（PRO / MAX / TEAM / 新帐号…）：规格没提到该商品档位词时不采用
+  if (titleMatches.length === 1) {
+    const id = titleMatches[0];
+    if (spec && specImpliesDifferentTier(spec) && scoreTierWords(spec, nameOf(id)) === 0) return null;
+    return id;
+  }
+
+  // 4) 标题命中多个标准商品（多档位标题）：用规格里的档位词消歧
+  if (titleMatches.length > 1 && spec) {
+    const picked = pickByTierWords(titleMatches, spec, names);
+    if (picked) return picked;
+  }
+  return null;
 }
 
 /**
@@ -117,27 +197,14 @@ export function resolveProductForOffer(params: {
     if (mapped && ctx.existingProductIds.has(mapped)) return mapped;
   }
 
-  // 1) 规格能唯一确定标准商品 → 直接采用（规格是最具体的证据）
-  if (spec) {
-    const specMatches = matchAllStandardProducts(spec).filter((id) => ctx.existingProductIds.has(id));
-    if (specMatches.length === 1) return specMatches[0];
-  }
+  // 1) 标准商品解析（规格优先、多倍档位、档位词消歧；规则见 resolveStandardProduct）
+  const names = buildNameIndex(ctx);
+  const standardId = resolveStandardProduct(rawTitle, spec, ctx, names);
+  if (standardId) return standardId;
 
-  // 2) 标题匹配：多倍档位（5X / 20X / 50X…）不归入基础档位的标准商品（如 "Gemini Ultra 5x"、"ChatGPT Pro 20x"）
-  const multiplierTier = hasTierMultiplier(rawTitle) || hasTierMultiplier(spec);
-  const titleMatches = matchAllStandardProducts(rawTitle).filter((id) => ctx.existingProductIds.has(id));
-  if (spec) {
-    // 规格暗示另一个档位（PRO / MAX / TEAM / 5X / 新帐号…）时，不回退到标题匹配
-    if (!specImpliesDifferentTier(spec) && titleMatches.length === 1) {
-      // 标题本身是多倍档位时，只有当规格明确提到该标准商品的档位词（如 "正价PLUS"）才归入
-      if (!multiplierTier || specMentionsTierWord(spec, titleMatches[0], ctx)) return titleMatches[0];
-    }
-  } else if (!multiplierTier && titleMatches.length === 1) {
-    return titleMatches[0];
-  }
-
-  // 3) 未匹配：生成 / 复用自定义商品（档位型商品用「标题 / 规格」作名称）
-  const useFullTitle = multiplierTier || Boolean(spec && specImpliesDifferentTier(spec));
+  // 2) 未匹配：生成 / 复用自定义商品（档位型商品用「标题 / 规格」作名称）
+  const useFullTitle =
+    hasTierMultiplier(rawTitle) || hasTierMultiplier(spec) || Boolean(spec && specImpliesDifferentTier(spec));
   const baseTitle =
     (useFullTitle ? composeTierTitle(rawTitle, spec) : cleanTitle(rawTitle)) || cleanTitle(rawFullTitle) || rawFullTitle;
   const key = baseTitle.toLowerCase();

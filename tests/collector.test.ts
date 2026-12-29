@@ -49,6 +49,19 @@ const STANDARD_PRODUCTS: Record<string, { name: string; category: string }> = {
   "baidu-netdisk-svip": { name: "百度网盘 SVIP", category: "cloud" },
   "api-relay-credit": { name: "AI API 中转额度", category: "ai-api" },
   "gemini-advanced": { name: "Google AI Pro", category: "ai-subscription" },
+  "grok-supergrok": { name: "Grok SuperGrok", category: "ai-subscription" },
+  "grok-plus": { name: "Grok Plus", category: "ai-subscription" },
+  "grok-super": { name: "Grok Super", category: "ai-subscription" },
+  "grok-ultra": { name: "Grok Ultra", category: "ai-subscription" },
+  "grok-premium": { name: "Grok Premium", category: "ai-subscription" },
+  "chatgpt-pro-5x": { name: "ChatGPT Pro 5X", category: "ai-subscription" },
+  "chatgpt-pro-20x": { name: "ChatGPT Pro 20X", category: "ai-subscription" },
+  "chatgpt-pro-50x": { name: "ChatGPT Pro 50X", category: "ai-subscription" },
+  "chatgpt-codex-credits": { name: "ChatGPT Codex 额度", category: "ai-api" },
+  "gemini-plus": { name: "Gemini Plus", category: "ai-subscription" },
+  "gemini-ultra-5x": { name: "Gemini Ultra 5x", category: "ai-subscription" },
+  "gemini-ultra-20x": { name: "Gemini Ultra 20x", category: "ai-subscription" },
+  "claude-ultra": { name: "Claude Ultra", category: "ai-subscription" },
 };
 
 function makeCtx(): DatasetContext {
@@ -130,7 +143,12 @@ test("matchStandardProduct：高置信度匹配标准商品，无法判断时返
 
 test("多档位 SKU：规格暗示其它档位时不再回退到标题匹配", () => {
   const title = "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值";
-  assert.deepEqual(matchAllStandardProducts(title), ["chatgpt-plus"]);
+  assert.deepEqual(matchAllStandardProducts(title), [
+    "chatgpt-pro-50x",
+    "chatgpt-pro-20x",
+    "chatgpt-pro-5x",
+    "chatgpt-plus",
+  ]);
   assert.equal(specImpliesDifferentTier("正价PRO5X"), true);
   assert.equal(specImpliesDifferentTier("新帳號(沒有帳號的可以搭配CDK一起拍)"), true);
   assert.equal(specImpliesDifferentTier("菲区"), false);
@@ -166,12 +184,54 @@ test("mapDujiaoProducts：多档位商品按 SKU 拆到不同商品，Plus 不�
   const plus = offers.find((offer) => offer.productId === "chatgpt-plus");
   assert.ok(plus, "正价PLUS 规格应归入 chatgpt-plus");
   assert.equal(plus!.price, 135);
-  const others = offers.filter((offer) => offer.productId !== "chatgpt-plus");
-  assert.equal(others.length, 2);
-  assert.notEqual(others[0]!.productId, others[1]!.productId, "不同档位规格应生成不同的自定义商品");
-  assert.equal(products.length, 2);
-  assert.ok(products.every((product) => product.id.startsWith("x-")));
-  assert.ok(products.some((product) => product.name.includes("PRO5X")), "档位型规格的自定义商品名应包含规格");
+  const pro5x = offers.find((offer) => offer.productId === "chatgpt-pro-5x");
+  assert.ok(pro5x, "正价PRO5X 规格应归入 chatgpt-pro-5x");
+  assert.equal(pro5x!.price, 660);
+  const others = offers.filter((offer) => offer.productId !== "chatgpt-plus" && offer.productId !== "chatgpt-pro-5x");
+  assert.equal(others.length, 1, "新帳號 SKU 应成为自定义商品");
+  assert.ok(others[0]!.productId.startsWith("x-"));
+  assert.equal(products.length, 1);
+  assert.ok(products[0]!.name.includes("新帳號"), "档位型规格的自定义商品名应包含规格");
+});
+
+test("档位标准商品：Grok / GPT Pro 5X-20X-50X / Codex 额度 / Gemini Ultra / Claude Ultra 聚合到标准商品", () => {
+  const ctx = makeCtx();
+  const cases: Array<[string, string]> = [
+    ["Grok Plus CDK", "grok-plus"],
+    ["美区 Grok Super CDK", "grok-super"],
+    ["Grok SuperGrok 月卡 成品号", "grok-supergrok"],
+    ["Grok Ultra CDK", "grok-ultra"],
+    ["Grok Premium CDK", "grok-premium"],
+    ["GPT 5x pro", "chatgpt-pro-5x"],
+    ["gpt 5x非黑冲cdk秒冲(智利区)", "chatgpt-pro-5x"],
+    ["GPT 20x pro", "chatgpt-pro-20x"],
+    ["ChatGPT Pro 20x 即買即用", "chatgpt-pro-20x"],
+    ["GPT 50x", "chatgpt-pro-50x"],
+    ["ChatGPT Codex 额度点 CDK", "chatgpt-codex-credits"],
+    ["Codex 点数充值", "chatgpt-codex-credits"],
+    ["Codex额度", "chatgpt-codex-credits"],
+    ["Gemini Ultra 5x 20TB 一个月(质保订阅)", "gemini-ultra-5x"],
+    ["Gemini Ultra 20x 30TB 一个月(质保订阅)", "gemini-ultra-20x"],
+    ["Gemini Plus 正价代充一个月(质保订阅)", "gemini-plus"],
+    ["Gemini Pro 正价代充一个月(质保订阅)", "gemini-advanced"],
+    ["Claude 一个月Claude Ultra充值", "claude-ultra"],
+  ];
+  for (const [title, expected] of cases) {
+    const { offers } = mapDujiaoProducts(
+      [{ slug: "t", title: { "zh-CN": title }, price_amount: "99", stock_status: "in_stock", auto_stock_available: 1, fulfillment_type: "auto" }],
+      { shopId: "shop-x", shopName: "测试卡网", baseUrl: "https://shop-x.com", nowIso: NOW, ctx },
+    );
+    assert.equal(offers[0]!.productId, expected, `标题「${title}」应归入 ${expected}`);
+  }
+
+  // 不误归：Codex 接码服务不是额度；BusinessTeam Pro5x 不是 ChatGPT Pro 5X
+  for (const title of ["短效接码 OpenAI Codex 接码", "BusinessTeam Pro5x支持CpaMC、Sub2api-Json", "codex-api 1刀/10刀/100刀不限时 PRO号池 非team free"]) {
+    const { offers } = mapDujiaoProducts(
+      [{ slug: "t", title: { "zh-CN": title }, price_amount: "9", stock_status: "in_stock", auto_stock_available: 1, fulfillment_type: "auto" }],
+      { shopId: "shop-x", shopName: "测试卡网", baseUrl: "https://shop-x.com", nowIso: NOW, ctx },
+    );
+    assert.ok(offers[0]!.productId.startsWith("x-"), `「${title}」应保持自定义商品，实际 ${offers[0]!.productId}`);
+  }
 });
 
 test("多倍档位（5X / 20X…）不归入基础档位标准商品", () => {
@@ -195,11 +255,11 @@ test("多倍档位（5X / 20X…）不归入基础档位标准商品", () => {
     ctx,
   });
   const bySlug = new Map(payload.map((product, index) => [String(product.slug), offers[index]]));
-  assert.equal(bySlug.get("pro20x")!.productId.startsWith("x-"), true, "ChatGPT Pro 20x 应为自定义商品");
+  assert.equal(bySlug.get("pro20x")!.productId, "chatgpt-pro-20x", "ChatGPT Pro 20x 应归入专属多倍档位商品，而不是 chatgpt-pro");
   assert.equal(bySlug.get("pro100")!.productId, "chatgpt-pro", "ChatGPT Pro 100美金 应归入 chatgpt-pro");
-  assert.equal(bySlug.get("gemini-ultra-5x")!.productId.startsWith("x-"), true, "Gemini Ultra 5x 应为自定义商品");
+  assert.equal(bySlug.get("gemini-ultra-5x")!.productId, "gemini-ultra-5x", "Gemini Ultra 5x 应归入专属多倍档位商品，而不是 gemini-advanced");
   assert.equal(bySlug.get("gemini-pro")!.productId, "gemini-advanced", "Gemini Pro 应归入 gemini-advanced");
-  assert.ok(products.some((product) => product.name.includes("Gemini Ultra 5x")));
+  assert.equal(products.length, 0, "四个标题都能归入标准商品，不应生成自定义商品");
 });
 
 test("mapPublicApiProducts：普通商品、规格组拆分、暂停/隐藏/免费商品处理", () => {
