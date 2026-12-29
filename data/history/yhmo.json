@@ -1,0 +1,46 @@
+{
+  "shopId": "yhmo",
+  "shopName": "yh-mo 店铺",
+  "snapshots": [
+    {
+      "at": "2026-12-29T12:55:24.646Z",
+      "offers": [
+        {
+          "productId": "gemini-advanced",
+          "title": "渠道五 Gemini pro 小米真机协议3个月成品号(随机地区,22-26年账号)",
+          "price": 16.5,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-1c9edf2a",
+          "title": "反重力普号邮箱,没订阅,只过了反重力",
+          "price": 23,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-3-cdkey-1-1",
+          "title": "小米真机协议3个月 cdkey (1次)包含绑卡1次",
+          "price": 10,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-3-pro-json",
+          "title": "反重力小米真机协议3个月 pro成品号(JSON文件,带账号信息。随机地区,包首登)",
+          "price": 20,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-cdkey-1-json",
+          "title": "反重力自助验证 cdkey (1次)可下载JSON凭证",
+          "price": 18,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        }
+      ]
+    }
+  ]
+}

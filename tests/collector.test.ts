@@ -226,8 +226,16 @@ test("档位标准商品：Grok / GPT Pro 5X-20X-50X / Codex 额度 / Gemini Ult
     assert.equal(offers[0]!.productId, expected, `标题「${title}」应归入 ${expected}`);
   }
 
-  // 不误归：Codex 接码服务不是额度；BusinessTeam Pro5x 不是 ChatGPT Pro 5X
-  for (const title of ["短效接码 OpenAI Codex 接码", "BusinessTeam Pro5x支持CpaMC、Sub2api-Json", "codex-api 1刀/10刀/100刀不限时 PRO号池 非team free"]) {
+  // 不误归：Codex 接码服务不是额度；BusinessTeam Pro5x 不是 ChatGPT Pro 5X；号池 / Free 普号 / Codex 授权不是订阅
+  for (const title of [
+    "短效接码 OpenAI Codex 接码",
+    "BusinessTeam Pro5x支持CpaMC、Sub2api-Json",
+    "codex-api 1刀/10刀/100刀不限时 PRO号池 非team free",
+    "国内直连号池站 ChatGPT Plus 月会员($5/天·月享$150·在期赠Grok)兑换码",
+    "ChatGPT Plus 一次性额度加量包($10总流量·用完即止·7天有效)兑换码",
+    "Chatgpt Free 普号(hotmail 含快捷取件)",
+    "free Codex 授權 RT & Json / outlook信箱 代RT Json 正常",
+  ]) {
     const { offers } = mapDujiaoProducts(
       [{ slug: "t", title: { "zh-CN": title }, price_amount: "9", stock_status: "in_stock", auto_stock_available: 1, fulfillment_type: "auto" }],
       { shopId: "shop-x", shopName: "测试卡网", baseUrl: "https://shop-x.com", nowIso: NOW, ctx },
@@ -406,6 +414,7 @@ test("人工合并映射（productOverrides）：byTitle / byCustomId 优先于�
 test("Kami 库存解析：数字 / 文字 / 隐藏数量 / 下架", () => {
   assert.equal(parseKamiStock(41, 0), 41);
   assert.equal(parseKamiStock("充足", 0), null);
+  assert.equal(parseKamiStock("已售罄", 0), 0);
   assert.equal(parseKamiStock("12", 0), 12);
   assert.equal(parseKamiStock(41, 1), null);
   assert.equal(parseKamiStock(null, 0), null);

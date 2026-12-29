@@ -27,143 +27,9 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T12:09:08.516Z"
+    "lastCheckedAt": "2026-12-29T12:54:39.792Z"
   },
-  "products": [
-    {
-      "id": "x-gpt-team-5x-1-1",
-      "name": "GPT Team 5X母号代充(1个高级+1个标准席位)",
-      "category": "ai-subscription",
-      "aliases": [
-        "GPT Team 5X母号代充(1个高级+1个标准席位)"
-      ],
-      "description": "ChatGPT · 自动采集自 Aisou 智充",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-claude-kyc-4",
-      "name": "Claude KYC 韩国认证",
-      "category": "ai-subscription",
-      "aliases": [
-        "Claude KYC 韩国认证"
-      ],
-      "description": "Claude · 自动采集自 Aisou 智充",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-claude-max-5x",
-      "name": "Claude Max 5X 充值月卡 (美区卡付)",
-      "category": "ai-subscription",
-      "aliases": [
-        "Claude Max 5X 充值月卡 (美区卡付)"
-      ],
-      "description": "Claude · 自动采集自 Aisou 智充",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-claude-max-20x",
-      "name": "Claude Max 20X 充值月卡 (美区卡付)",
-      "category": "ai-subscription",
-      "aliases": [
-        "Claude Max 20X 充值月卡 (美区卡付)"
-      ],
-      "description": "Claude · 自动采集自 Aisou 智充",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-muse-10-token",
-      "name": "Muse 10亿 Token助力自助卡密",
-      "category": "ai-api",
-      "aliases": [
-        "Muse 10亿 Token助力自助卡密"
-      ],
-      "description": "Muse · 自动采集自 Aisou 智充",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-muse-50-token",
-      "name": "Muse 50亿 Token助力自助卡密",
-      "category": "ai-api",
-      "aliases": [
-        "Muse 50亿 Token助力自助卡密"
-      ],
-      "description": "Muse · 自动采集自 Aisou 智充",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-muse-100-token",
-      "name": "Muse 100亿 Token助力自助卡密",
-      "category": "ai-api",
-      "aliases": [
-        "Muse 100亿 Token助力自助卡密"
-      ],
-      "description": "Muse · 自动采集自 Aisou 智充",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-muse-300-token",
-      "name": "Muse 300亿 Token助力自助卡密",
-      "category": "ai-api",
-      "aliases": [
-        "Muse 300亿 Token助力自助卡密"
-      ],
-      "description": "Muse · 自动采集自 Aisou 智充",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-x-twitter-premium",
-      "name": "X-Twitter Premium 自助充值年卡( 旧版 )",
-      "category": "other",
-      "aliases": [
-        "X-Twitter Premium 自助充值年卡( 旧版 )",
-        "X-Twitter Premium  自助充值年卡（ 旧版 ）"
-      ],
-      "description": "Grok·X·Cursor 三合一订阅 · 自动采集自 Aisou 智充",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-f51bc03a",
-      "name": "币安使用教程",
-      "category": "other",
-      "aliases": [
-        "币安使用教程"
-      ],
-      "description": "币安使用教程 · 自动采集自 Aisou 智充",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-5f8634aa",
-      "name": "欧易使用教程",
-      "category": "other",
-      "aliases": [
-        "欧易使用教程"
-      ],
-      "description": "欧意使用教程 · 自动采集自 Aisou 智充",
-      "tags": [
-        "自动采集"
-      ]
-    }
-  ],
+  "products": [],
   "offers": [
     {
       "id": "offer-aisou-137689bd",
@@ -178,7 +44,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-3f43dd2c",
@@ -193,7 +59,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-23935e0b",
@@ -208,14 +74,14 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-3f023b07",
       "productId": "chatgpt-plus",
       "title": "ChatGPT Plus 菲区代充卡密",
       "price": 110,
-      "stock": 406,
+      "stock": 364,
       "stockStatus": "in_stock",
       "delivery": "cdkey",
       "url": "https://aisou.pro/item/49",
@@ -223,7 +89,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-e7400aa1",
@@ -238,7 +104,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-534b4e40",
@@ -253,7 +119,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-70588532",
@@ -268,7 +134,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-8904e27e",
@@ -283,7 +149,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-5f67afaa",
@@ -298,7 +164,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-7f8161de",
@@ -313,7 +179,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-606556b8",
@@ -328,14 +194,14 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-41aa32f8",
       "productId": "chatgpt-pro-5x",
       "title": "GPT PRO 5X 埃及区充值1个月",
       "price": 605,
-      "stock": 60,
+      "stock": 59,
       "stockStatus": "in_stock",
       "delivery": "recharge",
       "url": "https://aisou.pro/item/93",
@@ -343,7 +209,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-5ac0b76e",
@@ -358,7 +224,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-74216308",
@@ -373,22 +239,22 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-d5e008be",
       "productId": "chatgpt-pro-50x",
       "title": "GPT 50X PRO 充值卡密(iOS美区质保)",
       "price": 3080,
-      "stock": 1,
-      "stockStatus": "low_stock",
+      "stock": 0,
+      "stockStatus": "out_of_stock",
       "delivery": "cdkey",
       "url": "https://aisou.pro/item/94",
       "tags": [
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-3150d624",
@@ -403,7 +269,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-9321c71e",
@@ -418,7 +284,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-194f139c",
@@ -433,7 +299,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-12cd7689",
@@ -448,7 +314,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-01c95c59",
@@ -463,14 +329,14 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-ae971793",
       "productId": "gemini-ultra-20x",
       "title": "Gemini 20X Ultra 充值卡密(iOS土区质保)",
       "price": 1288,
-      "stock": 2,
+      "stock": 1,
       "stockStatus": "low_stock",
       "delivery": "cdkey",
       "url": "https://aisou.pro/item/106",
@@ -478,7 +344,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-e4266f94",
@@ -493,7 +359,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-21d638f3",
@@ -508,7 +374,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-6a3aa603",
@@ -523,7 +389,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-7f7b743d",
@@ -538,7 +404,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-b66e1ddd",
@@ -553,7 +419,7 @@
         "Claude",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-e40dcc28",
@@ -568,14 +434,14 @@
         "Claude",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-b2e77ae9",
       "productId": "x-claude-kyc-4",
       "title": "Claude KYC 韩国认证",
       "price": 80,
-      "stock": 4,
+      "stock": 3,
       "stockStatus": "low_stock",
       "delivery": "auto",
       "url": "https://aisou.pro/item/53",
@@ -583,7 +449,7 @@
         "Claude",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-aea97ffe",
@@ -598,7 +464,7 @@
         "Claude",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-41f62518",
@@ -613,7 +479,7 @@
         "Claude",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-0edd25b5",
@@ -628,7 +494,7 @@
         "Muse",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-f46a8abd",
@@ -643,7 +509,7 @@
         "Muse",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-79bb1935",
@@ -658,7 +524,7 @@
         "Muse",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-2baf0479",
@@ -673,7 +539,7 @@
         "Muse",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-73562ff9",
@@ -688,7 +554,7 @@
         "Grok·X·Cursor 三合一订阅",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-dd52580a",
@@ -703,14 +569,14 @@
         "Grok·X·Cursor 三合一订阅",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-bd82ed39",
       "productId": "cursor-pro",
       "title": "Grok·X·Cursor 三合一订阅 Plus 月卡",
       "price": 50,
-      "stock": 119,
+      "stock": 117,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://aisou.pro/item/14",
@@ -718,7 +584,7 @@
         "Grok·X·Cursor 三合一订阅",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-f1c7aa33",
@@ -733,7 +599,7 @@
         "Grok·X·Cursor 三合一订阅",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-cdf95cf4",
@@ -748,7 +614,7 @@
         "Grok·X·Cursor 三合一订阅",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-d94525a4",
@@ -763,14 +629,14 @@
         "Grok·X·Cursor 三合一订阅",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-07333b3d",
       "productId": "cursor-pro",
       "title": "Grok·X·Cursor 三合一订阅 Ultra 月卡",
       "price": 1288,
-      "stock": 19,
+      "stock": 18,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://aisou.pro/item/83",
@@ -778,7 +644,7 @@
         "Grok·X·Cursor 三合一订阅",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-f8d4d670",
@@ -792,7 +658,7 @@
       "tags": [
         "币安使用教程"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     },
     {
       "id": "offer-aisou-38c81d1d",
@@ -806,7 +672,7 @@
       "tags": [
         "欧意使用教程"
       ],
-      "updatedAt": "2026-12-29T12:09:08.516Z"
+      "updatedAt": "2026-12-29T12:54:39.792Z"
     }
   ],
   "full": true

@@ -49,6 +49,14 @@ src/data/{shops,products,offers,aliases,dataset-meta}.json → 页面与检索
 | `gptcz` | GPTCZ 卡网 | https://fk.gptcz.cc | 5 条报价，平台 `kami`；ChatGPT 卡密 |
 | `tehuio` | 特惠购 Tehuio | https://tehuio.com | 24 条报价，平台 `kami`；ChatGPT / Claude / Gemini / Grok 充值 |
 | `wiki123` | Wiki123 卡网 | https://wiki123.top | 2 条报价，平台 `kami` |
+| `yuebing` | 月饼科技社 | https://fk.ybkjs.top | 60 条报价，平台 `kami`；AI 会员拼车 / 成品号 |
+| `nikoers` | NikoCard | https://nikoers.com | 6 条报价，平台 `kami` |
+| `shopcardai` | ShopCard AI | https://shopcardai.click | 21 条报价，平台 `kami` |
+| `shihuiai` | 实惠AI批发网 | https://shihuiai.cn | 19 条报价，平台 `kami`；AI 账号批发（含号池站商品，已按非标准商品处理） |
+| `talkai` | ai-buy | https://talkai.cyou | 18 条报价，平台 `kami` |
+| `web3chirou` | 蔚莱云 Ai | https://web3chirou.com | 340 条报价（分页 4 页），平台 `kami`；跨境账号 / AI 代充 |
+| `yhmo` | yh-mo 店铺 | https://yh-mo.xyz | 5 条报价，平台 `kami` |
+| `zhanghao66` | 账号66 批发店 | https://zhanghao66.com | 52 条报价，平台 `kami`；AI 账号批发 |
 
 > 采集数据是采集时刻的快照；重新采集后再次导入即可刷新。演示数据（12 家虚构店铺）与真实采集数据可以共存，各自带 `isDemo` 标记。
 
@@ -181,6 +189,8 @@ npm run data:validate && npm test
 | `gemini-ultra-20x` | Gemini Ultra 20x | Gemini Ultra 20x 30TB、gemini 20x ultra |
 | `claude-ultra` | Claude Ultra | Claude 一个月 Claude Ultra 充值 |
 
+> **非标准商品排除**：标题含 `号池 / 号池站 / 加量包 / 额度包 / 流量包 / 一次性额度 / 镜像站 / ChatGPT Free 普号 / free plan / Codex 授权(RT·JSON)` 等词时，不归入任何标准商品（生成自定义商品）。例如「国内直连号池站 ChatGPT Plus 月会员」是第三方号池服务、「ChatGPT Plus 一次性额度加量包」是额度包，都不是官方 Plus 订阅，不能拉低 `chatgpt-plus` 的「有货最低价」。
+>
 > 这 12 个商品直接写在 `src/data/products.json`（不在演示数据生成器里）；`scripts/seed-demo-data.mjs` 只负责恢复纯演示数据，重新运行它会覆盖这些标准商品与已采集的数据，请先提交或备份。
 >
 > 其余无法高置信度归类的标题（如 `Grok Super CDK` 以外的长尾、`接码服务`、`PayPal` 等）仍会成为自定义商品，可用 `npm run merge:product` 合并。

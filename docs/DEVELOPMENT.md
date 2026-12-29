@@ -52,7 +52,7 @@ npm run start        # 默认 3000 端口，可用 -- -p 3100 指定
 - `tests/engine.test.ts`（19）：基于夹具数据集 `tests/fixtures/dataset.ts` 的引擎行为 —— 精确命中、有货最低价口径、仅看有货、中文别名与意图词、防误召回、无有货兜底、筛选、排序、分页、分面、店铺检索、`type` 过滤、浏览模式、无结果、价格区间容错、确定性、`suggest`、多实例隔离；
 - `tests/search.test.ts`（18）：默认引擎 + 仓库数据集的行为（含拼音搜索 `weiruan / naifei / wangpan / youxi`）；其中 16 个依赖演示数据具体内容的断言，在数据集不是纯演示（`meta.demo=false`）时自动跳过；
 - `tests/data.test.ts`（13）：ID 唯一、引用完整、字段合法、演示边界、别名配置（含拼音词）、`summarizePrices`、统计一致性、URL 状态解析与构建往返；
-- `tests/collector.test.ts`（22）：`cleanTitle`（营销标签 / 品牌标签）/ `inferCategory` / `inferDelivery` / `matchStandardProduct` / `matchAllStandardProducts` / `specImpliesDifferentTier` / `hasTierMultiplier`、库存解析、`mapDujiaoProducts`（标准商品匹配、多 SKU、多档位 SKU 拆分、多倍档位、自定义商品、幂等 id）、`mapPublicApiProducts`（规格组、暂停/隐藏/免费商品）、`collectDujiao` / `collectPublicProductsApi`（注入假 fetch）、`offerCaveat` 提示识别、`productOverrides` 人工合并映射、档位标准商品（Grok / ChatGPT Pro 5X-20X-50X / Codex 额度 / Gemini Ultra / Claude Ultra）归并与不误归、Kami 库存解析与 `mapKamiItems` / `collectKami`（分页）；
+- `tests/collector.test.ts`（22）：`cleanTitle`（营销标签 / 品牌标签）/ `inferCategory` / `inferDelivery` / `matchStandardProduct` / `matchAllStandardProducts` / `specImpliesDifferentTier` / `hasTierMultiplier`、库存解析、`mapDujiaoProducts`（标准商品匹配、多 SKU、多档位 SKU 拆分、多倍档位、自定义商品、幂等 id）、`mapPublicApiProducts`（规格组、暂停/隐藏/免费商品）、`collectDujiao` / `collectPublicProductsApi`（注入假 fetch）、`offerCaveat` 提示识别、`productOverrides` 人工合并映射、档位标准商品（Grok / ChatGPT Pro 5X-20X-50X / Codex 额度 / Gemini Ultra / Claude Ultra）归并与不误归（含号池 / 额度包 / Free 普号 / Codex 授权的排除）、Kami 库存解析与 `mapKamiItems` / `collectKami`（分页）；
 - `tests/history.test.ts`（7）：北京时间自然日分桶、每日有货最低价聚合（跨店铺取最低、缺货忽略、同日取最新快照）、时间窗口、历史最低/最高/首次对比、空序列、全缺货日不生成价格点。
 
 > 接入真实卡网后，`npm test` 会自动跳过依赖演示数据内容的断言（`meta.demo=false` 时），引擎行为的回归由夹具测试保证。

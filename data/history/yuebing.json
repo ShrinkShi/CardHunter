@@ -1,0 +1,431 @@
+{
+  "shopId": "yuebing",
+  "shopName": "月饼科技社",
+  "snapshots": [
+    {
+      "at": "2026-12-29T12:55:25.322Z",
+      "offers": [
+        {
+          "productId": "chatgpt-go",
+          "title": "ChatGPT Go-独享-年卡",
+          "price": 300,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus 成品号 月卡",
+          "price": 109,
+          "stockStatus": "low_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus-拼车(三人车)",
+          "price": 50,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT plus-月卡 独享 成品号",
+          "price": 150,
+          "stockStatus": "in_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus-月卡-独享-代充",
+          "price": 150,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro100刀版本(官网直充)",
+          "price": 750,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro200刀版本(官网直充)",
+          "price": 1600,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-max",
+          "title": "claude max",
+          "price": 2100,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "claude-pro",
+          "title": "Claude Pro-独享-月卡-无质保",
+          "price": 160,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "claude-pro",
+          "title": "Claude Pro-独享-月卡-质保一个月(代充过kyc一条龙)",
+          "price": 210,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-pro",
+          "title": "Claude Pro-三人车",
+          "price": 50,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "claude-pro",
+          "title": "Claude Pro【高权重独享过kyc成品号】|质保订阅|封号不保",
+          "price": 360,
+          "stockStatus": "low_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "claude-pro",
+          "title": "Claude Pro【高权重独享免kyc成品号】|质保订阅|封号不保",
+          "price": 380,
+          "stockStatus": "in_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "cursor-pro",
+          "title": "cursor月卡--不质保",
+          "price": 150,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "cursor-pro",
+          "title": "Cursor月卡--质保",
+          "price": 210,
+          "stockStatus": "low_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "disney-plus",
+          "title": "Disney+ 三人拼车",
+          "price": 30,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini pro-年卡(免费质保一个月)",
+          "price": 360,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini Pro-永久卡(免费质保三个月)",
+          "price": 888,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini pro-月卡",
+          "price": 169,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini Ultra-独享-两年卡",
+          "price": 8888,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini Ultra-独享-永久卡",
+          "price": 12000,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini Ultra-独享-月卡",
+          "price": 1000,
+          "stockStatus": "low_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini Ultra—独享—年卡",
+          "price": 5000,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "GeminiPro-两年卡(免费质保两个月)",
+          "price": 500,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "2fa美国 2010-2024注册美国谷歌Gmail邮箱(有使用痕迹)",
+          "price": 68,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "稳定 个人谷歌Gmail邮箱(类型3.注册满3个月.链接可用7天)",
+          "price": 20,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "grok-plus",
+          "title": "Grok Plus 月卡直充",
+          "price": 79,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "grok-premium",
+          "title": "Grok Premium 月卡直充",
+          "price": 240,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "grok-super",
+          "title": "Grok Super 月卡直充",
+          "price": 800,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "grok-supergrok",
+          "title": "SuperGrok-三人车",
+          "price": 70,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "grok-ultra",
+          "title": "Grok Ultra 月卡直充",
+          "price": 1600,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "netflix",
+          "title": "NETFLIX独立车位",
+          "price": 30,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "notion-plus",
+          "title": "NotionAI商业版-两年卡",
+          "price": 500,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "notion-plus",
+          "title": "NotionAI商业版-年卡",
+          "price": 360,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "notion-plus",
+          "title": "NotionAI商业版-永久卡",
+          "price": 888,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "notion-plus",
+          "title": "NotionAI商业版-月卡",
+          "price": 140,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "perplexity-pro",
+          "title": "perplexity pro-两年卡-独享",
+          "price": 400,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "perplexity-pro",
+          "title": "perplexity pro-永久卡-独享",
+          "price": 500,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "perplexity-pro",
+          "title": "perplexity-年卡-独享",
+          "price": 300,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-a3cfd38b",
+          "title": "此链接为补差价专用",
+          "price": 1,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-ai-gemini-pro-perplexity-pro-chatgpt-super-grok-",
+          "title": "五大AI全家桶年卡(包含gemini pro独享,perplexity pro独享,chatGPT三人共享,super grok三人共享,claude pro三",
+          "price": 699,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-ai-gemini-pro-perplexity-pro-chatgpt-super-grok--2",
+          "title": "五大AI全家桶两年卡(包含gemini pro独享,perplexity pro独享,chatGPT三人共享,super grok三人共享,claude pro",
+          "price": 888,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-ai-gemini-pro-perplexity-pro-chatgpt-super-grok--3",
+          "title": "五大AI全家桶永久卡(包含gemini pro独享,perplexity pro独享,chatGPT三人共享,super grok三人共享,claude pro",
+          "price": 1250,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-b0b5befa",
+          "title": "优质 满年谷歌账号",
+          "price": 30,
+          "stockStatus": "in_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-claude-gt",
+          "title": "Claude 普号微软邮箱注册 -&gt; 超高质量家宽注册",
+          "price": 30,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-claude-kyc-5",
+          "title": "CLaude普号,已过KYC,",
+          "price": 150,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-claude-kyc-kyc-99",
+          "title": "Claude Kyc认证 (订阅kyc 韩国 通过率99%)",
+          "price": 80,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-claude-potral-95",
+          "title": "claude potral门户认证(韩国 通过率95%以上)",
+          "price": 199,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-codex-15-2",
+          "title": "codex长效接码 15天左右(可过2次验证)",
+          "price": 10,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-codex-3",
+          "title": "Codex接码 ( 美区 ) 单次接码",
+          "price": 5,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-codex-30-2",
+          "title": "codex长效接码 30天(可过2次验证)",
+          "price": 15,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gemini-2-5-pro-apikey",
+          "title": "gemini 2.5 pro 官网apikey",
+          "price": 10,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gpt-500",
+          "title": "GPT 500 刀 特价成品(质保三天)",
+          "price": 1800,
+          "stockStatus": "low_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-manus-10000",
+          "title": "Manus-10000积分",
+          "price": 369,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-manus-2000",
+          "title": "Manus-2000积分",
+          "price": 98,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-manus-5000",
+          "title": "Manus-5000积分",
+          "price": 198,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-museai-10-token",
+          "title": "MuseAI 成品号(自带10亿token)",
+          "price": 30,
+          "stockStatus": "in_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-museai-20-token",
+          "title": "MuseAI成品号(自带20亿token)",
+          "price": 40,
+          "stockStatus": "low_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-sora2",
+          "title": "sora2邀请码",
+          "price": 30,
+          "stockStatus": "in_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "x-visa-gemini",
+          "title": "visa卡-仅用于gemini绑卡!",
+          "price": 29.9,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        }
+      ]
+    }
+  ]
+}

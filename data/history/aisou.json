@@ -307,6 +307,312 @@
           "delivery": "recharge"
         }
       ]
+    },
+    {
+      "at": "2026-12-29T12:55:11.783Z",
+      "offers": [
+        {
+          "productId": "chatgpt-codex-credits",
+          "title": "Codex 点数额度充值 (Free账号勿下)",
+          "price": 75,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-go",
+          "title": "GPT Go 充值月卡卡密(卡付)",
+          "price": 30,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-go",
+          "title": "GPT Go 充值月卡卡密(IOS印区质保)",
+          "price": 34,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus 菲区半价优惠代充卡密",
+          "price": 55,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus 菲区代充卡密",
+          "price": 110,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "GPT PLUS 充值12个月(IOS质保订阅)",
+          "price": 1250,
+          "stockStatus": "low_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "GPT PLUS 充值卡密(IOS美区质保)",
+          "price": 124,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro-20x",
+          "title": "GPT 20X PRO 充值卡密(iOS美区质保)",
+          "price": 1250,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro-20x",
+          "title": "GPT PRO 20X 菲区代充1个月",
+          "price": 990,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro-20x",
+          "title": "GPT PRO 20X 菲区续费1个月",
+          "price": 990,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro-50x",
+          "title": "GPT 50X PRO 充值卡密(iOS美区质保)",
+          "price": 3080,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro-50x",
+          "title": "GPT PRO 50X 智利区充值1个月(500刀版本)",
+          "price": 3020,
+          "stockStatus": "low_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro-5x",
+          "title": "GPT 5X PRO 充值卡密(iOS美区质保)",
+          "price": 620,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro-5x",
+          "title": "GPT PRO 5X 埃及区充值1个月",
+          "price": 605,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro-5x",
+          "title": "GPT PRO 5X 菲区代充1个月",
+          "price": 645,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro-5x",
+          "title": "GPT PRO 5X 智利区充值1个月",
+          "price": 600,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-team",
+          "title": "GPT Team 母号代充(2个标准席位)",
+          "price": 310,
+          "stockStatus": "in_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "claude-pro",
+          "title": "Claude Pro 充值月卡 (美区卡付)",
+          "price": 138,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-pro",
+          "title": "Claude Pro直充月卡 (IOS渠道)",
+          "price": 128,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "cursor-pro",
+          "title": "Grok·X·Cursor 三合一订阅 Plus 月卡",
+          "price": 50,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "cursor-pro",
+          "title": "Grok·X·Cursor 三合一订阅 Premium 减免33%优惠月卡",
+          "price": 134,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "cursor-pro",
+          "title": "Grok·X·Cursor 三合一订阅 Premium 月卡",
+          "price": 198,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "cursor-pro",
+          "title": "Grok·X·Cursor 三合一订阅 Super 月卡",
+          "price": 660,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "cursor-pro",
+          "title": "Grok·X·Cursor 三合一订阅 Ultra 月卡",
+          "price": 1288,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini Pro 充值卡密(iOS土区质保)",
+          "price": 130,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini Pro 美区正价充值月卡",
+          "price": 140,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "gemini-plus",
+          "title": "Gemini Plus 美区正价充值月卡",
+          "price": 68,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "gemini-ultra-20x",
+          "title": "Gemini 20X Ultra 充值卡密(iOS土区质保)",
+          "price": 1288,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-ultra-20x",
+          "title": "Gemini Ultra 20X 美区正价充值月卡",
+          "price": 1390,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "gemini-ultra-5x",
+          "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
+          "price": 620,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-ultra-5x",
+          "title": "Gemini Ultra 5X 美区正价充值月卡",
+          "price": 690,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "grok-super",
+          "title": "Grok Super直充卡密-旧版订阅(3个月,非新版3合1)",
+          "price": 260,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-5f8634aa",
+          "title": "欧易使用教程",
+          "price": 66666,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "x-claude-kyc-4",
+          "title": "Claude KYC 韩国认证",
+          "price": 80,
+          "stockStatus": "low_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-claude-max-20x",
+          "title": "Claude Max 20X 充值月卡 (美区卡付)",
+          "price": 1460,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-claude-max-5x",
+          "title": "Claude Max 5X 充值月卡 (美区卡付)",
+          "price": 720,
+          "stockStatus": "low_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-f51bc03a",
+          "title": "币安使用教程",
+          "price": 66666,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "x-gpt-team-5x-1-1",
+          "title": "GPT Team 5X母号代充(1个高级+1个标准席位)",
+          "price": 950,
+          "stockStatus": "in_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "x-muse-10-token",
+          "title": "Muse 10亿 Token助力自助卡密",
+          "price": 1.2,
+          "stockStatus": "low_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-muse-100-token",
+          "title": "Muse 100亿 Token助力自助卡密",
+          "price": 11,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-muse-300-token",
+          "title": "Muse 300亿 Token助力自助卡密",
+          "price": 32,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-muse-50-token",
+          "title": "Muse 50亿 Token助力自助卡密",
+          "price": 5.5,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-x-twitter-premium",
+          "title": "X-Twitter Premium 自助充值年卡( 旧版 )",
+          "price": 315,
+          "stockStatus": "low_stock",
+          "delivery": "recharge"
+        }
+      ]
     }
   ]
 }

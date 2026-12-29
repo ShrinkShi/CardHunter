@@ -1,0 +1,374 @@
+{
+  "shop": {
+    "id": "shihuiai",
+    "name": "实惠AI批发网",
+    "domain": "shihuiai.cn",
+    "url": "https://shihuiai.cn",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "account",
+      "ai-subscription",
+      "other",
+      "ai-api"
+    ],
+    "description": "实惠AI批发网：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（19 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "auto",
+      "cdkey",
+      "account"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:54:59.460Z"
+  },
+  "products": [
+    {
+      "id": "x-chatgpt-plus-5-150-grok",
+      "name": "国内直连号池站 ChatGPT Plus 月会员($5/天·月享$150·在期赠Grok)兑换码",
+      "category": "ai-subscription",
+      "aliases": [
+        "国内直连号池站 ChatGPT Plus 月会员($5/天·月享$150·在期赠Grok)兑换码",
+        "【国内直连号池站】ChatGPT Plus 月会员（$5/天·月享$150·在期赠Grok）兑换码【质保30天】"
+      ],
+      "description": "ChatGPT · 自动采集自 实惠AI批发网",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-chatgpt-plus-5-7-35",
+      "name": "国内直连号池站 ChatGPT Plus 周会员($5/天·7天享$35)兑换码",
+      "category": "ai-subscription",
+      "aliases": [
+        "国内直连号池站 ChatGPT Plus 周会员($5/天·7天享$35)兑换码",
+        "【国内直连号池站】ChatGPT Plus 周会员（$5/天·7天享$35）兑换码【质保7天】"
+      ],
+      "description": "ChatGPT · 自动采集自 实惠AI批发网",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-chatgpt-plus-10-7",
+      "name": "国内直连号池站 ChatGPT Plus 一次性额度加量包($10总流量·用完即止·7天有效)兑换码",
+      "category": "ai-api",
+      "aliases": [
+        "国内直连号池站 ChatGPT Plus 一次性额度加量包($10总流量·用完即止·7天有效)兑换码",
+        "【国内直连号池站】ChatGPT Plus 一次性额度加量包（$10总流量·用完即止·7天有效）兑换码"
+      ],
+      "description": "ChatGPT · 自动采集自 实惠AI批发网",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-gemini-pro-10-300-grok",
+      "name": "国内直连号池站 Gemini Pro 月会员($10/天·月享$300·在期赠Grok)兑换码",
+      "category": "ai-subscription",
+      "aliases": [
+        "国内直连号池站 Gemini Pro 月会员($10/天·月享$300·在期赠Grok)兑换码",
+        "【国内直连号池站】Gemini Pro 月会员（$10/天·月享$300·在期赠Grok）兑换码【质保30天】"
+      ],
+      "description": "Gemini · 自动采集自 实惠AI批发网",
+      "tags": [
+        "自动采集"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-shihuiai-bb5c84da",
+      "productId": "gmail-account",
+      "title": "谷歌 Antigravity 反重力普号(未开会员)|已设置好一切 开箱即用|发谷歌邮箱+RT凭证|已过反重力验证|支持 4 Hydrogen / Opus 4",
+      "price": 35,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://shihuiai.cn/item/55",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-a1049500",
+      "productId": "x-gpt-plus-gemini-pro-450-11-grok",
+      "title": "国内直连号池站 GPT Plus + Gemini Pro 双旗舰月会员(月享$450·立省¥11·在期赠Grok)兑换码",
+      "price": 69,
+      "stock": 47,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shihuiai.cn/item/61",
+      "tags": [
+        "多合一会员",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-27c91c27",
+      "productId": "x-pro",
+      "title": "反重力/反代专用 反重力Pro会员 【所有模型全支持】已经设置好一切,开箱即用 带凭证可一键导入",
+      "price": 65,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://shihuiai.cn/item/39",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-fe607655",
+      "productId": "gemini-advanced",
+      "title": "Gemini Pro 3/6/18个月会员 可用4代模型",
+      "price": 45,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://shihuiai.cn/item/49",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-537795bf",
+      "productId": "x-chatgpt-plus-5-150-grok",
+      "title": "国内直连号池站 ChatGPT Plus 月会员($5/天·月享$150·在期赠Grok)兑换码",
+      "price": 45,
+      "stock": 47,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shihuiai.cn/item/58",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-b8afb55b",
+      "productId": "x-claude-6-90",
+      "title": "国内直连号池站 Claude 尝鲜额度包($6美金额度·90天有效)兑换码",
+      "price": 9.9,
+      "stock": 26,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shihuiai.cn/item/59",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-1ef8da8e",
+      "productId": "x-chatgpt-plus-5-7-35",
+      "title": "国内直连号池站 ChatGPT Plus 周会员($5/天·7天享$35)兑换码",
+      "price": 45,
+      "stock": 30,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shihuiai.cn/item/62",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-4e2a3fc1",
+      "productId": "x-20-25-2fa",
+      "title": "谷歌老邮箱 20-25年 带2fa 随机地区",
+      "price": 9.5,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://shihuiai.cn/item/35",
+      "tags": [
+        "邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-ffda2743",
+      "productId": "x-chatgpt-plus-10-7",
+      "title": "国内直连号池站 ChatGPT Plus 一次性额度加量包($10总流量·用完即止·7天有效)兑换码",
+      "price": 9.9,
+      "stock": 45,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shihuiai.cn/item/57",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-3b8c0f27",
+      "productId": "x-gemini-pro-10-300-grok",
+      "title": "国内直连号池站 Gemini Pro 月会员($10/天·月享$300·在期赠Grok)兑换码",
+      "price": 35,
+      "stock": 100,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shihuiai.cn/item/60",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-020b8df2",
+      "productId": "outlook-account",
+      "title": "日本微软 Outlook.jp邮箱|已注册一年以上|高质量适合各类业务|附 OAuth2 令牌|支持 IMAP / POP",
+      "price": 0.8,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://shihuiai.cn/item/37",
+      "tags": [
+        "邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-a0020595",
+      "productId": "gmail-account",
+      "title": "谷歌邮箱 26年 带2fa 随机地区",
+      "price": 7.9,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://shihuiai.cn/item/51",
+      "tags": [
+        "邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-dbfb8364",
+      "productId": "x-mail-com",
+      "title": "长效 mail.com 邮箱|稳定耐用|注册信息齐全",
+      "price": 1,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://shihuiai.cn/item/38",
+      "tags": [
+        "邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-72431129",
+      "productId": "gmail-account",
+      "title": "谷歌邮箱 26年邮箱 带2fa 美区",
+      "price": 8.5,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://shihuiai.cn/item/56",
+      "tags": [
+        "邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-d45202b2",
+      "productId": "x-2-api-gemini-api",
+      "title": "中转 2美金API额度 Gemini 源头自营中转API",
+      "price": 2,
+      "stock": 84,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://shihuiai.cn/item/16",
+      "tags": [
+        "API中转key",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-2ab1027e",
+      "productId": "chatgpt-plus",
+      "title": "官网登录 GPT Plus 成品号 独享月会员",
+      "price": 105,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://shihuiai.cn/item/18",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-ac648eb7",
+      "productId": "api-relay-credit",
+      "title": "中转 5美金API额度",
+      "price": 5,
+      "stock": 49,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://shihuiai.cn/item/25",
+      "tags": [
+        "API中转key",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-3d541d44",
+      "productId": "api-relay-credit",
+      "title": "中转 20美金API额度",
+      "price": 20,
+      "stock": 48,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://shihuiai.cn/item/26",
+      "tags": [
+        "API中转key",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    },
+    {
+      "id": "offer-shihuiai-45a03f53",
+      "productId": "api-relay-credit",
+      "title": "中转 100美金API额度",
+      "price": 100,
+      "stock": 19,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://shihuiai.cn/item/27",
+      "tags": [
+        "API中转key",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:59.460Z"
+    }
+  ],
+  "full": true
+}

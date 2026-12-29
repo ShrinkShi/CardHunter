@@ -23,28 +23,14 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T12:09:09.795Z"
+    "lastCheckedAt": "2026-12-29T12:43:10.221Z"
   },
-  "products": [
-    {
-      "id": "x-chatgpt-code",
-      "name": "ChatGPT Code接码自助卡密",
-      "category": "ai-subscription",
-      "aliases": [
-        "ChatGPT Code接码自助卡密",
-        "ChatGPT  Code接码自助卡密"
-      ],
-      "description": "AI · 自动采集自 GPTCZ 卡网",
-      "tags": [
-        "自动采集"
-      ]
-    }
-  ],
+  "products": [],
   "offers": [
     {
-      "id": "offer-gptcz-f55d89e9",
+      "id": "offer-gptcz-5b8c7f23",
       "productId": "chatgpt-plus",
-      "title": "卡充 ChatGPT Plus 单月自助卡密",
+      "title": "ChatGPT Plus 单月自助卡密",
       "price": 115,
       "stock": null,
       "stockStatus": "in_stock",
@@ -54,12 +40,12 @@
         "AI",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:09.795Z"
+      "updatedAt": "2026-12-29T12:43:10.221Z"
     },
     {
-      "id": "offer-gptcz-cfdf34bd",
+      "id": "offer-gptcz-328bcc17",
       "productId": "chatgpt-pro",
-      "title": "卡充 ChatGPT PRO 100",
+      "title": "ChatGPT PRO 100",
       "price": 650,
       "stock": null,
       "stockStatus": "in_stock",
@@ -69,12 +55,12 @@
         "AI",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:09.795Z"
+      "updatedAt": "2026-12-29T12:43:10.221Z"
     },
     {
-      "id": "offer-gptcz-cfdf38fe",
+      "id": "offer-gptcz-328bd058",
       "productId": "chatgpt-pro",
-      "title": "卡充 ChatGPT PRO 200",
+      "title": "ChatGPT PRO 200",
       "price": 1050,
       "stock": null,
       "stockStatus": "in_stock",
@@ -84,12 +70,12 @@
         "AI",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:09.795Z"
+      "updatedAt": "2026-12-29T12:43:10.221Z"
     },
     {
-      "id": "offer-gptcz-cfdf45c1",
+      "id": "offer-gptcz-328bdd1b",
       "productId": "chatgpt-pro",
-      "title": "卡充 ChatGPT PRO 500",
+      "title": "ChatGPT PRO 500",
       "price": 3150,
       "stock": null,
       "stockStatus": "in_stock",
@@ -99,7 +85,7 @@
         "AI",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:09.795Z"
+      "updatedAt": "2026-12-29T12:43:10.221Z"
     },
     {
       "id": "offer-gptcz-a4785c9f",
@@ -114,7 +100,7 @@
         "AI",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:09.795Z"
+      "updatedAt": "2026-12-29T12:43:10.221Z"
     }
   ],
   "full": true

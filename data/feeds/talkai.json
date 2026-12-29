@@ -1,0 +1,306 @@
+{
+  "shop": {
+    "id": "talkai",
+    "name": "ai-buy",
+    "domain": "talkai.cyou",
+    "url": "https://talkai.cyou",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "other",
+      "ai-subscription",
+      "game",
+      "ai-api"
+    ],
+    "description": "ai-buy：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（18 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "auto",
+      "recharge",
+      "cdkey"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:55:00.254Z"
+  },
+  "products": [],
+  "offers": [
+    {
+      "id": "offer-talkai-f8d4d670",
+      "productId": "x-f51bc03a",
+      "title": "币安使用教程",
+      "price": 66666,
+      "stock": 10000000,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://talkai.cyou/item/72",
+      "tags": [
+        "币安 Binance 教程",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-38c81d1d",
+      "productId": "x-5f8634aa",
+      "title": "欧易使用教程",
+      "price": 66666,
+      "stock": 10000000,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://talkai.cyou/item/73",
+      "tags": [
+        "欧易 OKX 教程",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-1aa081f6",
+      "productId": "x-gemini-ios",
+      "title": "Gemini 代充 iOS渠道",
+      "price": 130,
+      "stock": 13,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://talkai.cyou/item/86",
+      "tags": [
+        "Google Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-86a9c686",
+      "productId": "claude-pro",
+      "title": "Claude Pro 自助卡密",
+      "price": 132,
+      "stock": 60,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://talkai.cyou/item/29",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-44fa34ae",
+      "productId": "x-claude-kyc-6",
+      "title": "Claude KYC服务",
+      "price": 80,
+      "stock": 107,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://talkai.cyou/item/84",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-d607d536",
+      "productId": "x-codex-6",
+      "title": "codex短效接码-只可接一次",
+      "price": 2.5,
+      "stock": 265,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://talkai.cyou/item/64",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-97ce5f3b",
+      "productId": "x-go-ios",
+      "title": "Go月卡卡密-iOS渠道(质保)",
+      "price": 37,
+      "stock": 514,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://talkai.cyou/item/65",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-75d0d2ff",
+      "productId": "x-9278c307",
+      "title": "Go月卡卡密-卡充渠道(质保)",
+      "price": 32,
+      "stock": 910,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://talkai.cyou/item/83",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-836d52d7",
+      "productId": "x-plus-ios",
+      "title": "Plus月卡卡密-iOS渠道(质保)",
+      "price": 122,
+      "stock": 182,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://talkai.cyou/item/30",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-87e385d5",
+      "productId": "x-plus-5",
+      "title": "Plus月卡卡密-菲区卡充(质保)",
+      "price": 110,
+      "stock": 223,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://talkai.cyou/item/45",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-4091c398",
+      "productId": "x-pro-100-ios",
+      "title": "PRO 100刀 充值卡密(iOS质保)",
+      "price": 610,
+      "stock": 480,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://talkai.cyou/item/54",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-6c195c59",
+      "productId": "x-pro-100-3",
+      "title": "PRO 100刀 充值卡密(卡充智利)",
+      "price": 610,
+      "stock": 506,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://talkai.cyou/item/88",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-cf62e8da",
+      "productId": "x-pro-200-ios",
+      "title": "PRO 200刀 充值卡密(iOS质保)",
+      "price": 1300,
+      "stock": 45,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://talkai.cyou/item/23",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-bc1d5b7d",
+      "productId": "x-pro-200-3",
+      "title": "PRO 200刀 充值卡密(卡充质保)",
+      "price": 1000,
+      "stock": 40,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://talkai.cyou/item/67",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-592fa342",
+      "productId": "x-pro-500-2",
+      "title": "PRO 500刀 充值卡密(卡充质保)",
+      "price": 3000,
+      "stock": 80,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://talkai.cyou/item/78",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-edb25e9a",
+      "productId": "x-plus-12",
+      "title": "Plus 12个月卡密",
+      "price": 1280,
+      "stock": 102,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://talkai.cyou/item/36",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-e7400aa1",
+      "productId": "chatgpt-codex-credits",
+      "title": "Codex 点数额度充值 (Free账号勿下)",
+      "price": 75,
+      "stock": 197,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://talkai.cyou/item/75",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    },
+    {
+      "id": "offer-talkai-28e11c31",
+      "productId": "x-super-grok",
+      "title": "Super Grok 新版订阅-卡付-美区",
+      "price": 50,
+      "stock": 478,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://talkai.cyou/item/17",
+      "tags": [
+        "Grok 与 X Premium",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:00.254Z"
+    }
+  ],
+  "full": true
+}

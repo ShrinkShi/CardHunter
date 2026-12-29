@@ -1,0 +1,137 @@
+{
+  "shopId": "talkai",
+  "shopName": "ai-buy",
+  "snapshots": [
+    {
+      "at": "2026-12-29T12:55:20.551Z",
+      "offers": [
+        {
+          "productId": "chatgpt-codex-credits",
+          "title": "Codex 点数额度充值 (Free账号勿下)",
+          "price": 75,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-pro",
+          "title": "Claude Pro 自助卡密",
+          "price": 132,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-5f8634aa",
+          "title": "欧易使用教程",
+          "price": 66666,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-9278c307",
+          "title": "Go月卡卡密-卡充渠道(质保)",
+          "price": 32,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-claude-kyc-6",
+          "title": "Claude KYC服务",
+          "price": 80,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-codex-6",
+          "title": "codex短效接码-只可接一次",
+          "price": 2.5,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-f51bc03a",
+          "title": "币安使用教程",
+          "price": 66666,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gemini-ios",
+          "title": "Gemini 代充 iOS渠道",
+          "price": 130,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-go-ios",
+          "title": "Go月卡卡密-iOS渠道(质保)",
+          "price": 37,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-plus-12",
+          "title": "Plus 12个月卡密",
+          "price": 1280,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-plus-5",
+          "title": "Plus月卡卡密-菲区卡充(质保)",
+          "price": 110,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-plus-ios",
+          "title": "Plus月卡卡密-iOS渠道(质保)",
+          "price": 122,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-pro-100-3",
+          "title": "PRO 100刀 充值卡密(卡充智利)",
+          "price": 610,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-pro-100-ios",
+          "title": "PRO 100刀 充值卡密(iOS质保)",
+          "price": 610,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-pro-200-3",
+          "title": "PRO 200刀 充值卡密(卡充质保)",
+          "price": 1000,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-pro-200-ios",
+          "title": "PRO 200刀 充值卡密(iOS质保)",
+          "price": 1300,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-pro-500-2",
+          "title": "PRO 500刀 充值卡密(卡充质保)",
+          "price": 3000,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-super-grok",
+          "title": "Super Grok 新版订阅-卡付-美区",
+          "price": 50,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        }
+      ]
+    }
+  ]
+}

@@ -31,181 +31,9 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T12:09:04.692Z"
+    "lastCheckedAt": "2026-12-29T12:54:33.305Z"
   },
-  "products": [
-    {
-      "id": "x-muse-ai-10-token-2",
-      "name": "MUSE AI 10亿 TOKEN -质保2小时",
-      "category": "ai-api",
-      "aliases": [
-        "MUSE AI 10亿 TOKEN -质保2小时"
-      ],
-      "description": "Muse ai成品 · 自动采集自 8877 自营账号",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-muse-ai-20-token-2",
-      "name": "MUSE AI 20亿token [质保2小时]",
-      "category": "ai-api",
-      "aliases": [
-        "MUSE AI 20亿token [质保2小时]"
-      ],
-      "description": "Muse ai成品 · 自动采集自 8877 自营账号",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-chatgpt-free-plan-googlemail-1-ip",
-      "name": "ChatGPT (Free Plan) @googlemail -免费试用有1个月优惠 - 试用资格需越南ip",
-      "category": "ai-subscription",
-      "aliases": [
-        "ChatGPT (Free Plan) @googlemail -免费试用有1个月优惠 - 试用资格需越南ip",
-        "ChatGPT  (Free Plan) @googlemail -免费试用有1个月优惠 - 试用资格需越南ip"
-      ],
-      "description": "GPT账号-免费试用/优惠计划 · 自动采集自 8877 自营账号",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-chatgpt-free-plan-googlemail-1-ip-2",
-      "name": "ChatGPT (Free Plan) @googlemail -免费试用有1个月优惠 - 试用需越南ip",
-      "category": "ai-subscription",
-      "aliases": [
-        "ChatGPT (Free Plan) @googlemail -免费试用有1个月优惠 - 试用需越南ip"
-      ],
-      "description": "GPT账号-免费试用/优惠计划 · 自动采集自 8877 自营账号",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-gemini-ai-plus-12",
-      "name": "Gemini AI Plus自助充值 12个月(需要绑卡)-无质保",
-      "category": "ai-subscription",
-      "aliases": [
-        "Gemini AI Plus自助充值 12个月(需要绑卡)-无质保",
-        "Gemini AI Plus自助充值 12个月（需要绑卡）-无质保"
-      ],
-      "description": "gemini · 自动采集自 8877 自营账号",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-gmail-gpt-ytb-capcut",
-      "name": "GMAIL 已有 GPT 试用、YTB 预置、CAPCUT",
-      "category": "ai-subscription",
-      "aliases": [
-        "GMAIL 已有 GPT 试用、YTB 预置、CAPCUT"
-      ],
-      "description": "Gmail个人邮箱 · 自动采集自 8877 自营账号",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-cdk-codex-gpt-otp",
-      "name": ".[CDK] 租用 Codex/GPT OTP 号码",
-      "category": "ai-subscription",
-      "aliases": [
-        ".[CDK] 租用 Codex/GPT OTP 号码"
-      ],
-      "description": "codex接码 · 自动采集自 8877 自营账号",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-muse-ai-40-token-mail-2",
-      "name": "Muse AI 40亿 Token - Mail 域名邮箱| 质保2小时",
-      "category": "ai-api",
-      "aliases": [
-        "Muse AI 40亿 Token - Mail 域名邮箱| 质保2小时"
-      ],
-      "description": "Muse ai成品 · 自动采集自 8877 自营账号",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-id-api",
-      "name": "美国双重ID-api登录",
-      "category": "ai-api",
-      "aliases": [
-        "美国双重ID-api登录"
-      ],
-      "description": "苹果双重id · 自动采集自 8877 自营账号",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-id-api-2",
-      "name": "香港双重ID-api登录",
-      "category": "ai-api",
-      "aliases": [
-        "香港双重ID-api登录"
-      ],
-      "description": "苹果双重id · 自动采集自 8877 自营账号",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-id-api-3",
-      "name": "日本双重ID-api登录",
-      "category": "ai-api",
-      "aliases": [
-        "日本双重ID-api登录"
-      ],
-      "description": "苹果双重id · 自动采集自 8877 自营账号",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-id-api-4",
-      "name": "台湾双重ID-api登录",
-      "category": "ai-api",
-      "aliases": [
-        "台湾双重ID-api登录"
-      ],
-      "description": "苹果双重id · 自动采集自 8877 自营账号",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-id-api-5",
-      "name": "中国双重ID-api登录",
-      "category": "ai-api",
-      "aliases": [
-        "中国双重ID-api登录"
-      ],
-      "description": "苹果双重id · 自动采集自 8877 自营账号",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-telegram-91-api",
-      "name": "Telegram飞机号 | 91印度 | API接码登录 |一到五年",
-      "category": "ai-api",
-      "aliases": [
-        "Telegram飞机号 | 91印度 | API接码登录 |一到五年",
-        "Telegram飞机号 |   91印度 | API接码登录 |一到五年"
-      ],
-      "description": "精品年号 · 自动采集自 8877 自营账号",
-      "tags": [
-        "自动采集"
-      ]
-    }
-  ],
+  "products": [],
   "offers": [
     {
       "id": "offer-kelie-22f10550",
@@ -220,7 +48,7 @@
         "GPT成品号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-a471cdfb",
@@ -235,7 +63,7 @@
         "GPT成品号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-d89f02ed",
@@ -250,14 +78,14 @@
         "GPT成品号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-4ce69cb2",
       "productId": "chatgpt-plus",
       "title": "GPT Plus Ggpay 1 个月..全面质保",
       "price": 73.97,
-      "stock": 325,
+      "stock": 315,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2897",
@@ -265,14 +93,14 @@
         "GPT成品号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-0e9d8bee",
       "productId": "grok-plus",
       "title": "Grok Plus 1-3个月(24小时质保).",
       "price": 30.31,
-      "stock": 25,
+      "stock": 24,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2493",
@@ -280,14 +108,14 @@
         "grok成品",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-ad6c0ce0",
       "productId": "x-muse-ai-10-token-2",
       "title": "MUSE AI 10亿 TOKEN -质保2小时",
       "price": 0.43,
-      "stock": 1517,
+      "stock": 3477,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2469",
@@ -295,7 +123,7 @@
         "Muse ai成品",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-7e23078e",
@@ -310,14 +138,14 @@
         "Gmail个人邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-e6e72ec6",
       "productId": "capcut-pro",
       "title": "CapCut Pro 个人版. 10-14 天(10天质保)",
       "price": 6.98,
-      "stock": 120,
+      "stock": 119,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2880",
@@ -325,7 +153,7 @@
         "Capcut",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-b823fdef",
@@ -340,14 +168,14 @@
         "Capcut",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-ebc6e6ca",
       "productId": "capcut-pro",
       "title": "Capcut Pro 团队版. 2 设备 1 个月(质保 28 天)",
       "price": 12.71,
-      "stock": 12,
+      "stock": 11,
       "stockStatus": "in_stock",
       "delivery": "invite",
       "url": "https://123456787kelie.top/item/2882",
@@ -355,14 +183,14 @@
         "Capcut",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-9a23f69f",
       "productId": "capcut-pro",
       "title": "Capcut Pro 个人版 2 设备 1 个月(质保 28 天)",
       "price": 15.11,
-      "stock": 17,
+      "stock": 14,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2879",
@@ -370,7 +198,7 @@
         "Capcut",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-abd0a1ad",
@@ -385,7 +213,7 @@
         "Capcut",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-f0414191",
@@ -400,7 +228,7 @@
         "grok成品",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-7547879e",
@@ -415,14 +243,14 @@
         "GPT成品号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-7a1b47cd",
       "productId": "x-muse-ai-20-token-2",
       "title": "MUSE AI 20亿token [质保2小时]",
       "price": 0.59,
-      "stock": 418,
+      "stock": 417,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2468",
@@ -430,7 +258,7 @@
         "Muse ai成品",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-0ad6c0db",
@@ -445,14 +273,14 @@
         "GPT成品号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-2fd4a420",
       "productId": "chatgpt-plus",
       "title": "ChatGPT Plus ApplePay. 1个月成品 - (28天质保)",
       "price": 77.69,
-      "stock": 325,
+      "stock": 315,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2804",
@@ -460,14 +288,14 @@
         "GPT成品号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-fd5db71d",
       "productId": "gmail-account",
       "title": "Gmail(新)- 登录全部",
       "price": 7.07,
-      "stock": 39,
+      "stock": 8,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2577",
@@ -475,7 +303,7 @@
         "Gmail个人邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-e3a8a4c6",
@@ -490,14 +318,14 @@
         "GPT成品号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-965c2fea",
       "productId": "x-chatgpt-free-plan-googlemail-1-ip",
       "title": "ChatGPT (Free Plan) @googlemail -免费试用有1个月优惠 - 试用资格需越南ip",
       "price": 1.18,
-      "stock": 40,
+      "stock": 39,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2785",
@@ -505,7 +333,7 @@
         "GPT账号-免费试用/优惠计划",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-cb484069",
@@ -520,7 +348,7 @@
         "GPT账号-免费试用/优惠计划",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-97a9ac9d",
@@ -535,14 +363,14 @@
         "微软邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-d942f05d",
       "productId": "x-gemini-ai-plus-12",
       "title": "Gemini AI Plus自助充值 12个月(需要绑卡)-无质保",
       "price": 13.47,
-      "stock": 147,
+      "stock": 132,
       "stockStatus": "in_stock",
       "delivery": "recharge",
       "url": "https://123456787kelie.top/item/2775",
@@ -550,7 +378,7 @@
         "gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-dfcd14db",
@@ -565,7 +393,7 @@
         "Netflix",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-b32a53c1",
@@ -580,7 +408,7 @@
         "Gmail个人邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-ec4dd52f",
@@ -595,14 +423,14 @@
         "Gmail个人邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-fb941ee7",
       "productId": "x-cdk-codex-gpt-otp",
       "title": ".[CDK] 租用 Codex/GPT OTP 号码",
       "price": 2.56,
-      "stock": 1320,
+      "stock": 1319,
       "stockStatus": "in_stock",
       "delivery": "cdkey",
       "url": "https://123456787kelie.top/item/2473",
@@ -610,7 +438,7 @@
         "codex接码",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-33f9fca0",
@@ -625,7 +453,7 @@
         "Muse ai成品",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-246ff33b",
@@ -640,14 +468,14 @@
         "Capcut",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-9c4b4b28",
       "productId": "icloud-plus",
       "title": "美国(iCloud)密保号",
       "price": 6.9,
-      "stock": 230,
+      "stock": 229,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2424",
@@ -655,14 +483,14 @@
         "苹果ID(已开通icloud）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-2ec5f695",
       "productId": "gmail-account",
       "title": "Gmail ip随机 2012 - 2025. 带2fa-带手机号验证",
       "price": 16.79,
-      "stock": 238,
+      "stock": 236,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2815",
@@ -670,7 +498,7 @@
         "Gmail个人邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-8f9063b2",
@@ -685,7 +513,7 @@
         "苹果ID(已开通icloud）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-1325b11b",
@@ -700,7 +528,7 @@
         "苹果ID(已开通icloud）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-cda5b2f8",
@@ -715,7 +543,7 @@
         "苹果ID(已开通icloud）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-688dd2d4",
@@ -730,7 +558,7 @@
         "苹果ID(已开通icloud）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-af4e7590",
@@ -745,14 +573,14 @@
         "苹果ID(已开通icloud）",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-e81436a2",
       "productId": "x-id-api",
       "title": "美国双重ID-api登录",
       "price": 2.07,
-      "stock": 1390,
+      "stock": 1379,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2409",
@@ -760,14 +588,14 @@
         "苹果双重id",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-270f1d5e",
       "productId": "x-id-api-2",
       "title": "香港双重ID-api登录",
       "price": 2.07,
-      "stock": 362,
+      "stock": 359,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2410",
@@ -775,7 +603,7 @@
         "苹果双重id",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-628c7508",
@@ -790,7 +618,7 @@
         "苹果双重id",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-dc57b5a6",
@@ -805,7 +633,7 @@
         "苹果双重id",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-8564bca3",
@@ -820,7 +648,7 @@
         "苹果双重id",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-80ef8a46",
@@ -835,7 +663,7 @@
         "grok成品",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-3bb97626",
@@ -850,7 +678,7 @@
         "Netflix",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-305b595a",
@@ -865,14 +693,14 @@
         "Netflix",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-fc869b1f",
       "productId": "outlook-account",
       "title": "Outlook 认证 - OAuth2 [IMAP/POP3/GRAPH/SMTP] 活跃期 12-36 个月 100% 真实,无跳过",
       "price": 0.11,
-      "stock": 86921,
+      "stock": 86887,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2278",
@@ -880,14 +708,14 @@
         "微软邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-fe667480",
       "productId": "outlook-account",
       "title": "Outlook 认证 - OAuth2 [ Graph ] 活跃期 12 - 36 个月 (随机跳过)",
       "price": 0.08,
-      "stock": 114127,
+      "stock": 114116,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2280",
@@ -895,7 +723,7 @@
         "微软邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-7b936b91",
@@ -910,14 +738,14 @@
         "精品年号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-dc6d75dc",
       "productId": "chatgpt-plus",
       "title": "ChatGPT Plus GGPay. 1 个月成品- (质保28天)",
-      "price": 79.63,
-      "stock": 176,
+      "price": 77.87,
+      "stock": 175,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://123456787kelie.top/item/2805",
@@ -925,7 +753,7 @@
         "GPT成品号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-f6324fdd",
@@ -939,7 +767,7 @@
       "tags": [
         "-高阶定制/升级"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     },
     {
       "id": "offer-kelie-0a1ba83c",
@@ -953,7 +781,7 @@
       "tags": [
         "-高阶定制/升级"
       ],
-      "updatedAt": "2026-12-29T12:09:04.692Z"
+      "updatedAt": "2026-12-29T12:54:33.305Z"
     }
   ],
   "full": true

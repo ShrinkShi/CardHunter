@@ -22,34 +22,9 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T12:09:11.829Z"
+    "lastCheckedAt": "2026-12-29T12:54:50.046Z"
   },
-  "products": [
-    {
-      "id": "x-codex",
-      "name": "codex 接码",
-      "category": "other",
-      "aliases": [
-        "codex 接码"
-      ],
-      "description": "热销产品 · 自动采集自 Wiki123 卡网",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-qq-100-plus",
-      "name": "QQ群二维码 前100名进群领取plus优惠券",
-      "category": "other",
-      "aliases": [
-        "QQ群二维码 前100名进群领取plus优惠券"
-      ],
-      "description": "热销产品 · 自动采集自 Wiki123 卡网",
-      "tags": [
-        "自动采集"
-      ]
-    }
-  ],
+  "products": [],
   "offers": [
     {
       "id": "offer-wiki123-3ada8e72",
@@ -64,7 +39,7 @@
         "热销产品",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:09:11.829Z"
+      "updatedAt": "2026-12-29T12:54:50.046Z"
     },
     {
       "id": "offer-wiki123-9d0f13d8",
@@ -78,7 +53,7 @@
       "tags": [
         "热销产品"
       ],
-      "updatedAt": "2026-12-29T12:09:11.829Z"
+      "updatedAt": "2026-12-29T12:54:50.046Z"
     }
   ],
   "full": true

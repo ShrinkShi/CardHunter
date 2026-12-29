@@ -1,0 +1,352 @@
+{
+  "shop": {
+    "id": "shopcardai",
+    "name": "ShopCard AI",
+    "domain": "shopcardai.click",
+    "url": "https://shopcardai.click",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "ai-api",
+      "other",
+      "ai-subscription",
+      "game"
+    ],
+    "description": "ShopCard AI：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（21 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "auto",
+      "account",
+      "recharge"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:54:58.335Z"
+  },
+  "products": [],
+  "offers": [
+    {
+      "id": "offer-shopcardai-349fec01",
+      "productId": "x-chat-gpt-1-1u",
+      "title": "Chat GPT套餐升级额度(1张卡密对应1U额度,亲先查询升级所需额度后进行购买)",
+      "price": 6.8,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shopcardai.click/item/51",
+      "tags": [
+        "ChatGPT套餐升级",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-70b98669",
+      "productId": "x-codex-5",
+      "title": "Codex接码 短效",
+      "price": 4,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://shopcardai.click/item/34",
+      "tags": [
+        "Codex充值与接码",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-86a99ea3",
+      "productId": "x-chatgpt-1",
+      "title": "ChatGPT 1个月成品账号(半价优惠,质保订阅,不包封号)",
+      "price": 65,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://shopcardai.click/item/39",
+      "tags": [
+        "ChatGPT成品账号",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-dbb491ff",
+      "productId": "x-plus",
+      "title": "PLUS谷歌自助充值卡密 可覆盖 (保订阅,不保封号)先看商品介绍,购买即默认同意",
+      "price": 102,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shopcardai.click/item/40",
+      "tags": [
+        "ChatGPT自助卡密",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-11c88fd2",
+      "productId": "x-plus-3",
+      "title": "PLUS谷歌自助充值卡密 可覆盖 (无质保)先看商品介绍,购买即默认同意",
+      "price": 85,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shopcardai.click/item/48",
+      "tags": [
+        "ChatGPT自助卡密",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-53cd2e62",
+      "productId": "x-plus-4",
+      "title": "PLUS 菲律宾自助充值卡密 到期使用 不可覆盖(同步官方售后)",
+      "price": 108,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shopcardai.click/item/1",
+      "tags": [
+        "ChatGPT自助卡密",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-2d392d88",
+      "productId": "x-chatgpt",
+      "title": "ChatGPT自助卡密 半价充值卡密(账号本身有半价优惠才能使用!!)(同步官方售后)",
+      "price": 65,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shopcardai.click/item/41",
+      "tags": [
+        "ChatGPT自助卡密",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-e0a78bc8",
+      "productId": "x-928df56c",
+      "title": "GO 卡付自助充值卡密 到期使用 不可覆盖(同步官方售后)",
+      "price": 30,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shopcardai.click/item/33",
+      "tags": [
+        "ChatGPT自助卡密",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-7190516c",
+      "productId": "x-claude-free-ip",
+      "title": "Claude 成品账号 Free版【微软邮箱】(美区静态ip注册)",
+      "price": 5,
+      "stock": 5,
+      "stockStatus": "low_stock",
+      "delivery": "account",
+      "url": "https://shopcardai.click/item/35",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-7f325f8f",
+      "productId": "chatgpt-codex-credits",
+      "title": "Codex 点数充值(250额度)",
+      "price": 72,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://shopcardai.click/item/43",
+      "tags": [
+        "Codex充值与接码",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-a58f0fab",
+      "productId": "x-pro-100",
+      "title": "PRO 100刀 智利卡付自助充值卡密 到期使用 不可覆盖(同步官方售后)",
+      "price": 590,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shopcardai.click/item/5",
+      "tags": [
+        "ChatGPT自助卡密",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-5048b99b",
+      "productId": "x-ios-5x",
+      "title": "ios 5x自助充值卡密 覆盖充值",
+      "price": 600,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shopcardai.click/item/10",
+      "tags": [
+        "ChatGPT自助卡密",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-85d75eed",
+      "productId": "chatgpt-codex-credits",
+      "title": "Codex 点数充值(500额度)",
+      "price": 140,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://shopcardai.click/item/44",
+      "tags": [
+        "Codex充值与接码",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-fd737522",
+      "productId": "x-pro-100-2",
+      "title": "PRO 100刀 菲律宾卡付自助充值卡密 到期使用 不可覆盖(同步官方售后)",
+      "price": 635,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shopcardai.click/item/49",
+      "tags": [
+        "ChatGPT自助卡密",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-1ab95f05",
+      "productId": "x-pro-200",
+      "title": "PRO 200刀 菲律宾卡付自助充值卡密 到期使用 不可覆盖(同步官方售后)",
+      "price": 970,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shopcardai.click/item/6",
+      "tags": [
+        "ChatGPT自助卡密",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-d7ab3c8d",
+      "productId": "x-claude-kyc-pro",
+      "title": "Claude 已过KYC PRO成品号",
+      "price": 260,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://shopcardai.click/item/38",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-ba47ae39",
+      "productId": "chatgpt-codex-credits",
+      "title": "Codex 点数充值(1000额度)",
+      "price": 275,
+      "stock": 5,
+      "stockStatus": "low_stock",
+      "delivery": "recharge",
+      "url": "https://shopcardai.click/item/45",
+      "tags": [
+        "Codex充值与接码",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-b87833ec",
+      "productId": "x-pro-200-2",
+      "title": "PRO 200刀 智利 卡付自助充值卡密 到期使用 不可覆盖(同步官方售后)",
+      "price": 1150,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shopcardai.click/item/50",
+      "tags": [
+        "ChatGPT自助卡密",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-954e7fa4",
+      "productId": "x-pro-500",
+      "title": "PRO 500刀 智利卡付自助充值卡密 到期使用 不可覆盖",
+      "price": 2900,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://shopcardai.click/item/28",
+      "tags": [
+        "ChatGPT自助卡密",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-12ebb61f",
+      "productId": "chatgpt-codex-credits",
+      "title": "Codex 点数充值(2500额度)",
+      "price": 700,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://shopcardai.click/item/46",
+      "tags": [
+        "Codex充值与接码",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    },
+    {
+      "id": "offer-shopcardai-11f6f624",
+      "productId": "chatgpt-codex-credits",
+      "title": "Codex 点数充值",
+      "price": 9999,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://shopcardai.click/item/47",
+      "tags": [
+        "Codex充值与接码",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:58.335Z"
+    }
+  ],
+  "full": true
+}

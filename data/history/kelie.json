@@ -356,6 +356,361 @@
           "delivery": "auto"
         }
       ]
+    },
+    {
+      "at": "2026-12-29T12:55:16.535Z",
+      "offers": [
+        {
+          "productId": "capcut-pro",
+          "title": "Capcut Pro 个人 12个月 - 全保",
+          "price": 150.35,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "capcut-pro",
+          "title": "Capcut Pro 个人版 2 设备 1 个月(质保 28 天)",
+          "price": 15.11,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "capcut-pro",
+          "title": "CapCut Pro 个人版. 10-14 天(10天质保)",
+          "price": 6.98,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "capcut-pro",
+          "title": "Capcut Pro 团队版. 2 设备 1 个月(质保 28 天)",
+          "price": 12.71,
+          "stockStatus": "in_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "capcut-pro",
+          "title": "Capcut Pro个人版12个月-全面质保",
+          "price": 150.35,
+          "stockStatus": "low_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "capcut-pro",
+          "title": "Capcut Pro团队 30 天 - 全保",
+          "price": 10.16,
+          "stockStatus": "in_stock",
+          "delivery": "invite"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": ".ChatGPT Plus 带电子邮件1 个月(质保20天)",
+          "price": 80.43,
+          "stockStatus": "low_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": ".ChatGPT Plus GGPay 30天 包含 20天质保",
+          "price": 82.11,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus 带电子邮件 1 个月..(质保20天)",
+          "price": 76.72,
+          "stockStatus": "low_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus Apple 1 个月全保",
+          "price": 80.69,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus ApplePay. 1个月成品 - (28天质保)",
+          "price": 77.69,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus GGPay. 1 个月成品- (质保28天)",
+          "price": 77.87,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus. GGPay 1 个月(质保25天)",
+          "price": 73.97,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus成品 1个月24小时质保",
+          "price": 45.6,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "GPT Plus Ggpay 1 个月..全面质保",
+          "price": 73.97,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "Chatgpt Pro 100美元(旧 x5)成品· 1个月 质保7天",
+          "price": 543,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "CHATGPT PRO 200美元 1 个月成品 质保1天",
+          "price": 856,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "cursor-pro",
+          "title": "GROK + GROK BOT + CURSOR + X PREMIUM 1 个月全保",
+          "price": 134.69,
+          "stockStatus": "low_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "CDK 租用 Gmail. OTP 号码验证",
+          "price": 3.09,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "Gmail 专注于垃圾.邮件 + 2FA",
+          "price": 15.11,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "Gmail ip随机 2012 - 2025. 带2fa-带手机号验证",
+          "price": 16.79,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "Gmail(新)- 登录全部",
+          "price": 7.07,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "grok-plus",
+          "title": "Grok Plus 1-3个月(24小时质保).",
+          "price": 30.31,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "grok-plus",
+          "title": "Grok Plus 1-3个月不质保",
+          "price": 33.94,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "icloud-plus",
+          "title": "韩国ID(iCloud)密保号",
+          "price": 6.9,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "icloud-plus",
+          "title": "美国(iCloud)密保号",
+          "price": 6.9,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "icloud-plus",
+          "title": "日本ID(iCloud)密保号",
+          "price": 6.9,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "icloud-plus",
+          "title": "台湾ID(iCloud)密保号",
+          "price": 6.9,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "icloud-plus",
+          "title": "香港ID(iCloud)密保号",
+          "price": 6.9,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "icloud-plus",
+          "title": "中国ID(iCloud)密保号",
+          "price": 6.9,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "netflix",
+          "title": "Netflix 高级 4K 插槽 1 个月(全保)",
+          "price": 16.88,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "netflix",
+          "title": "Netflix 高级版 10 天",
+          "price": 6.65,
+          "stockStatus": "low_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "netflix",
+          "title": "Netflix 高级版 5 天",
+          "price": 3.32,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "outlook-account",
+          "title": "Outlook 认证 - OAuth2 [ Graph ] 活跃期 12 - 36 个月 (随机跳过)",
+          "price": 0.08,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "outlook-account",
+          "title": "Outlook 认证 - OAuth2 [IMAP/POP3/GRAPH/SMTP] 活跃期 12-36 个月 100% 真实,无跳过",
+          "price": 0.11,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "outlook-account",
+          "title": "Outlook.com别名 OAuth2 [Graph/IMAP/POP3] | 已活跃 12-36 个月 | 100% 新账号 | 仅限 OAuth2 (购买",
+          "price": 0.03,
+          "stockStatus": "in_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-cdk-codex-gpt-otp",
+          "title": ".[CDK] 租用 Codex/GPT OTP 号码",
+          "price": 2.56,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-chatgpt-free-plan-googlemail-1-ip",
+          "title": "ChatGPT (Free Plan) @googlemail -免费试用有1个月优惠 - 试用资格需越南ip",
+          "price": 1.18,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-chatgpt-free-plan-googlemail-1-ip-2",
+          "title": "ChatGPT (Free Plan) @googlemail -免费试用有1个月优惠 - 试用需越南ip",
+          "price": 1.18,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gemini-ai-plus-12",
+          "title": "Gemini AI Plus自助充值 12个月(需要绑卡)-无质保",
+          "price": 13.47,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "x-gmail-gpt-ytb-capcut",
+          "title": "GMAIL 已有 GPT 试用、YTB 预置、CAPCUT",
+          "price": 9.45,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-id-api",
+          "title": "美国双重ID-api登录",
+          "price": 2.07,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-id-api-2",
+          "title": "香港双重ID-api登录",
+          "price": 2.07,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-id-api-3",
+          "title": "日本双重ID-api登录",
+          "price": 2.07,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-id-api-4",
+          "title": "台湾双重ID-api登录",
+          "price": 2.07,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-id-api-5",
+          "title": "中国双重ID-api登录",
+          "price": 2.07,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-muse-ai-10-token-2",
+          "title": "MUSE AI 10亿 TOKEN -质保2小时",
+          "price": 0.43,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-muse-ai-20-token-2",
+          "title": "MUSE AI 20亿token [质保2小时]",
+          "price": 0.59,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-muse-ai-40-token-mail-2",
+          "title": "Muse AI 40亿 Token - Mail 域名邮箱| 质保2小时",
+          "price": 0.71,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-telegram-91-api",
+          "title": "Telegram飞机号 | 91印度 | API接码登录 |一到五年",
+          "price": 3.26,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        }
+      ]
     }
   ]
 }

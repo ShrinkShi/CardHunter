@@ -1,0 +1,100 @@
+{
+  "shopId": "nikoers",
+  "shopName": "NikoCard",
+  "snapshots": [
+    {
+      "at": "2026-12-29T12:43:27.907Z",
+      "offers": [
+        {
+          "productId": "chatgpt-pro",
+          "title": "GPT Pro代充一个月 200$",
+          "price": 10,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "outlook-account",
+          "title": "Chatgpt Free 普号(hotmail 含快捷取件)",
+          "price": 0.3,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "outlook-account",
+          "title": "Outlook邮箱(含快捷取件)",
+          "price": 0.3,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-0-451311",
+          "title": "0刀虚拟卡(451311,不包任何业务,请测试后批量购买,开卡有成本,激活后无售后)",
+          "price": 3,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gpt-plus-150",
+          "title": "GPT正规冲 plus 一个月 150",
+          "price": 10,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "x-gpt-pro-100-5x",
+          "title": "GPT Pro 100刀 5x",
+          "price": 10,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T12:55:18.531Z",
+      "offers": [
+        {
+          "productId": "chatgpt-pro",
+          "title": "GPT Pro代充一个月 200$",
+          "price": 10,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "outlook-account",
+          "title": "Outlook邮箱(含快捷取件)",
+          "price": 0.3,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-0-451311",
+          "title": "0刀虚拟卡(451311,不包任何业务,请测试后批量购买,开卡有成本,激活后无售后)",
+          "price": 3,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-chatgpt-free-hotmail",
+          "title": "Chatgpt Free 普号(hotmail 含快捷取件)",
+          "price": 0.3,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-gpt-plus-150",
+          "title": "GPT正规冲 plus 一个月 150",
+          "price": 10,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "x-gpt-pro-100-5x",
+          "title": "GPT Pro 100刀 5x",
+          "price": 10,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        }
+      ]
+    }
+  ]
+}

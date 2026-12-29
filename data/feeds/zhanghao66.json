@@ -1,0 +1,818 @@
+{
+  "shop": {
+    "id": "zhanghao66",
+    "name": "账号66 批发店",
+    "domain": "zhanghao66.com",
+    "url": "https://zhanghao66.com",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "design",
+      "account",
+      "streaming",
+      "other",
+      "ai-api",
+      "software"
+    ],
+    "description": "账号66 批发店：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（52 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "recharge",
+      "account",
+      "auto",
+      "cdkey",
+      "invite"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:55:08.055Z"
+  },
+  "products": [],
+  "offers": [
+    {
+      "id": "offer-zhanghao66-622c5c49",
+      "productId": "x-gemini-pro1",
+      "title": "Gemini正规充值pro1个月成品账号( 反重力封禁可换,可用最新模型)",
+      "price": 70,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://zhanghao66.com/item/513",
+      "tags": [
+        "谷歌会员",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-6213dfeb",
+      "productId": "capcut-pro",
+      "title": "CapCut(国际剪映)个人版 pro 账号 1 个月会员",
+      "price": 10,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://zhanghao66.com/item/515",
+      "tags": [
+        "CapCut",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-f86f2768",
+      "productId": "x-grok-grok",
+      "title": "GROK 专属普号(没有会员的普通号 适合用来开通 grok 会员)",
+      "price": 5,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/285",
+      "tags": [
+        "GROK-推特X-cursor",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-e4283e85",
+      "productId": "claude-pro",
+      "title": "Claude pro【官方直充|月卡|风控变低,但请看清楚商品介绍】",
+      "price": 130,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://zhanghao66.com/item/46",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-702fc9db",
+      "productId": "gmail-account",
+      "title": "Gmail 邮箱 · 有2FA+恢复邮箱 | 2005-2015老号 · 适合广告/开发/养号",
+      "price": 33.37,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://zhanghao66.com/item/1071",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-d851f6b4",
+      "productId": "gmail-account",
+      "title": "Gmail 邮箱 · 有2FA | 3-7天老号 · 人工注册 · 混合IP",
+      "price": 11.66,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://zhanghao66.com/item/1072",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-69bcab9c",
+      "productId": "gmail-account",
+      "title": "Gmail 邮箱 · 有2FA+恢复邮箱 | 2020-2025老号 · 多业务通用",
+      "price": 18.63,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://zhanghao66.com/item/1073",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-4b41df8c",
+      "productId": "chatgpt-plus",
+      "title": "GPT PLUS",
+      "price": 114,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://zhanghao66.com/item/51",
+      "tags": [
+        "GPT（pro额度全体翻倍）",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-f08da1c6",
+      "productId": "gmail-account",
+      "title": "Gmail 邮箱 · 有2FA | 3天老号 · 干净号 · 混合IP",
+      "price": 9.65,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://zhanghao66.com/item/1076",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-27be34af",
+      "productId": "gmail-account",
+      "title": "Gmail 邮箱 · 无2FA | 新号 · 发信/社媒可用 · 存活久",
+      "price": 8.04,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/1077",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-5b66e0f0",
+      "productId": "gmail-account",
+      "title": "Gmail 邮箱 · 无2FA | 新号 · 干净 · 高质量",
+      "price": 6.43,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/1078",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-9494b8b9",
+      "productId": "gmail-account",
+      "title": "Gmail 邮箱 · 有2FA | 新号 · 干净号 · 混合IP",
+      "price": 6.57,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/1079",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-499b78b3",
+      "productId": "gmail-account",
+      "title": "Gmail 邮箱 · 有2FA · 应用专用密码+接口回调 | 新号 · 干净号",
+      "price": 19.97,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/1080",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-b2aca61f",
+      "productId": "gmail-account",
+      "title": "Gmail 邮箱 · 有2FA | 新号 · 高质量 · 混合IP",
+      "price": 10.05,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/1081",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-e2c62fb1",
+      "productId": "x-gmail-2fa-10-youtube",
+      "title": "Gmail 邮箱 · 有2FA | 越南10天老号 · 适合YouTube/群发",
+      "price": 8.71,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://zhanghao66.com/item/1082",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-c57d03a7",
+      "productId": "gmail-account",
+      "title": "Gmail 邮箱 · 有2FA · 备用验证码+应用专用密码 | 7天老号 · 混合IP",
+      "price": 14.61,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://zhanghao66.com/item/1083",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-7c04d6db",
+      "productId": "x-grok-plus-7",
+      "title": "grok 一个月 plus 成品账号(质保7天)",
+      "price": 45,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://zhanghao66.com/item/1089",
+      "tags": [
+        "GROK-推特X-cursor",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-881c7865",
+      "productId": "chatgpt-plus",
+      "title": "已过接码--GPT Plus 一个月成品账号",
+      "price": 75,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://zhanghao66.com/item/84",
+      "tags": [
+        "GPT（pro额度全体翻倍）",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-7821eb65",
+      "productId": "claude-pro",
+      "title": "Claude pro 1个月官方直充免k美区成品账号(稳定)",
+      "price": 240,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://zhanghao66.com/item/597",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-d668c2b8",
+      "productId": "chatgpt-plus",
+      "title": "需自行解决接码--GPT Plus 一个月成品账号",
+      "price": 65,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://zhanghao66.com/item/1114",
+      "tags": [
+        "GPT（pro额度全体翻倍）",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-3ed38fee",
+      "productId": "cursor-pro",
+      "title": "Super Grok 3月 CDK (旧版丨非3合1)仅Grok 用不了cursor和推特会员",
+      "price": 299,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://zhanghao66.com/item/1119",
+      "tags": [
+        "GROK-推特X-cursor",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-2f8a5475",
+      "productId": "x-0aa8cc21",
+      "title": "已升级全自动激活站 全自动谷歌登录扫码反重力/扫码认证",
+      "price": 18,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/629",
+      "tags": [
+        "谷歌会员",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-9c378278",
+      "productId": "youtube-premium",
+      "title": "YouTube premium会员- 月费cdk",
+      "price": 50,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://zhanghao66.com/item/378",
+      "tags": [
+        "youtube-油管",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-118c699c",
+      "productId": "x-muse-10-300-1",
+      "title": "muse成品账号|10/300亿额度|仅质保发货后1小时内",
+      "price": 10,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://zhanghao66.com/item/442",
+      "tags": [
+        "muse AI",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-e8bb5842",
+      "productId": "x-gemini-ulrta20x-5x",
+      "title": "Gemini ulrta20x官方代开通(5x已下架)",
+      "price": 1350,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/701",
+      "tags": [
+        "谷歌会员",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-b6414e2f",
+      "productId": "x-045b2bbb",
+      "title": "人工发货测试勿下单",
+      "price": 1,
+      "stock": 9999853,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://zhanghao66.com/item/712",
+      "tags": [
+        "测试"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-15755741",
+      "productId": "x-codex-20-80-3-100",
+      "title": "CodeX 实卡接码|20-80 天有效|一码基本能绑 3 个|不保证 100% 成功|不退款",
+      "price": 9.9,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/220",
+      "tags": [
+        "GPT（pro额度全体翻倍）",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-a301b22a",
+      "productId": "x-0bba0c6a",
+      "title": "测试商品预定",
+      "price": 0.1,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/753",
+      "tags": [
+        "测试",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-35c903a0",
+      "productId": "cursor-pro",
+      "title": "Grok·X推特·Cursor 8 美刀三合一订阅 Plus 月卡",
+      "price": 49,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/499",
+      "tags": [
+        "GROK-推特X-cursor",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-fe7b8ac5",
+      "productId": "cursor-pro",
+      "title": "Grok·X·Cursor 三合一订阅 30美刀 Premium 月卡",
+      "price": 200,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/501",
+      "tags": [
+        "GROK-推特X-cursor",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-72e63c02",
+      "productId": "x-kyc-24",
+      "title": "kyc认证(身份认证)24 小时全自动几分钟秒完成",
+      "price": 59,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/762",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-3dd5d0ad",
+      "productId": "chatgpt-pro-5x",
+      "title": "ChatGPT 5X 100 美刀官方充值",
+      "price": 580,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://zhanghao66.com/item/267",
+      "tags": [
+        "GPT（pro额度全体翻倍）",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-9bd4c244",
+      "productId": "gemini-advanced",
+      "title": "Gemini Pro代开通",
+      "price": 100,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/1039",
+      "tags": [
+        "谷歌会员",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-e3ca5440",
+      "productId": "x-7-ios-pc-c",
+      "title": "注册满7天iOS/PC全新谷歌随机地区邮箱(c料首选不罚站)",
+      "price": 9,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/546",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-276fa128",
+      "productId": "x-ulrta-team-5x",
+      "title": "请下预定单 反重力 ulrta 企业team版母号 5x 额度(包反重力首登)",
+      "price": 560,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "invite",
+      "url": "https://zhanghao66.com/item/1084",
+      "tags": [
+        "谷歌会员",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-40f46720",
+      "productId": "x-claude-max5x-20x-ios",
+      "title": "Claude MAX5x/20x IOS 渠道官方订阅到你账号",
+      "price": 800,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://zhanghao66.com/item/127",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-1acb4634",
+      "productId": "gmail-account",
+      "title": "超高权重谷歌邮箱",
+      "price": 15,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/155",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-8f0dc17b",
+      "productId": "canva-pro",
+      "title": "CANVA PRO SLOT年费会员代开通(质保1年)",
+      "price": 88,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://zhanghao66.com/item/172",
+      "tags": [
+        "设计类AI"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-9f0673c2",
+      "productId": "x-kling-ai-standard-1-660-1000-2",
+      "title": "Kling可灵 AI Standard 账号 1 个月 — 660–1000 积分(质保 2 天)",
+      "price": 40,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://zhanghao66.com/item/752",
+      "tags": [
+        "可灵",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-7fd6a6cd",
+      "productId": "x-chatgpt-200",
+      "title": "ChatGPT 200 美刀官方充值",
+      "price": 980,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://zhanghao66.com/item/268",
+      "tags": [
+        "GPT（pro额度全体翻倍）",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-8cda9403",
+      "productId": "cursor-pro",
+      "title": "Grok·X·Cursor 三合一订阅 100美刀 Super 月卡",
+      "price": 688,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/502",
+      "tags": [
+        "GROK-推特X-cursor",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-9d9dedc1",
+      "productId": "chatgpt-pro-50x",
+      "title": "最新ChatGPT 50X 500 美刀官方充值",
+      "price": 3088,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://zhanghao66.com/item/348",
+      "tags": [
+        "GPT（pro额度全体翻倍）"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-f608e33d",
+      "productId": "cursor-pro",
+      "title": "Grok·X·Cursor 三合一订阅 200美刀 Ultra 月卡",
+      "price": 1350,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/503",
+      "tags": [
+        "GROK-推特X-cursor",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-05432243",
+      "productId": "chatgpt-go",
+      "title": "GPT GO 官方直充月卡",
+      "price": 34,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://zhanghao66.com/item/152",
+      "tags": [
+        "GPT（pro额度全体翻倍）",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-70aba507",
+      "productId": "chatgpt-plus",
+      "title": "ChatGPT 年PLUS会员 官方代充值",
+      "price": 1330,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://zhanghao66.com/item/269",
+      "tags": [
+        "GPT（pro额度全体翻倍）",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-3f3e6712",
+      "productId": "gmail-account",
+      "title": "普通谷歌邮箱(登录需要扫码/接码)",
+      "price": 1,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/1069",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-055d361e",
+      "productId": "x-rt-100-30",
+      "title": "谷歌过了反重力接码和提出rt的普邮【100%通过,不用再扫码,包二扫,三扫(仅下单30 分钟内)】",
+      "price": 53,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/777",
+      "tags": [
+        "谷歌会员",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-0553b61a",
+      "productId": "x-gpt-2",
+      "title": "GPT专属邮箱普号|非日抛,适合个人长期使用 | 美国家宽注册 | 质保首登|稳定|带快速取件地址",
+      "price": 5,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/213",
+      "tags": [
+        "GPT（pro额度全体翻倍）",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-e7fb1c35",
+      "productId": "cursor-pro",
+      "title": "X premiun 一年 (旧版不是最新三合一)纯粹蓝v会员和权益(用不了 grok和cursor)",
+      "price": 400,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/512",
+      "tags": [
+        "GROK-推特X-cursor",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-e9bb8b3e",
+      "productId": "x-100",
+      "title": "谷歌长效接码(选对100% 来码,无售后)",
+      "price": 3,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://zhanghao66.com/item/509",
+      "tags": [
+        "谷歌会员",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-4f3aa533",
+      "productId": "chatgpt-codex-credits",
+      "title": "ChatGPT的Codex 点数充值",
+      "price": 80,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://zhanghao66.com/item/510",
+      "tags": [
+        "GPT（pro额度全体翻倍）",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    },
+    {
+      "id": "offer-zhanghao66-ac90b956",
+      "productId": "microsoft-365",
+      "title": "Microsoft Office 365 plus 成品账号-12 个月",
+      "price": 8,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://zhanghao66.com/item/489",
+      "tags": [
+        "Microsoft",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:08.055Z"
+    }
+  ],
+  "full": true
+}

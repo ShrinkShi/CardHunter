@@ -1092,6 +1092,284 @@
           "delivery": "unknown"
         }
       ]
+    },
+    {
+      "at": "2026-12-29T12:55:13.815Z",
+      "offers": [
+        {
+          "productId": "api-relay-credit",
+          "title": "中转站额度 / 1000刀",
+          "price": 1000,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "api-relay-credit",
+          "title": "中转站额度 / 100刀",
+          "price": 100,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "api-relay-credit",
+          "title": "中转站额度 / 10刀",
+          "price": 10,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "api-relay-credit",
+          "title": "中转站额度 / 1刀",
+          "price": 1,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "api-relay-credit",
+          "title": "中转站额度 / 50刀",
+          "price": 50,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "chatgpt-codex-credits",
+          "title": "Codex 点数充值 / 250 点",
+          "price": 73,
+          "stockStatus": "low_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-codex-credits",
+          "title": "Codex 点数充值 / 2500 点",
+          "price": 275,
+          "stockStatus": "low_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-codex-credits",
+          "title": "Codex 点数充值 / 500 点",
+          "price": 142,
+          "stockStatus": "low_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-codex-credits",
+          "title": "Codex 点数充值 / 5000 点",
+          "price": 680,
+          "stockStatus": "low_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-go",
+          "title": "ChatGPT Go 直充一个月·质保订阅",
+          "price": 35,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus 代充一个月·官方直充·质保订阅",
+          "price": 125,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 100 代充一个月·质保订阅",
+          "price": 680,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 200 代充一个月·质保订阅·可续费",
+          "price": 1200,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT Pro 500 代充一个月·质保订阅",
+          "price": 3150,
+          "stockStatus": "low_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-max",
+          "title": "Claude 一个月Claude Max 充值",
+          "price": 950,
+          "stockStatus": "out_of_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-pro",
+          "title": "Claude Pro 成品号(已过KYC,不带IP)",
+          "price": 249,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "claude-pro",
+          "title": "Claude Pro 代充一个月(需已过KYC)",
+          "price": 160,
+          "stockStatus": "out_of_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "claude-ultra",
+          "title": "Claude 一个月Claude Ultra充值",
+          "price": 1850,
+          "stockStatus": "out_of_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini Pro 3个月协议充(一次卡)",
+          "price": 8.8,
+          "stockStatus": "out_of_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini Pro 正价代充一个月(质保订阅)",
+          "price": 140,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "gemini-plus",
+          "title": "Gemini Plus 正价代充一个月(质保订阅)",
+          "price": 35,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "gemini-ultra-20x",
+          "title": "Gemini Ultra 20x 正价代充一个月(质保订阅)",
+          "price": 1350,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "gemini-ultra-5x",
+          "title": "Gemini Ultra 5x 正价代充一个月(质保订阅)",
+          "price": 680,
+          "stockStatus": "in_stock",
+          "delivery": "recharge"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "谷歌邮箱账号(全新 Gmail,随机地区)",
+          "price": 8.8,
+          "stockStatus": "low_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "grok-plus",
+          "title": "美区 Grok Plus CDK · 1 个月",
+          "price": 51,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "grok-plus",
+          "title": "美区 Grok Plus CDK · 1 年",
+          "price": 555,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "grok-premium",
+          "title": "美区 Grok Premium CDK · 1 个月",
+          "price": 200,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "grok-premium",
+          "title": "美区 Grok Premium CDK · 1 年",
+          "price": 2080,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "grok-super",
+          "title": "美区 Grok Super CDK · 1 个月",
+          "price": 660,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "grok-ultra",
+          "title": "美区 Grok Ultra CDK · 1 个月",
+          "price": 1288,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "outlook-account",
+          "title": "全新微软长效Outlook邮箱",
+          "price": 0.8,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "outlook-account",
+          "title": "Claude普号 Outlook邮箱(未过KYC)",
+          "price": 7,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "x-22-24-3",
+          "title": "人机邮箱 普号22-24年(需申诉)",
+          "price": 1.5,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "x-22-24-4",
+          "title": "人机邮箱 美区普号22-24年(需申诉)",
+          "price": 2.5,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "x-74b6c9e7",
+          "title": "谷歌账号注册 · 人工协助",
+          "price": 88,
+          "stockStatus": "in_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-bcf69fad",
+          "title": "猫咔代理",
+          "price": 188,
+          "stockStatus": "low_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "x-claude-kyc-2",
+          "title": "Claude 账号(已过KYC,全新独享普号)",
+          "price": 90,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-claude-kyc-3",
+          "title": "Claude 过 KYC 服务(需自备链接)",
+          "price": 100,
+          "stockStatus": "out_of_stock",
+          "delivery": "unknown"
+        },
+        {
+          "productId": "x-openai-codex-2",
+          "title": "短效接码 OpenAI Codex 接码",
+          "price": 1.5,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        }
+      ]
     }
   ]
 }

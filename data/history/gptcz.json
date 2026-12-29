@@ -41,6 +41,46 @@
           "delivery": "cdkey"
         }
       ]
+    },
+    {
+      "at": "2026-12-29T12:55:15.179Z",
+      "offers": [
+        {
+          "productId": "chatgpt-plus",
+          "title": "ChatGPT Plus 单月自助卡密",
+          "price": 115,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT PRO 100",
+          "price": 650,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT PRO 200",
+          "price": 1050,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-pro",
+          "title": "ChatGPT PRO 500",
+          "price": 3150,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-chatgpt-code",
+          "title": "ChatGPT Code接码自助卡密",
+          "price": 4,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        }
+      ]
     }
   ]
 }

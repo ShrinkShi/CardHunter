@@ -56,6 +56,9 @@ export function parseKamiStock(stock: unknown, inventoryHidden: unknown): number
   if (typeof stock === "string") {
     const trimmed = stock.trim();
     if (!trimmed) return null;
+    // 已售罄 / 缺货类文字 → 0（缺货）
+    if (/已售罄|售罄|售完|缺货|缺貨|无货|無貨|下架|已下架/.test(trimmed)) return 0;
+    // 充足类文字 → 数量未知（状态按上架情况）
     if (/充足|充足库存|无限|大量/.test(trimmed)) return null;
     const parsed = Number.parseFloat(trimmed);
     if (Number.isFinite(parsed)) return Math.max(0, Math.round(parsed));

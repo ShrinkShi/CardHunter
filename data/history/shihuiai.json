@@ -1,0 +1,282 @@
+{
+  "shopId": "shihuiai",
+  "shopName": "实惠AI批发网",
+  "snapshots": [
+    {
+      "at": "2026-12-29T12:43:28.902Z",
+      "offers": [
+        {
+          "productId": "api-relay-credit",
+          "title": "中转 100美金API额度",
+          "price": 100,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "api-relay-credit",
+          "title": "中转 20美金API额度",
+          "price": 20,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "api-relay-credit",
+          "title": "中转 5美金API额度",
+          "price": 5,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "官网登录 GPT Plus 成品号 独享月会员",
+          "price": 105,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "国内直连号池站 ChatGPT Plus 一次性额度加量包($10总流量·用完即止·7天有效)兑换码",
+          "price": 9.9,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "国内直连号池站 ChatGPT Plus 月会员($5/天·月享$150·在期赠Grok)兑换码",
+          "price": 45,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "国内直连号池站 ChatGPT Plus 周会员($5/天·7天享$35)兑换码",
+          "price": 45,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "国内直连号池站 Gemini Pro 月会员($10/天·月享$300·在期赠Grok)兑换码",
+          "price": 35,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini Pro 3/6/18个月会员 可用4代模型",
+          "price": 45,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "谷歌 Antigravity 反重力普号(未开会员)|已设置好一切 开箱即用|发谷歌邮箱+RT凭证|已过反重力验证|支持 4 Hydrogen / Opus 4",
+          "price": 35,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "谷歌邮箱 26年 带2fa 随机地区",
+          "price": 7.9,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "谷歌邮箱 26年邮箱 带2fa 美区",
+          "price": 8.5,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "outlook-account",
+          "title": "日本微软 Outlook.jp邮箱|已注册一年以上|高质量适合各类业务|附 OAuth2 令牌|支持 IMAP / POP",
+          "price": 0.8,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-2-api-gemini-api",
+          "title": "中转 2美金API额度 Gemini 源头自营中转API",
+          "price": 2,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-20-25-2fa",
+          "title": "谷歌老邮箱 20-25年 带2fa 随机地区",
+          "price": 9.5,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-claude-6-90",
+          "title": "国内直连号池站 Claude 尝鲜额度包($6美金额度·90天有效)兑换码",
+          "price": 9.9,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-gpt-plus-gemini-pro-450-11-grok",
+          "title": "国内直连号池站 GPT Plus + Gemini Pro 双旗舰月会员(月享$450·立省¥11·在期赠Grok)兑换码",
+          "price": 69,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-mail-com",
+          "title": "长效 mail.com 邮箱|稳定耐用|注册信息齐全",
+          "price": 1,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-pro",
+          "title": "反重力/反代专用 反重力Pro会员 【所有模型全支持】已经设置好一切,开箱即用 带凭证可一键导入",
+          "price": 65,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T12:55:19.204Z",
+      "offers": [
+        {
+          "productId": "api-relay-credit",
+          "title": "中转 100美金API额度",
+          "price": 100,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "api-relay-credit",
+          "title": "中转 20美金API额度",
+          "price": 20,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "api-relay-credit",
+          "title": "中转 5美金API额度",
+          "price": 5,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "chatgpt-plus",
+          "title": "官网登录 GPT Plus 成品号 独享月会员",
+          "price": 105,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "gemini-advanced",
+          "title": "Gemini Pro 3/6/18个月会员 可用4代模型",
+          "price": 45,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "谷歌 Antigravity 反重力普号(未开会员)|已设置好一切 开箱即用|发谷歌邮箱+RT凭证|已过反重力验证|支持 4 Hydrogen / Opus 4",
+          "price": 35,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "谷歌邮箱 26年 带2fa 随机地区",
+          "price": 7.9,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "谷歌邮箱 26年邮箱 带2fa 美区",
+          "price": 8.5,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "outlook-account",
+          "title": "日本微软 Outlook.jp邮箱|已注册一年以上|高质量适合各类业务|附 OAuth2 令牌|支持 IMAP / POP",
+          "price": 0.8,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-2-api-gemini-api",
+          "title": "中转 2美金API额度 Gemini 源头自营中转API",
+          "price": 2,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-20-25-2fa",
+          "title": "谷歌老邮箱 20-25年 带2fa 随机地区",
+          "price": 9.5,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-chatgpt-plus-10-7",
+          "title": "国内直连号池站 ChatGPT Plus 一次性额度加量包($10总流量·用完即止·7天有效)兑换码",
+          "price": 9.9,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-chatgpt-plus-5-150-grok",
+          "title": "国内直连号池站 ChatGPT Plus 月会员($5/天·月享$150·在期赠Grok)兑换码",
+          "price": 45,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-chatgpt-plus-5-7-35",
+          "title": "国内直连号池站 ChatGPT Plus 周会员($5/天·7天享$35)兑换码",
+          "price": 45,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-claude-6-90",
+          "title": "国内直连号池站 Claude 尝鲜额度包($6美金额度·90天有效)兑换码",
+          "price": 9.9,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-gemini-pro-10-300-grok",
+          "title": "国内直连号池站 Gemini Pro 月会员($10/天·月享$300·在期赠Grok)兑换码",
+          "price": 35,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-gpt-plus-gemini-pro-450-11-grok",
+          "title": "国内直连号池站 GPT Plus + Gemini Pro 双旗舰月会员(月享$450·立省¥11·在期赠Grok)兑换码",
+          "price": 69,
+          "stockStatus": "in_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "x-mail-com",
+          "title": "长效 mail.com 邮箱|稳定耐用|注册信息齐全",
+          "price": 1,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-pro",
+          "title": "反重力/反代专用 反重力Pro会员 【所有模型全支持】已经设置好一切,开箱即用 带凭证可一键导入",
+          "price": 65,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        }
+      ]
+    }
+  ]
+}

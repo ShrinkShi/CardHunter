@@ -28,9 +28,23 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T12:08:58.083Z"
+    "lastCheckedAt": "2026-12-29T12:54:23.986Z"
   },
-  "products": [],
+  "products": [
+    {
+      "id": "x-free-codex-rt-json",
+      "name": "free Codex 授權 RT & Json",
+      "category": "other",
+      "aliases": [
+        "free Codex 授權 RT & Json",
+        "🎯free Codex 授權 RT & Json"
+      ],
+      "description": "质保首登。 僅在購買後2個小時訂單， 如果你購買後出現問題請及時告聯繫客服處理退貨",
+      "tags": [
+        "自动采集"
+      ]
+    }
+  ],
   "offers": [
     {
       "id": "offer-burstpro-eb13e5af",
@@ -45,7 +59,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-7631507b",
@@ -60,7 +74,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-2dd548f3",
@@ -75,7 +89,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-764d9cfe",
@@ -90,7 +104,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-ca796bf7",
@@ -105,7 +119,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-ee5dcfa6",
@@ -120,7 +134,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-ab19db69",
@@ -135,7 +149,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-2f83e9a2",
@@ -150,7 +164,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-e994710e",
@@ -165,7 +179,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-4ad0902f",
@@ -180,7 +194,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-9cccb402",
@@ -195,11 +209,11 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
-      "id": "offer-burstpro-39a07281",
-      "productId": "outlook-account",
+      "id": "offer-burstpro-2f2d859b",
+      "productId": "x-free-codex-rt-json",
       "title": "free Codex 授權 RT & Json / outlook信箱 代RT Json 正常",
       "price": 0.5,
       "stock": 0,
@@ -210,11 +224,11 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
-      "id": "offer-burstpro-129c4769",
-      "productId": "outlook-account",
+      "id": "offer-burstpro-9c51b403",
+      "productId": "x-free-codex-rt-json",
       "title": "free Codex 授權 RT & Json / 尚未電話驗證可使用網頁版-outlook信箱 代AT Json 正常郵箱API可能無法接碼,同意在下單",
       "price": 0.15,
       "stock": 0,
@@ -225,7 +239,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-1f74546b",
@@ -240,7 +254,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-b1317ea1",
@@ -255,7 +269,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-0d8b14ac",
@@ -270,7 +284,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-c5306806",
@@ -285,7 +299,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-f0b5198c",
@@ -300,7 +314,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-58c3741d",
@@ -315,7 +329,7 @@
         "ChatGPT",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-fa069a70",
@@ -330,7 +344,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-035b3cf4",
@@ -345,7 +359,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-333f8b01",
@@ -360,7 +374,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-a5a99f91",
@@ -375,7 +389,7 @@
         "claude",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-b720ff75",
@@ -390,7 +404,7 @@
         "claude",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-5f46c30f",
@@ -405,7 +419,7 @@
         "claude",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-b795891f",
@@ -420,14 +434,14 @@
         "SMS接碼服務",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-9b106944",
       "productId": "outlook-account",
       "title": "Outlook-令牌长效(已授权oauth2,IMAP GRAPH) / IMAP_Graph 双令牌通用",
       "price": 0.12,
-      "stock": 181028,
+      "stock": 180405,
       "stockStatus": "in_stock",
       "delivery": "cdkey",
       "url": "https://burstpro-ai.online/products/upstream-1-7-1779638100765",
@@ -435,7 +449,7 @@
         "outlook hotmail 微软邮箱批发",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-25298c96",
@@ -450,7 +464,7 @@
         "outlook hotmail 微软邮箱批发",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-4c29f69a",
@@ -465,14 +479,14 @@
         "outlook hotmail 微软邮箱批发",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-33e529e2",
       "productId": "outlook-account",
       "title": "注册收件专用-outlook子邮箱-令牌长效_IMAP *注意該格式:邮箱----密码----令牌----client_id(令牌跟client_id位子) /",
       "price": 0.06,
-      "stock": 226126,
+      "stock": 226117,
       "stockStatus": "in_stock",
       "delivery": "auto",
       "url": "https://burstpro-ai.online/products/upstream-1-8-1779638816108",
@@ -480,7 +494,7 @@
         "outlook hotmail 微软邮箱批发",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-33e529e2",
@@ -495,7 +509,7 @@
         "outlook hotmail 微软邮箱批发",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-33e529e2",
@@ -510,7 +524,7 @@
         "outlook hotmail 微软邮箱批发",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-4b832502",
@@ -525,14 +539,14 @@
         "outlook hotmail 微软邮箱批发",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-d490b423",
       "productId": "outlook-account",
       "title": "hotmail-令牌长效-已绑辅邮(已授权oauth2,IMAP GRAPH)",
       "price": 0.14,
-      "stock": 211799,
+      "stock": 211790,
       "stockStatus": "in_stock",
       "delivery": "cdkey",
       "url": "https://burstpro-ai.online/products/upstream-1-13-1779638817472",
@@ -540,7 +554,7 @@
         "outlook hotmail 微软邮箱批发",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-30fee5a5",
@@ -555,7 +569,7 @@
         "outlook hotmail 微软邮箱批发",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-befc8e7b",
@@ -570,7 +584,7 @@
         "outlook hotmail 微软邮箱批发",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-97fcac97",
@@ -585,7 +599,7 @@
         "outlook hotmail 微软邮箱批发",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-89182348",
@@ -600,7 +614,7 @@
         "Paypal",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-8918ac4d",
@@ -615,7 +629,7 @@
         "Paypal",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-8918a790",
@@ -630,7 +644,7 @@
         "Paypal",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-8918a78f",
@@ -645,7 +659,7 @@
         "Paypal",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-8918b054",
@@ -660,7 +674,7 @@
         "Paypal",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-89182bcd",
@@ -675,7 +689,7 @@
         "Paypal",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-19ea9ac4",
@@ -690,7 +704,7 @@
         "Paypal",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     },
     {
       "id": "offer-burstpro-9859b1f5",
@@ -705,7 +719,7 @@
         "ChatGPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T12:08:58.083Z"
+      "updatedAt": "2026-12-29T12:54:23.986Z"
     }
   ],
   "full": true

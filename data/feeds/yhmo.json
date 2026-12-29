@@ -1,0 +1,110 @@
+{
+  "shop": {
+    "id": "yhmo",
+    "name": "yh-mo 店铺",
+    "domain": "yh-mo.xyz",
+    "url": "https://yh-mo.xyz",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "account",
+      "other"
+    ],
+    "description": "yh-mo 店铺：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（5 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "account",
+      "cdkey",
+      "auto"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:55:06.385Z"
+  },
+  "products": [],
+  "offers": [
+    {
+      "id": "offer-yhmo-b9677e4d",
+      "productId": "gemini-advanced",
+      "title": "渠道五 Gemini pro 小米真机协议3个月成品号(随机地区,22-26年账号)",
+      "price": 16.5,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://yh-mo.xyz/item/53",
+      "tags": [
+        "gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:06.385Z"
+    },
+    {
+      "id": "offer-yhmo-e8a5d3e7",
+      "productId": "x-3-pro-json",
+      "title": "反重力小米真机协议3个月 pro成品号(JSON文件,带账号信息。随机地区,包首登)",
+      "price": 20,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://yh-mo.xyz/item/52",
+      "tags": [
+        "gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:06.385Z"
+    },
+    {
+      "id": "offer-yhmo-765a7922",
+      "productId": "x-cdkey-1-json",
+      "title": "反重力自助验证 cdkey (1次)可下载JSON凭证",
+      "price": 18,
+      "stock": 78,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://yh-mo.xyz/item/36",
+      "tags": [
+        "gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:06.385Z"
+    },
+    {
+      "id": "offer-yhmo-4bdeb4ba",
+      "productId": "x-1c9edf2a",
+      "title": "反重力普号邮箱,没订阅,只过了反重力",
+      "price": 23,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://yh-mo.xyz/item/33",
+      "tags": [
+        "gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:06.385Z"
+    },
+    {
+      "id": "offer-yhmo-f4a344d6",
+      "productId": "x-3-cdkey-1-1",
+      "title": "小米真机协议3个月 cdkey (1次)包含绑卡1次",
+      "price": 10,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://yh-mo.xyz/item/51",
+      "tags": [
+        "gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:55:06.385Z"
+    }
+  ],
+  "full": true
+}

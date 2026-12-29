@@ -121,6 +121,70 @@
       "platform": "kami",
       "enabled": true,
       "note": "Kami 风格卡密站"
+    },
+    {
+      "id": "yuebing",
+      "name": "月饼科技社",
+      "baseUrl": "https://fk.ybkjs.top",
+      "platform": "kami",
+      "enabled": true,
+      "note": "Kami 风格卡密站；AI 会员拼车 / 成品号"
+    },
+    {
+      "id": "nikoers",
+      "name": "NikoCard",
+      "baseUrl": "https://nikoers.com",
+      "platform": "kami",
+      "enabled": true,
+      "note": "Kami 风格卡密站"
+    },
+    {
+      "id": "shopcardai",
+      "name": "ShopCard AI",
+      "baseUrl": "https://shopcardai.click",
+      "platform": "kami",
+      "enabled": true,
+      "note": "Kami 风格卡密站"
+    },
+    {
+      "id": "shihuiai",
+      "name": "实惠AI批发网",
+      "baseUrl": "https://shihuiai.cn",
+      "platform": "kami",
+      "enabled": true,
+      "note": "Kami 风格卡密站；AI 账号批发"
+    },
+    {
+      "id": "talkai",
+      "name": "ai-buy",
+      "baseUrl": "https://talkai.cyou",
+      "platform": "kami",
+      "enabled": true,
+      "note": "Kami 风格卡密站；AI 订阅充值卡密"
+    },
+    {
+      "id": "web3chirou",
+      "name": "蔚莱云 Ai",
+      "baseUrl": "https://web3chirou.com",
+      "platform": "kami",
+      "enabled": true,
+      "note": "Kami 风格卡密站；跨境账号 / AI 代充"
+    },
+    {
+      "id": "yhmo",
+      "name": "yh-mo 店铺",
+      "baseUrl": "https://yh-mo.xyz",
+      "platform": "kami",
+      "enabled": true,
+      "note": "Kami 风格卡密站"
+    },
+    {
+      "id": "zhanghao66",
+      "name": "账号66 批发店",
+      "baseUrl": "https://zhanghao66.com",
+      "platform": "kami",
+      "enabled": true,
+      "note": "Kami 风格卡密站；AI 账号批发"
     }
   ]
 }

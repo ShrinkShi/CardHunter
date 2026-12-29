@@ -116,6 +116,15 @@ function pickByTierWords(candidates: string[], spec: string, names: Map<string, 
 }
 
 /**
+ * 标题含这些词时，不归入任何标准商品（生成自定义商品）：
+ * - 第三方号池 / 额度包 / 加量包 / 镜像站等"服务类"商品，不是官方订阅本身；
+ * - ChatGPT Free 普号 / free plan 账号；
+ * - Codex 授权（RT / JSON）类商品。
+ */
+const NON_STANDARD_TITLE_RE =
+  /号池|號池|加量包|额度包|額度包|流量包|一次性额度|镜像站|鏡像站|chatgpt\s*\(?\s*free|chatgpt\s*free|gpt\s*普号|chatgpt\s*普号|free\s*plan|codex.{0,8}(授權|授权|rt\b|json)/i;
+
+/**
  * 自动把（标题 + 规格）解析为标准商品 id；无法高置信度判断时返回 null（由调用方生成自定义商品）。
  * 证据优先级：规格唯一命中 > 专属多倍档位标准商品 > 标题唯一命中 > 规格档位词消歧。
  */
@@ -125,6 +134,7 @@ export function resolveStandardProduct(
   ctx: DatasetContext,
   names: Map<string, string>,
 ): string | null {
+  if (NON_STANDARD_TITLE_RE.test(rawTitle)) return null;
   const exists = (id: string) => ctx.existingProductIds.has(id);
   const titleMatches = matchAllStandardProducts(rawTitle).filter(exists);
   const nameOf = (id: string) => names.get(id) ?? "";

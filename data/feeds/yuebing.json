@@ -1,0 +1,939 @@
+{
+  "shop": {
+    "id": "yuebing",
+    "name": "月饼科技社",
+    "domain": "fk.ybkjs.top",
+    "url": "https://fk.ybkjs.top",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "streaming",
+      "ai-subscription",
+      "account",
+      "ai-api",
+      "learning",
+      "other"
+    ],
+    "description": "月饼科技社：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（60 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "auto",
+      "account",
+      "invite",
+      "recharge"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:54:56.750Z"
+  },
+  "products": [],
+  "offers": [
+    {
+      "id": "offer-yuebing-7226bf5a",
+      "productId": "disney-plus",
+      "title": "Disney+ 三人拼车",
+      "price": 30,
+      "stock": 21,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/12",
+      "tags": [
+        "迪士尼Disney",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-ccf13dc2",
+      "productId": "claude-pro",
+      "title": "Claude Pro-三人车",
+      "price": 50,
+      "stock": 29,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/13",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-f9ced15f",
+      "productId": "netflix",
+      "title": "NETFLIX独立车位",
+      "price": 30,
+      "stock": 161,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/15",
+      "tags": [
+        "奈飞Netflix",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-51e90c72",
+      "productId": "x-b0b5befa",
+      "title": "优质 满年谷歌账号",
+      "price": 30,
+      "stock": 552,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://fk.ybkjs.top/item/16",
+      "tags": [
+        "Google 邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-d66ca7dc",
+      "productId": "gmail-account",
+      "title": "稳定 个人谷歌Gmail邮箱(类型3.注册满3个月.链接可用7天)",
+      "price": 20,
+      "stock": 539,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/17",
+      "tags": [
+        "Google 邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-b981a5f9",
+      "productId": "x-gemini-2-5-pro-apikey",
+      "title": "gemini 2.5 pro 官网apikey",
+      "price": 10,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/23",
+      "tags": [
+        "API key",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-e3ecc431",
+      "productId": "perplexity-pro",
+      "title": "perplexity-年卡-独享",
+      "price": 300,
+      "stock": 1000,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/24",
+      "tags": [
+        "perplexity pro",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-3494cbe6",
+      "productId": "perplexity-pro",
+      "title": "perplexity pro-两年卡-独享",
+      "price": 400,
+      "stock": 349,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/25",
+      "tags": [
+        "perplexity pro",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-392446cb",
+      "productId": "perplexity-pro",
+      "title": "perplexity pro-永久卡-独享",
+      "price": 500,
+      "stock": 53,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/26",
+      "tags": [
+        "perplexity pro",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-2f7e421e",
+      "productId": "x-ai-gemini-pro-perplexity-pro-chatgpt-super-grok-",
+      "title": "五大AI全家桶年卡(包含gemini pro独享,perplexity pro独享,chatGPT三人共享,super grok三人共享,claude pro三",
+      "price": 699,
+      "stock": 14,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/27",
+      "tags": [
+        "AI全家桶（五ai）",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-6b2223d8",
+      "productId": "x-ai-gemini-pro-perplexity-pro-chatgpt-super-grok--2",
+      "title": "五大AI全家桶两年卡(包含gemini pro独享,perplexity pro独享,chatGPT三人共享,super grok三人共享,claude pro",
+      "price": 888,
+      "stock": 12,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/28",
+      "tags": [
+        "AI全家桶（五ai）",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-6dcf42be",
+      "productId": "x-ai-gemini-pro-perplexity-pro-chatgpt-super-grok--3",
+      "title": "五大AI全家桶永久卡(包含gemini pro独享,perplexity pro独享,chatGPT三人共享,super grok三人共享,claude pro",
+      "price": 1250,
+      "stock": 6,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/29",
+      "tags": [
+        "AI全家桶（五ai）",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-5298dd0c",
+      "productId": "x-sora2",
+      "title": "sora2邀请码",
+      "price": 30,
+      "stock": 69,
+      "stockStatus": "in_stock",
+      "delivery": "invite",
+      "url": "https://fk.ybkjs.top/item/30",
+      "tags": [
+        "Sora2",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-a53fb387",
+      "productId": "x-visa-gemini",
+      "title": "visa卡-仅用于gemini绑卡!",
+      "price": 29.9,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/32",
+      "tags": [
+        "visa卡-仅用于gemini绑卡！",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-c49f1068",
+      "productId": "notion-plus",
+      "title": "NotionAI商业版-月卡",
+      "price": 140,
+      "stock": 27,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/34",
+      "tags": [
+        "Notion AI",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-6ee4a621",
+      "productId": "x-manus-2000",
+      "title": "Manus-2000积分",
+      "price": 98,
+      "stock": 94,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/38",
+      "tags": [
+        "Manus",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-2e71c607",
+      "productId": "x-manus-5000",
+      "title": "Manus-5000积分",
+      "price": 198,
+      "stock": 47,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/39",
+      "tags": [
+        "Manus",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-3d7799b0",
+      "productId": "cursor-pro",
+      "title": "cursor月卡--不质保",
+      "price": 150,
+      "stock": 17,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/41",
+      "tags": [
+        "Cursor Pro",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-0bee529a",
+      "productId": "x-a3cfd38b",
+      "title": "此链接为补差价专用",
+      "price": 1,
+      "stock": 1164,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/48",
+      "tags": [
+        "补差价专用",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-0db3e93e",
+      "productId": "chatgpt-pro",
+      "title": "ChatGPT Pro100刀版本(官网直充)",
+      "price": 750,
+      "stock": 42,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://fk.ybkjs.top/item/53",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-3ea7469f",
+      "productId": "chatgpt-pro",
+      "title": "ChatGPT Pro200刀版本(官网直充)",
+      "price": 1600,
+      "stock": 40,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://fk.ybkjs.top/item/54",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-bd40d856",
+      "productId": "claude-max",
+      "title": "claude max",
+      "price": 2100,
+      "stock": 6,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/55",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-c2450fc7",
+      "productId": "x-codex-3",
+      "title": "Codex接码 ( 美区 ) 单次接码",
+      "price": 5,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/57",
+      "tags": [
+        "SMS接码",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-4eea073c",
+      "productId": "x-gpt-500",
+      "title": "GPT 500 刀 特价成品(质保三天)",
+      "price": 1800,
+      "stock": 3,
+      "stockStatus": "low_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/69",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-a7e06874",
+      "productId": "x-museai-10-token",
+      "title": "MuseAI 成品号(自带10亿token)",
+      "price": 30,
+      "stock": 7,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://fk.ybkjs.top/item/71",
+      "tags": [
+        "MuseAI",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-6eb19bb6",
+      "productId": "x-museai-20-token",
+      "title": "MuseAI成品号(自带20亿token)",
+      "price": 40,
+      "stock": 5,
+      "stockStatus": "low_stock",
+      "delivery": "account",
+      "url": "https://fk.ybkjs.top/item/72",
+      "tags": [
+        "MuseAI",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-89439a5e",
+      "productId": "grok-plus",
+      "title": "Grok Plus 月卡直充",
+      "price": 79,
+      "stock": 43,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://fk.ybkjs.top/item/73",
+      "tags": [
+        "SuperGrok",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-998c1d14",
+      "productId": "grok-premium",
+      "title": "Grok Premium 月卡直充",
+      "price": 240,
+      "stock": 44,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://fk.ybkjs.top/item/74",
+      "tags": [
+        "SuperGrok",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-90a96074",
+      "productId": "grok-super",
+      "title": "Grok Super 月卡直充",
+      "price": 800,
+      "stock": 19,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://fk.ybkjs.top/item/75",
+      "tags": [
+        "SuperGrok",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-813de686",
+      "productId": "grok-ultra",
+      "title": "Grok Ultra 月卡直充",
+      "price": 1600,
+      "stock": 10,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://fk.ybkjs.top/item/76",
+      "tags": [
+        "SuperGrok",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-d7bea9f5",
+      "productId": "x-claude-kyc-5",
+      "title": "CLaude普号,已过KYC,",
+      "price": 150,
+      "stock": 16,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/80",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-84fea1b7",
+      "productId": "gemini-advanced",
+      "title": "Gemini pro-年卡(免费质保一个月)",
+      "price": 360,
+      "stock": 70,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/1",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-bbc2e97b",
+      "productId": "grok-supergrok",
+      "title": "SuperGrok-三人车",
+      "price": 70,
+      "stock": 2132,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/20",
+      "tags": [
+        "SuperGrok",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-87faaf16",
+      "productId": "chatgpt-go",
+      "title": "ChatGPT Go-独享-年卡",
+      "price": 300,
+      "stock": 22,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/31",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-c49df554",
+      "productId": "notion-plus",
+      "title": "NotionAI商业版-年卡",
+      "price": 360,
+      "stock": 41,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/35",
+      "tags": [
+        "Notion AI",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-5f981483",
+      "productId": "cursor-pro",
+      "title": "Cursor月卡--质保",
+      "price": 210,
+      "stock": 5,
+      "stockStatus": "low_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/42",
+      "tags": [
+        "Cursor Pro",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-02719c7a",
+      "productId": "x-codex-15-2",
+      "title": "codex长效接码 15天左右(可过2次验证)",
+      "price": 10,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/59",
+      "tags": [
+        "SMS接码",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-5b3c7a7f",
+      "productId": "gemini-advanced",
+      "title": "GeminiPro-两年卡(免费质保两个月)",
+      "price": 500,
+      "stock": 26,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/2",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-b5736e21",
+      "productId": "chatgpt-plus",
+      "title": "ChatGPT plus-月卡 独享 成品号",
+      "price": 150,
+      "stock": 670,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://fk.ybkjs.top/item/5",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-373244d8",
+      "productId": "claude-pro",
+      "title": "Claude Pro-独享-月卡-无质保",
+      "price": 160,
+      "stock": 84,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/21",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-5818fc58",
+      "productId": "notion-plus",
+      "title": "NotionAI商业版-两年卡",
+      "price": 500,
+      "stock": 6,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/36",
+      "tags": [
+        "Notion AI",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-69cf4c9f",
+      "productId": "x-manus-10000",
+      "title": "Manus-10000积分",
+      "price": 369,
+      "stock": 21,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/40",
+      "tags": [
+        "Manus",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-a0b8327b",
+      "productId": "x-codex-30-2",
+      "title": "codex长效接码 30天(可过2次验证)",
+      "price": 15,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/58",
+      "tags": [
+        "SMS接码",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-52ad373d",
+      "productId": "chatgpt-plus",
+      "title": "ChatGPT Plus 成品号 月卡",
+      "price": 109,
+      "stock": 5,
+      "stockStatus": "low_stock",
+      "delivery": "account",
+      "url": "https://fk.ybkjs.top/item/77",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-6b0409c9",
+      "productId": "gemini-advanced",
+      "title": "Gemini Pro-永久卡(免费质保三个月)",
+      "price": 888,
+      "stock": 15,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/3",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-477317fb",
+      "productId": "chatgpt-plus",
+      "title": "ChatGPT Plus-月卡-独享-代充",
+      "price": 150,
+      "stock": 190,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://fk.ybkjs.top/item/8",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-5896d95d",
+      "productId": "notion-plus",
+      "title": "NotionAI商业版-永久卡",
+      "price": 888,
+      "stock": 30,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/37",
+      "tags": [
+        "Notion AI",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-26975c5b",
+      "productId": "gmail-account",
+      "title": "2fa美国 2010-2024注册美国谷歌Gmail邮箱(有使用痕迹)",
+      "price": 68,
+      "stock": 570,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/46",
+      "tags": [
+        "Google 邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-e971938b",
+      "productId": "claude-pro",
+      "title": "Claude Pro-独享-月卡-质保一个月(代充过kyc一条龙)",
+      "price": 210,
+      "stock": 6,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://fk.ybkjs.top/item/49",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-fc6d0648",
+      "productId": "claude-pro",
+      "title": "Claude Pro【高权重独享过kyc成品号】|质保订阅|封号不保",
+      "price": 360,
+      "stock": 3,
+      "stockStatus": "low_stock",
+      "delivery": "account",
+      "url": "https://fk.ybkjs.top/item/78",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-299cc48e",
+      "productId": "claude-pro",
+      "title": "Claude Pro【高权重独享免kyc成品号】|质保订阅|封号不保",
+      "price": 380,
+      "stock": 31,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://fk.ybkjs.top/item/81",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-e52bce7d",
+      "productId": "gemini-advanced",
+      "title": "Gemini pro-月卡",
+      "price": 169,
+      "stock": 14,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/18",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-fc262943",
+      "productId": "x-claude-gt",
+      "title": "Claude 普号微软邮箱注册 -&gt; 超高质量家宽注册",
+      "price": 30,
+      "stock": 8,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/51",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-a83940f5",
+      "productId": "chatgpt-plus",
+      "title": "ChatGPT Plus-拼车(三人车)",
+      "price": 50,
+      "stock": 362,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/10",
+      "tags": [
+        "ChatGPT",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-97563098",
+      "productId": "gemini-advanced",
+      "title": "Gemini Ultra-独享-月卡",
+      "price": 1000,
+      "stock": 2,
+      "stockStatus": "low_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/33",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-b1efb439",
+      "productId": "x-claude-kyc-kyc-99",
+      "title": "Claude Kyc认证 (订阅kyc 韩国 通过率99%)",
+      "price": 80,
+      "stock": 122,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/60",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-6983c8d3",
+      "productId": "x-claude-potral-95",
+      "title": "claude potral门户认证(韩国 通过率95%以上)",
+      "price": 199,
+      "stock": 34,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/79",
+      "tags": [
+        "Claude",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-029ff372",
+      "productId": "gemini-advanced",
+      "title": "Gemini Ultra—独享—年卡",
+      "price": 5000,
+      "stock": 14,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/43",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-81b42288",
+      "productId": "gemini-advanced",
+      "title": "Gemini Ultra-独享-两年卡",
+      "price": 8888,
+      "stock": 15,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/44",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    },
+    {
+      "id": "offer-yuebing-8231ff8d",
+      "productId": "gemini-advanced",
+      "title": "Gemini Ultra-独享-永久卡",
+      "price": 12000,
+      "stock": 14,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.ybkjs.top/item/45",
+      "tags": [
+        "Gemini",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:56.750Z"
+    }
+  ],
+  "full": true
+}

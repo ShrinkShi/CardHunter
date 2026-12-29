@@ -1,0 +1,134 @@
+{
+  "shop": {
+    "id": "nikoers",
+    "name": "NikoCard",
+    "domain": "nikoers.com",
+    "url": "https://nikoers.com",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "other",
+      "ai-subscription",
+      "account"
+    ],
+    "description": "NikoCard：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（6 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "auto",
+      "recharge"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:54:57.125Z"
+  },
+  "products": [
+    {
+      "id": "x-chatgpt-free-hotmail",
+      "name": "Chatgpt Free 普号(hotmail 含快捷取件)",
+      "category": "ai-subscription",
+      "aliases": [
+        "Chatgpt Free 普号(hotmail 含快捷取件)"
+      ],
+      "description": "AI类会员 · 自动采集自 NikoCard",
+      "tags": [
+        "自动采集"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-nikoers-669eccde",
+      "productId": "x-0-451311",
+      "title": "0刀虚拟卡(451311,不包任何业务,请测试后批量购买,开卡有成本,激活后无售后)",
+      "price": 3,
+      "stock": 105,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://nikoers.com/item/2",
+      "tags": [
+        "虚拟卡",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:57.125Z"
+    },
+    {
+      "id": "offer-nikoers-c88daa85",
+      "productId": "x-chatgpt-free-hotmail",
+      "title": "Chatgpt Free 普号(hotmail 含快捷取件)",
+      "price": 0.3,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://nikoers.com/item/77",
+      "tags": [
+        "AI类会员",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:57.125Z"
+    },
+    {
+      "id": "offer-nikoers-0f90b6f5",
+      "productId": "x-gpt-plus-150",
+      "title": "GPT正规冲 plus 一个月 150",
+      "price": 10,
+      "stock": 762,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://nikoers.com/item/68",
+      "tags": [
+        "AI类会员"
+      ],
+      "updatedAt": "2026-12-29T12:54:57.125Z"
+    },
+    {
+      "id": "offer-nikoers-0eed79e1",
+      "productId": "x-gpt-pro-100-5x",
+      "title": "GPT Pro 100刀 5x",
+      "price": 10,
+      "stock": 26,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://nikoers.com/item/65",
+      "tags": [
+        "AI类会员"
+      ],
+      "updatedAt": "2026-12-29T12:54:57.125Z"
+    },
+    {
+      "id": "offer-nikoers-ffce71f6",
+      "productId": "chatgpt-pro",
+      "title": "GPT Pro代充一个月 200$",
+      "price": 10,
+      "stock": 32,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://nikoers.com/item/53",
+      "tags": [
+        "AI类会员"
+      ],
+      "updatedAt": "2026-12-29T12:54:57.125Z"
+    },
+    {
+      "id": "offer-nikoers-00e91d5e",
+      "productId": "outlook-account",
+      "title": "Outlook邮箱(含快捷取件)",
+      "price": 0.3,
+      "stock": 914,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://nikoers.com/item/72",
+      "tags": [
+        "邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:54:57.125Z"
+    }
+  ],
+  "full": true
+}
