@@ -1782,5 +1782,651 @@
       "自动采集"
     ],
     "isDemo": false
+  },
+  {
+    "id": "x-muse-ai-10-token-2",
+    "name": "MUSE AI 10亿 TOKEN -质保2小时",
+    "category": "ai-api",
+    "aliases": [
+      "MUSE AI 10亿 TOKEN -质保2小时"
+    ],
+    "description": "Muse ai成品 · 自动采集自 8877 自营账号",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-muse-ai-20-token-2",
+    "name": "MUSE AI 20亿token [质保2小时]",
+    "category": "ai-api",
+    "aliases": [
+      "MUSE AI 20亿token [质保2小时]"
+    ],
+    "description": "Muse ai成品 · 自动采集自 8877 自营账号",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-chatgpt-free-plan-googlemail-1-ip",
+    "name": "ChatGPT (Free Plan) @googlemail -免费试用有1个月优惠 - 试用资格需越南ip",
+    "category": "ai-subscription",
+    "aliases": [
+      "ChatGPT (Free Plan) @googlemail -免费试用有1个月优惠 - 试用资格需越南ip",
+      "ChatGPT  (Free Plan) @googlemail -免费试用有1个月优惠 - 试用资格需越南ip"
+    ],
+    "description": "GPT账号-免费试用/优惠计划 · 自动采集自 8877 自营账号",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-chatgpt-free-plan-googlemail-1-ip-2",
+    "name": "ChatGPT (Free Plan) @googlemail -免费试用有1个月优惠 - 试用需越南ip",
+    "category": "ai-subscription",
+    "aliases": [
+      "ChatGPT (Free Plan) @googlemail -免费试用有1个月优惠 - 试用需越南ip"
+    ],
+    "description": "GPT账号-免费试用/优惠计划 · 自动采集自 8877 自营账号",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gemini-ai-plus-12",
+    "name": "Gemini AI Plus自助充值 12个月(需要绑卡)-无质保",
+    "category": "ai-subscription",
+    "aliases": [
+      "Gemini AI Plus自助充值 12个月(需要绑卡)-无质保",
+      "Gemini AI Plus自助充值 12个月（需要绑卡）-无质保"
+    ],
+    "description": "gemini · 自动采集自 8877 自营账号",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gmail-gpt-ytb-capcut",
+    "name": "GMAIL 已有 GPT 试用、YTB 预置、CAPCUT",
+    "category": "ai-subscription",
+    "aliases": [
+      "GMAIL 已有 GPT 试用、YTB 预置、CAPCUT"
+    ],
+    "description": "Gmail个人邮箱 · 自动采集自 8877 自营账号",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-cdk-codex-gpt-otp",
+    "name": ".[CDK] 租用 Codex/GPT OTP 号码",
+    "category": "ai-subscription",
+    "aliases": [
+      ".[CDK] 租用 Codex/GPT OTP 号码"
+    ],
+    "description": "codex接码 · 自动采集自 8877 自营账号",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-muse-ai-40-token-mail-2",
+    "name": "Muse AI 40亿 Token - Mail 域名邮箱| 质保2小时",
+    "category": "ai-api",
+    "aliases": [
+      "Muse AI 40亿 Token - Mail 域名邮箱| 质保2小时"
+    ],
+    "description": "Muse ai成品 · 自动采集自 8877 自营账号",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-id-api",
+    "name": "美国双重ID-api登录",
+    "category": "ai-api",
+    "aliases": [
+      "美国双重ID-api登录"
+    ],
+    "description": "苹果双重id · 自动采集自 8877 自营账号",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-id-api-2",
+    "name": "香港双重ID-api登录",
+    "category": "ai-api",
+    "aliases": [
+      "香港双重ID-api登录"
+    ],
+    "description": "苹果双重id · 自动采集自 8877 自营账号",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-id-api-3",
+    "name": "日本双重ID-api登录",
+    "category": "ai-api",
+    "aliases": [
+      "日本双重ID-api登录"
+    ],
+    "description": "苹果双重id · 自动采集自 8877 自营账号",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-id-api-4",
+    "name": "台湾双重ID-api登录",
+    "category": "ai-api",
+    "aliases": [
+      "台湾双重ID-api登录"
+    ],
+    "description": "苹果双重id · 自动采集自 8877 自营账号",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-id-api-5",
+    "name": "中国双重ID-api登录",
+    "category": "ai-api",
+    "aliases": [
+      "中国双重ID-api登录"
+    ],
+    "description": "苹果双重id · 自动采集自 8877 自营账号",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-telegram-91-api",
+    "name": "Telegram飞机号 | 91印度 | API接码登录 |一到五年",
+    "category": "ai-api",
+    "aliases": [
+      "Telegram飞机号 | 91印度 | API接码登录 |一到五年",
+      "Telegram飞机号 |   91印度 | API接码登录 |一到五年"
+    ],
+    "description": "精品年号 · 自动采集自 8877 自营账号",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-3-gemini-pro-2026-gmail-2fa",
+    "name": "美区成品号 3个月 Gemini Pro 2026年Gmail 2FA+辅箱",
+    "category": "ai-subscription",
+    "aliases": [
+      "美区成品号 3个月 Gemini Pro 2026年Gmail 2FA+辅箱",
+      "【美区成品号】3个月 Gemini Pro 2026年Gmail 2FA+辅箱【xiaomi】"
+    ],
+    "description": "Gemini Pro · 自动采集自 T佬谷歌邮箱店",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-2026",
+    "name": "随机 2026邮箱 (辅邮)",
+    "category": "account",
+    "aliases": [
+      "随机 2026邮箱 (辅邮)",
+      "【随机】2026邮箱 （辅邮）"
+    ],
+    "description": "谷歌邮箱 · 自动采集自 T佬谷歌邮箱店",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-2026-2fa",
+    "name": "随机 2026邮箱 2FA+辅邮",
+    "category": "account",
+    "aliases": [
+      "随机 2026邮箱 2FA+辅邮",
+      "随机 2026邮箱 2FA+辅邮【iOS】"
+    ],
+    "description": "谷歌邮箱 · 自动采集自 T佬谷歌邮箱店",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-2020-2024",
+    "name": "随机 2020-2024年邮箱",
+    "category": "account",
+    "aliases": [
+      "随机 2020-2024年邮箱",
+      "随机 2020-2024年邮箱【高权重老号】"
+    ],
+    "description": "谷歌邮箱 · 自动采集自 T佬谷歌邮箱店",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-2026-2",
+    "name": "美区 2026邮箱(辅邮)",
+    "category": "account",
+    "aliases": [
+      "美区 2026邮箱(辅邮)",
+      "【美区】2026邮箱（辅邮）"
+    ],
+    "description": "谷歌邮箱 · 自动采集自 T佬谷歌邮箱店",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-2026-2fa-2",
+    "name": "美区 2026邮箱 2FA+辅",
+    "category": "account",
+    "aliases": [
+      "美区 2026邮箱 2FA+辅",
+      "美区 2026邮箱 2FA+辅【iOS】"
+    ],
+    "description": "谷歌邮箱 · 自动采集自 T佬谷歌邮箱店",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-2020-2024-2",
+    "name": "美区2020-2024年邮箱",
+    "category": "account",
+    "aliases": [
+      "美区2020-2024年邮箱",
+      "美区2020-2024年邮箱【高权重老号】"
+    ],
+    "description": "谷歌邮箱 · 自动采集自 T佬谷歌邮箱店",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gpt-team-5x-1-1",
+    "name": "GPT Team 5X母号代充(1个高级+1个标准席位)",
+    "category": "ai-subscription",
+    "aliases": [
+      "GPT Team 5X母号代充(1个高级+1个标准席位)"
+    ],
+    "description": "ChatGPT · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-claude-kyc-4",
+    "name": "Claude KYC 韩国认证",
+    "category": "ai-subscription",
+    "aliases": [
+      "Claude KYC 韩国认证"
+    ],
+    "description": "Claude · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-claude-max-5x",
+    "name": "Claude Max 5X 充值月卡 (美区卡付)",
+    "category": "ai-subscription",
+    "aliases": [
+      "Claude Max 5X 充值月卡 (美区卡付)"
+    ],
+    "description": "Claude · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-claude-max-20x",
+    "name": "Claude Max 20X 充值月卡 (美区卡付)",
+    "category": "ai-subscription",
+    "aliases": [
+      "Claude Max 20X 充值月卡 (美区卡付)"
+    ],
+    "description": "Claude · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-muse-10-token",
+    "name": "Muse 10亿 Token助力自助卡密",
+    "category": "ai-api",
+    "aliases": [
+      "Muse 10亿 Token助力自助卡密"
+    ],
+    "description": "Muse · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-muse-50-token",
+    "name": "Muse 50亿 Token助力自助卡密",
+    "category": "ai-api",
+    "aliases": [
+      "Muse 50亿 Token助力自助卡密"
+    ],
+    "description": "Muse · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-muse-100-token",
+    "name": "Muse 100亿 Token助力自助卡密",
+    "category": "ai-api",
+    "aliases": [
+      "Muse 100亿 Token助力自助卡密"
+    ],
+    "description": "Muse · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-muse-300-token",
+    "name": "Muse 300亿 Token助力自助卡密",
+    "category": "ai-api",
+    "aliases": [
+      "Muse 300亿 Token助力自助卡密"
+    ],
+    "description": "Muse · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-x-twitter-premium",
+    "name": "X-Twitter Premium 自助充值年卡( 旧版 )",
+    "category": "other",
+    "aliases": [
+      "X-Twitter Premium 自助充值年卡( 旧版 )",
+      "X-Twitter Premium  自助充值年卡（ 旧版 ）"
+    ],
+    "description": "Grok·X·Cursor 三合一订阅 · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-f51bc03a",
+    "name": "币安使用教程",
+    "category": "other",
+    "aliases": [
+      "币安使用教程"
+    ],
+    "description": "币安使用教程 · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-5f8634aa",
+    "name": "欧易使用教程",
+    "category": "other",
+    "aliases": [
+      "欧易使用教程"
+    ],
+    "description": "欧意使用教程 · 自动采集自 Aisou 智充",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-chatgpt-code",
+    "name": "ChatGPT Code接码自助卡密",
+    "category": "ai-subscription",
+    "aliases": [
+      "ChatGPT Code接码自助卡密",
+      "ChatGPT  Code接码自助卡密"
+    ],
+    "description": "AI · 自动采集自 GPTCZ 卡网",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-suno-premier-cdk",
+    "name": "Suno Premier CDK",
+    "category": "other",
+    "aliases": [
+      "Suno Premier CDK"
+    ],
+    "description": "Grok业务 · 自动采集自 特惠购 Tehuio",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-super-grok-3-cdk-3-1",
+    "name": "Super Grok 3月 CDK (旧版丨非3合1)",
+    "category": "ai-subscription",
+    "aliases": [
+      "Super Grok 3月 CDK (旧版丨非3合1)",
+      "Super Grok 3月 CDK （旧版丨非3合1）"
+    ],
+    "description": "Grok业务 · 自动采集自 特惠购 Tehuio",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-x-premiun",
+    "name": "X Premiun 一年 (旧版)",
+    "category": "other",
+    "aliases": [
+      "X Premiun 一年 (旧版)",
+      "X Premiun 一年 （旧版）"
+    ],
+    "description": "Grok业务 · 自动采集自 特惠购 Tehuio",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-muse-10",
+    "name": "Muse 成品号(10亿额度)",
+    "category": "ai-api",
+    "aliases": [
+      "Muse 成品号(10亿额度)",
+      "Muse 成品号（10亿额度）"
+    ],
+    "description": "Grok业务 · 自动采集自 特惠购 Tehuio",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-muse-40",
+    "name": "Muse 成品号(40亿额度)",
+    "category": "ai-api",
+    "aliases": [
+      "Muse 成品号(40亿额度)",
+      "Muse 成品号（40亿额度）"
+    ],
+    "description": "Grok业务 · 自动采集自 特惠购 Tehuio",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gpt-ios",
+    "name": "秒冲 GPT续费一个月卡密《质保订阅不质保封号》可囤 安卓ios均支持",
+    "category": "ai-subscription",
+    "aliases": [
+      "秒冲 GPT续费一个月卡密《质保订阅不质保封号》可囤 安卓ios均支持",
+      "【秒冲】GPT续费一个月卡密《质保订阅不质保封号》可囤 安卓ios均支持"
+    ],
+    "description": "ChatGPT业务 · 自动采集自 特惠购 Tehuio",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-100-codex-api-pro",
+    "name": "100刀Codex API中转额度(纯Pro号池)",
+    "category": "ai-api",
+    "aliases": [
+      "100刀Codex API中转额度(纯Pro号池)"
+    ],
+    "description": "ChatGPT业务 · 自动采集自 特惠购 Tehuio",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gpt-pro-1-5x",
+    "name": "GPT Pro 自助开通/续费 1个月(内购订阅)5x 版本 可覆盖",
+    "category": "ai-subscription",
+    "aliases": [
+      "GPT Pro 自助开通/续费 1个月(内购订阅)5x 版本 可覆盖",
+      "GPT Pro 自助开通/续费 1个月（内购订阅）5x 版本 可覆盖"
+    ],
+    "description": "ChatGPT业务 · 自动采集自 特惠购 Tehuio",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-google-2",
+    "name": "Google验证码(2个月内任意接)",
+    "category": "other",
+    "aliases": [
+      "Google验证码(2个月内任意接)",
+      "Google验证码（2个月内任意接）"
+    ],
+    "description": "Google业务 · 自动采集自 特惠购 Tehuio",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-0-451311",
+    "name": "0刀虚拟卡(451311,不包任何业务,请测试后批量购买,开卡有成本,激活后无售后)",
+    "category": "other",
+    "aliases": [
+      "0刀虚拟卡(451311,不包任何业务,请测试后批量购买,开卡有成本,激活后无售后)",
+      "0刀虚拟卡(451311，不包任何业务，请测试后批量购买，开卡有成本，激活后无售后)"
+    ],
+    "description": "Google业务 · 自动采集自 特惠购 Tehuio",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gpt",
+    "name": "GPT续费一个月卡密不可囤(卡付)仅适用免费状态升级,不能覆盖会员",
+    "category": "ai-subscription",
+    "aliases": [
+      "GPT续费一个月卡密不可囤(卡付)仅适用免费状态升级,不能覆盖会员",
+      "GPT续费一个月卡密不可囤（卡付）仅适用免费状态升级，不能覆盖会员"
+    ],
+    "description": "ChatGPT业务 · 自动采集自 特惠购 Tehuio",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-gpt-pro-200-20x",
+    "name": "GPT Pro 200刀自助卡密20x(质保订阅)",
+    "category": "ai-subscription",
+    "aliases": [
+      "GPT Pro 200刀自助卡密20x(质保订阅)",
+      "GPT Pro 200刀自助卡密20x（质保订阅）"
+    ],
+    "description": "ChatGPT业务 · 自动采集自 特惠购 Tehuio",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-super-grok-1-ios",
+    "name": "Super Grok 自助开通卡密/支持续费 1个月iOS内购",
+    "category": "ai-subscription",
+    "aliases": [
+      "Super Grok 自助开通卡密/支持续费 1个月iOS内购"
+    ],
+    "description": "Grok业务 · 自动采集自 特惠购 Tehuio",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-codex",
+    "name": "codex 接码",
+    "category": "other",
+    "aliases": [
+      "codex 接码"
+    ],
+    "description": "热销产品 · 自动采集自 Wiki123 卡网",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
+  },
+  {
+    "id": "x-qq-100-plus",
+    "name": "QQ群二维码 前100名进群领取plus优惠券",
+    "category": "other",
+    "aliases": [
+      "QQ群二维码 前100名进群领取plus优惠券"
+    ],
+    "description": "热销产品 · 自动采集自 Wiki123 卡网",
+    "tags": [
+      "自动采集"
+    ],
+    "isDemo": false
   }
 ]

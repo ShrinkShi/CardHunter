@@ -58,6 +58,7 @@ CardHunter/
 │     ├─ resolve-product.ts        # 规格优先的标准商品匹配 + 自定义商品解析（两个适配器共用）
 │     ├─ dujiao.ts                 # 独角数卡公开商品接口采集器（映射 + CLI）
 │     ├─ public-products.ts        # 公开商品接口采集器（/api/products，如猫咔 CatCard）
+│     ├─ kami.ts                   # Kami 风格卡密站采集器（/user/api/index/commodity）
 │     └─ run-collectors.ts         # 依次运行 registry 中启用的来源（按 platform 分发）
 ├─ config/collector-sources.json   # 采集来源登记表（id / name / baseUrl / platform / enabled）
 ├─ config/product-overrides.json   # 自定义商品 → 标准商品的人工合并映射（merge:product 维护）

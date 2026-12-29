@@ -1,0 +1,563 @@
+{
+  "shop": {
+    "id": "tehuio",
+    "name": "特惠购 Tehuio",
+    "domain": "tehuio.com",
+    "url": "https://tehuio.com",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "other",
+      "ai-api"
+    ],
+    "description": "特惠购 Tehuio：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（24 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "auto",
+      "account",
+      "recharge"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:09:10.843Z"
+  },
+  "products": [
+    {
+      "id": "x-suno-premier-cdk",
+      "name": "Suno Premier CDK",
+      "category": "other",
+      "aliases": [
+        "Suno Premier CDK"
+      ],
+      "description": "Grok业务 · 自动采集自 特惠购 Tehuio",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-super-grok-3-cdk-3-1",
+      "name": "Super Grok 3月 CDK (旧版丨非3合1)",
+      "category": "ai-subscription",
+      "aliases": [
+        "Super Grok 3月 CDK (旧版丨非3合1)",
+        "Super Grok 3月 CDK （旧版丨非3合1）"
+      ],
+      "description": "Grok业务 · 自动采集自 特惠购 Tehuio",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-x-premiun",
+      "name": "X Premiun 一年 (旧版)",
+      "category": "other",
+      "aliases": [
+        "X Premiun 一年 (旧版)",
+        "X Premiun 一年 （旧版）"
+      ],
+      "description": "Grok业务 · 自动采集自 特惠购 Tehuio",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-muse-10",
+      "name": "Muse 成品号(10亿额度)",
+      "category": "ai-api",
+      "aliases": [
+        "Muse 成品号(10亿额度)",
+        "Muse 成品号（10亿额度）"
+      ],
+      "description": "Grok业务 · 自动采集自 特惠购 Tehuio",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-muse-40",
+      "name": "Muse 成品号(40亿额度)",
+      "category": "ai-api",
+      "aliases": [
+        "Muse 成品号(40亿额度)",
+        "Muse 成品号（40亿额度）"
+      ],
+      "description": "Grok业务 · 自动采集自 特惠购 Tehuio",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-gpt-ios",
+      "name": "秒冲 GPT续费一个月卡密《质保订阅不质保封号》可囤 安卓ios均支持",
+      "category": "ai-subscription",
+      "aliases": [
+        "秒冲 GPT续费一个月卡密《质保订阅不质保封号》可囤 安卓ios均支持",
+        "【秒冲】GPT续费一个月卡密《质保订阅不质保封号》可囤 安卓ios均支持"
+      ],
+      "description": "ChatGPT业务 · 自动采集自 特惠购 Tehuio",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-100-codex-api-pro",
+      "name": "100刀Codex API中转额度(纯Pro号池)",
+      "category": "ai-api",
+      "aliases": [
+        "100刀Codex API中转额度(纯Pro号池)"
+      ],
+      "description": "ChatGPT业务 · 自动采集自 特惠购 Tehuio",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-gpt-pro-1-5x",
+      "name": "GPT Pro 自助开通/续费 1个月(内购订阅)5x 版本 可覆盖",
+      "category": "ai-subscription",
+      "aliases": [
+        "GPT Pro 自助开通/续费 1个月(内购订阅)5x 版本 可覆盖",
+        "GPT Pro 自助开通/续费 1个月（内购订阅）5x 版本 可覆盖"
+      ],
+      "description": "ChatGPT业务 · 自动采集自 特惠购 Tehuio",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-google-2",
+      "name": "Google验证码(2个月内任意接)",
+      "category": "other",
+      "aliases": [
+        "Google验证码(2个月内任意接)",
+        "Google验证码（2个月内任意接）"
+      ],
+      "description": "Google业务 · 自动采集自 特惠购 Tehuio",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-0-451311",
+      "name": "0刀虚拟卡(451311,不包任何业务,请测试后批量购买,开卡有成本,激活后无售后)",
+      "category": "other",
+      "aliases": [
+        "0刀虚拟卡(451311,不包任何业务,请测试后批量购买,开卡有成本,激活后无售后)",
+        "0刀虚拟卡(451311，不包任何业务，请测试后批量购买，开卡有成本，激活后无售后)"
+      ],
+      "description": "Google业务 · 自动采集自 特惠购 Tehuio",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-gpt",
+      "name": "GPT续费一个月卡密不可囤(卡付)仅适用免费状态升级,不能覆盖会员",
+      "category": "ai-subscription",
+      "aliases": [
+        "GPT续费一个月卡密不可囤(卡付)仅适用免费状态升级,不能覆盖会员",
+        "GPT续费一个月卡密不可囤（卡付）仅适用免费状态升级，不能覆盖会员"
+      ],
+      "description": "ChatGPT业务 · 自动采集自 特惠购 Tehuio",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-gpt-pro-200-20x",
+      "name": "GPT Pro 200刀自助卡密20x(质保订阅)",
+      "category": "ai-subscription",
+      "aliases": [
+        "GPT Pro 200刀自助卡密20x(质保订阅)",
+        "GPT Pro 200刀自助卡密20x（质保订阅）"
+      ],
+      "description": "ChatGPT业务 · 自动采集自 特惠购 Tehuio",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-super-grok-1-ios",
+      "name": "Super Grok 自助开通卡密/支持续费 1个月iOS内购",
+      "category": "ai-subscription",
+      "aliases": [
+        "Super Grok 自助开通卡密/支持续费 1个月iOS内购"
+      ],
+      "description": "Grok业务 · 自动采集自 特惠购 Tehuio",
+      "tags": [
+        "自动采集"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-tehuio-80a2ad22",
+      "productId": "chatgpt-go",
+      "title": "ChatGPT Go一个月 CDK 自助激活",
+      "price": 33,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://tehuio.com/item/46",
+      "tags": [
+        "ChatGPT业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-ccca1596",
+      "productId": "x-suno-premier-cdk",
+      "title": "Suno Premier CDK",
+      "price": 168,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://tehuio.com/item/51",
+      "tags": [
+        "Grok业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-eb06b593",
+      "productId": "x-super-grok-3-cdk-3-1",
+      "title": "Super Grok 3月 CDK (旧版丨非3合1)",
+      "price": 298,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://tehuio.com/item/55",
+      "tags": [
+        "Grok业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-b70b03b7",
+      "productId": "x-x-premiun",
+      "title": "X Premiun 一年 (旧版)",
+      "price": 358,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://tehuio.com/item/56",
+      "tags": [
+        "Grok业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-388c419e",
+      "productId": "github-copilot-pro",
+      "title": "GitHub Copilot Max CDK",
+      "price": 718,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://tehuio.com/item/57",
+      "tags": [
+        "Grok业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-433d0464",
+      "productId": "x-muse-10",
+      "title": "Muse 成品号(10亿额度)",
+      "price": 10,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://tehuio.com/item/58",
+      "tags": [
+        "Grok业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-147ee4aa",
+      "productId": "x-muse-40",
+      "title": "Muse 成品号(40亿额度)",
+      "price": 28,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "account",
+      "url": "https://tehuio.com/item/59",
+      "tags": [
+        "Grok业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-5e9bcdf3",
+      "productId": "x-gpt-ios",
+      "title": "秒冲 GPT续费一个月卡密《质保订阅不质保封号》可囤 安卓ios均支持",
+      "price": 140,
+      "stock": 20,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://tehuio.com/item/30",
+      "tags": [
+        "ChatGPT业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-6048c904",
+      "productId": "chatgpt-plus",
+      "title": "1个月GPT Plus 成品账号(质保首登)",
+      "price": 55,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://tehuio.com/item/8",
+      "tags": [
+        "ChatGPT业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-926a79e1",
+      "productId": "gemini-advanced",
+      "title": "(仅质保首登)GeminiPro 3个月成品 使用us ip登录",
+      "price": 40,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://tehuio.com/item/5",
+      "tags": [
+        "Google业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-fbfa4f7e",
+      "productId": "x-100-codex-api-pro",
+      "title": "100刀Codex API中转额度(纯Pro号池)",
+      "price": 100,
+      "stock": 7,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://tehuio.com/item/10",
+      "tags": [
+        "ChatGPT业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-84fac5fb",
+      "productId": "gemini-advanced",
+      "title": "Gemini Pro 1个月自助卡密 iOS渠道 充值自己账号",
+      "price": 135,
+      "stock": 200,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://tehuio.com/item/41",
+      "tags": [
+        "Google业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-49ae6cde",
+      "productId": "x-gpt-pro-1-5x",
+      "title": "GPT Pro 自助开通/续费 1个月(内购订阅)5x 版本 可覆盖",
+      "price": 750,
+      "stock": 100,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://tehuio.com/item/13",
+      "tags": [
+        "ChatGPT业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-91ee8b63",
+      "productId": "claude-max",
+      "title": "Claude Max 200刀 手工代充1个月",
+      "price": 3000,
+      "stock": 10,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://tehuio.com/item/32",
+      "tags": [
+        "Claude业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-60fb2e02",
+      "productId": "claude-max",
+      "title": "Claude Max 100刀 手工代充1个月",
+      "price": 1600,
+      "stock": 8,
+      "stockStatus": "in_stock",
+      "delivery": "recharge",
+      "url": "https://tehuio.com/item/33",
+      "tags": [
+        "Claude业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-0c362e16",
+      "productId": "x-google-2",
+      "title": "Google验证码(2个月内任意接)",
+      "price": 4,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://tehuio.com/item/24",
+      "tags": [
+        "Google业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-669eccde",
+      "productId": "x-0-451311",
+      "title": "0刀虚拟卡(451311,不包任何业务,请测试后批量购买,开卡有成本,激活后无售后)",
+      "price": 6,
+      "stock": 105,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://tehuio.com/item/42",
+      "tags": [
+        "Google业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-b738f1c3",
+      "productId": "x-gpt",
+      "title": "GPT续费一个月卡密不可囤(卡付)仅适用免费状态升级,不能覆盖会员",
+      "price": 125,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://tehuio.com/item/2",
+      "tags": [
+        "ChatGPT业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-dd274974",
+      "productId": "x-gpt-pro-200-20x",
+      "title": "GPT Pro 200刀自助卡密20x(质保订阅)",
+      "price": 1300,
+      "stock": 100,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://tehuio.com/item/34",
+      "tags": [
+        "ChatGPT业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-fb6cddb1",
+      "productId": "gemini-ultra-5x",
+      "title": "Gemini Ultra 5X iOS自助卡密 1个月 开通自己账号",
+      "price": 700,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://tehuio.com/item/44",
+      "tags": [
+        "Google业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-9210d416",
+      "productId": "gemini-ultra-20x",
+      "title": "Gemini Ultra 20X自助卡密 1 个月 iOS 充自己账号",
+      "price": 1200,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://tehuio.com/item/43",
+      "tags": [
+        "Google业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-2fb702bc",
+      "productId": "grok-supergrok",
+      "title": "SuperGrok成品号(质保订阅)7天会员",
+      "price": 23,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://tehuio.com/item/7",
+      "tags": [
+        "Grok业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-98010487",
+      "productId": "claude-pro",
+      "title": "Claude Pro1个月成品号(已过kyc)质保交付30分钟内首登",
+      "price": 228,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://tehuio.com/item/28",
+      "tags": [
+        "Claude业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    },
+    {
+      "id": "offer-tehuio-f528c286",
+      "productId": "x-super-grok-1-ios",
+      "title": "Super Grok 自助开通卡密/支持续费 1个月iOS内购",
+      "price": 188,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://tehuio.com/item/31",
+      "tags": [
+        "Grok业务",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:10.843Z"
+    }
+  ],
+  "full": true
+}

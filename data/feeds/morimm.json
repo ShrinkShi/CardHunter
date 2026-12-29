@@ -28,7 +28,7 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T11:50:17.870Z"
+    "lastCheckedAt": "2026-12-29T12:09:00.797Z"
   },
   "products": [],
   "offers": [
@@ -38,14 +38,14 @@
       "title": "Telegram +95 缅甸 新号",
       "price": 4,
       "stock": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "low_stock",
       "delivery": "auto",
       "url": "https://morimm.com/products/telegram_mm",
       "tags": [
         "飞机号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-5c47355c",
@@ -60,7 +60,7 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-146bffe5",
@@ -75,7 +75,7 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-759b27ce",
@@ -90,7 +90,7 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-b8f14f2e",
@@ -105,7 +105,7 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-c93bb21a",
@@ -120,7 +120,7 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-0dded069",
@@ -135,14 +135,14 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-d9411978",
       "productId": "chatgpt-plus",
       "title": "半价号专用 GPT PLUS 菲区半价代充 账号必须有单月半价资格",
       "price": 60,
-      "stock": 9,
+      "stock": 8,
       "stockStatus": "in_stock",
       "delivery": "recharge",
       "url": "https://morimm.com/products/promo-plus-1month",
@@ -150,7 +150,7 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-e0c897e1",
@@ -165,7 +165,7 @@
         "codex 接🐴",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-dbd78b1a",
@@ -180,7 +180,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-728b408a",
@@ -195,7 +195,7 @@
         "飞机号",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-2d4c19ed",
@@ -210,7 +210,7 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-9b774ad4",
@@ -225,7 +225,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-d1887c9a",
@@ -240,7 +240,7 @@
         "GPT",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-f3d0a007",
@@ -255,7 +255,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-c8d73a7f",
@@ -270,7 +270,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-3fbd55d5",
@@ -285,7 +285,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-b59c26f8",
@@ -300,7 +300,7 @@
         "TG会员星币",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-b59c275b",
@@ -315,7 +315,7 @@
         "TG会员星币",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-691422e8",
@@ -330,7 +330,7 @@
         "TG会员星币",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-39286096",
@@ -345,7 +345,7 @@
         "TG会员星币",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-121522ea",
@@ -360,7 +360,7 @@
         "TG会员星币",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-3d32f1b7",
@@ -375,7 +375,7 @@
         "TG会员星币",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-15224d29",
@@ -390,7 +390,7 @@
         "TG专用内置直连代理",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-155896ac",
@@ -405,7 +405,7 @@
         "TG专用内置直连代理",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-b53674f8",
@@ -420,7 +420,7 @@
         "TG专用内置直连代理",
         "人工处理"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     },
     {
       "id": "offer-morimm-a0fb6e36",
@@ -435,7 +435,7 @@
         "谷歌邮箱",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:17.870Z"
+      "updatedAt": "2026-12-29T12:09:00.797Z"
     }
   ],
   "full": true

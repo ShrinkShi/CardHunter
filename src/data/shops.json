@@ -767,5 +767,190 @@
     "lastCheckedAt": "2026-12-29T11:50:19.857Z",
     "featured": false,
     "isDemo": false
+  },
+  {
+    "id": "kelie",
+    "name": "8877 自营账号",
+    "domain": "123456787kelie.top",
+    "url": "https://123456787kelie.top",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "ai-api",
+      "account",
+      "design",
+      "streaming",
+      "cloud"
+    ],
+    "description": "8877 自营账号：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（50 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "auto",
+      "cdkey",
+      "invite",
+      "account",
+      "recharge"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:09:04.692Z",
+    "featured": false,
+    "isDemo": false
+  },
+  {
+    "id": "tlao",
+    "name": "T佬谷歌邮箱店",
+    "domain": "ai666.dnxb.cc",
+    "url": "https://ai666.dnxb.cc",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "account",
+      "ai-subscription"
+    ],
+    "description": "T佬谷歌邮箱店：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（12 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "auto",
+      "account",
+      "cdkey"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:09:06.103Z",
+    "featured": false,
+    "isDemo": false
+  },
+  {
+    "id": "aisou",
+    "name": "Aisou 智充",
+    "domain": "aisou.pro",
+    "url": "https://aisou.pro",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "ai-api",
+      "other"
+    ],
+    "description": "Aisou 智充：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（43 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "recharge",
+      "invite",
+      "auto"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:09:08.516Z",
+    "featured": false,
+    "isDemo": false
+  },
+  {
+    "id": "gptcz",
+    "name": "GPTCZ 卡网",
+    "domain": "fk.gptcz.cc",
+    "url": "https://fk.gptcz.cc",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "ai-subscription"
+    ],
+    "description": "GPTCZ 卡网：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（5 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "auto"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:09:09.795Z",
+    "featured": false,
+    "isDemo": false
+  },
+  {
+    "id": "tehuio",
+    "name": "特惠购 Tehuio",
+    "domain": "tehuio.com",
+    "url": "https://tehuio.com",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "other",
+      "ai-api"
+    ],
+    "description": "特惠购 Tehuio：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（24 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "auto",
+      "account",
+      "recharge"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:09:10.843Z",
+    "featured": false,
+    "isDemo": false
+  },
+  {
+    "id": "wiki123",
+    "name": "Wiki123 卡网",
+    "domain": "wiki123.top",
+    "url": "https://wiki123.top",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "other"
+    ],
+    "description": "Wiki123 卡网：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（2 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "auto"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:09:11.829Z",
+    "featured": false,
+    "isDemo": false
   }
 ]

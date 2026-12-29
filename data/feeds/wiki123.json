@@ -1,0 +1,85 @@
+{
+  "shop": {
+    "id": "wiki123",
+    "name": "Wiki123 卡网",
+    "domain": "wiki123.top",
+    "url": "https://wiki123.top",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "other"
+    ],
+    "description": "Wiki123 卡网：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（2 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "auto"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:09:11.829Z"
+  },
+  "products": [
+    {
+      "id": "x-codex",
+      "name": "codex 接码",
+      "category": "other",
+      "aliases": [
+        "codex 接码"
+      ],
+      "description": "热销产品 · 自动采集自 Wiki123 卡网",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-qq-100-plus",
+      "name": "QQ群二维码 前100名进群领取plus优惠券",
+      "category": "other",
+      "aliases": [
+        "QQ群二维码 前100名进群领取plus优惠券"
+      ],
+      "description": "热销产品 · 自动采集自 Wiki123 卡网",
+      "tags": [
+        "自动采集"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-wiki123-3ada8e72",
+      "productId": "x-codex",
+      "title": "codex 接码",
+      "price": 5,
+      "stock": 33,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://wiki123.top/item/3",
+      "tags": [
+        "热销产品",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:11.829Z"
+    },
+    {
+      "id": "offer-wiki123-9d0f13d8",
+      "productId": "x-qq-100-plus",
+      "title": "QQ群二维码 前100名进群领取plus优惠券",
+      "price": 9999999,
+      "stock": 10000000,
+      "stockStatus": "in_stock",
+      "delivery": "unknown",
+      "url": "https://wiki123.top/item/4",
+      "tags": [
+        "热销产品"
+      ],
+      "updatedAt": "2026-12-29T12:09:11.829Z"
+    }
+  ],
+  "full": true
+}

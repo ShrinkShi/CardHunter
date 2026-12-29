@@ -154,7 +154,7 @@ export default function GuidePage() {
               <li>
                 <strong>采集器</strong>：在 <code>config/collector-sources.json</code> 登记店铺（id、名称、baseUrl、platform），运行
                 <code>npm run collect:all</code> 采集公开商品接口，再用 <code>npm run import:feed -- data/feeds/&lt;id&gt;.json</code> 导入。
-                目前支持独角数卡（<code>/api/v1/public/products</code>）与公开商品接口自建站（<code>/api/products</code>，如猫咔 CatCard）；
+                目前支持独角数卡（<code>/api/v1/public/products</code>）、公开商品接口自建站（<code>/api/products</code>，如猫咔 CatCard）与 Kami 风格卡密站（<code>/user/api/index/commodity</code>，如 8877 自营账号、Aisou 智充）；
                 采集器会自动匹配标准商品（规格优先；多倍档位 5X/20X/50X 有专属标准商品如 ChatGPT Pro 20X、Gemini Ultra 5x，没有专属商品时不归入基础档位）、为无法匹配的商品生成自定义条目、推断品类与交付方式。
               </li>
               <li>

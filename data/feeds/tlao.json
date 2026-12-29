@@ -1,0 +1,306 @@
+{
+  "shop": {
+    "id": "tlao",
+    "name": "T佬谷歌邮箱店",
+    "domain": "ai666.dnxb.cc",
+    "url": "https://ai666.dnxb.cc",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "account",
+      "ai-subscription"
+    ],
+    "description": "T佬谷歌邮箱店：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（12 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "auto",
+      "account",
+      "cdkey"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:09:06.103Z"
+  },
+  "products": [
+    {
+      "id": "x-3-gemini-pro-2026-gmail-2fa",
+      "name": "美区成品号 3个月 Gemini Pro 2026年Gmail 2FA+辅箱",
+      "category": "ai-subscription",
+      "aliases": [
+        "美区成品号 3个月 Gemini Pro 2026年Gmail 2FA+辅箱",
+        "【美区成品号】3个月 Gemini Pro 2026年Gmail 2FA+辅箱【xiaomi】"
+      ],
+      "description": "Gemini Pro · 自动采集自 T佬谷歌邮箱店",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-2026",
+      "name": "随机 2026邮箱 (辅邮)",
+      "category": "account",
+      "aliases": [
+        "随机 2026邮箱 (辅邮)",
+        "【随机】2026邮箱 （辅邮）"
+      ],
+      "description": "谷歌邮箱 · 自动采集自 T佬谷歌邮箱店",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-2026-2fa",
+      "name": "随机 2026邮箱 2FA+辅邮",
+      "category": "account",
+      "aliases": [
+        "随机 2026邮箱 2FA+辅邮",
+        "随机 2026邮箱 2FA+辅邮【iOS】"
+      ],
+      "description": "谷歌邮箱 · 自动采集自 T佬谷歌邮箱店",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-2020-2024",
+      "name": "随机 2020-2024年邮箱",
+      "category": "account",
+      "aliases": [
+        "随机 2020-2024年邮箱",
+        "随机 2020-2024年邮箱【高权重老号】"
+      ],
+      "description": "谷歌邮箱 · 自动采集自 T佬谷歌邮箱店",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-2026-2",
+      "name": "美区 2026邮箱(辅邮)",
+      "category": "account",
+      "aliases": [
+        "美区 2026邮箱(辅邮)",
+        "【美区】2026邮箱（辅邮）"
+      ],
+      "description": "谷歌邮箱 · 自动采集自 T佬谷歌邮箱店",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-2026-2fa-2",
+      "name": "美区 2026邮箱 2FA+辅",
+      "category": "account",
+      "aliases": [
+        "美区 2026邮箱 2FA+辅",
+        "美区 2026邮箱 2FA+辅【iOS】"
+      ],
+      "description": "谷歌邮箱 · 自动采集自 T佬谷歌邮箱店",
+      "tags": [
+        "自动采集"
+      ]
+    },
+    {
+      "id": "x-2020-2024-2",
+      "name": "美区2020-2024年邮箱",
+      "category": "account",
+      "aliases": [
+        "美区2020-2024年邮箱",
+        "美区2020-2024年邮箱【高权重老号】"
+      ],
+      "description": "谷歌邮箱 · 自动采集自 T佬谷歌邮箱店",
+      "tags": [
+        "自动采集"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-tlao-fedcdf3a",
+      "productId": "gmail-account",
+      "title": "美区 2026 Gmail 2FA",
+      "price": 8.6,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://ai666.dnxb.cc/item/29",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:06.103Z"
+    },
+    {
+      "id": "offer-tlao-4a9278f2",
+      "productId": "x-3-gemini-pro-2026-gmail-2fa",
+      "title": "美区成品号 3个月 Gemini Pro 2026年Gmail 2FA+辅箱",
+      "price": 13.5,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://ai666.dnxb.cc/item/17",
+      "tags": [
+        "Gemini Pro",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:06.103Z"
+    },
+    {
+      "id": "offer-tlao-6926cf9c",
+      "productId": "gemini-advanced",
+      "title": "三个月 Gemini Pro 兑换卡密",
+      "price": 8,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "cdkey",
+      "url": "https://ai666.dnxb.cc/item/18",
+      "tags": [
+        "Gemini Pro",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:06.103Z"
+    },
+    {
+      "id": "offer-tlao-02d14362",
+      "productId": "gmail-account",
+      "title": "随机地区gmail",
+      "price": 3.8,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://ai666.dnxb.cc/item/31",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:06.103Z"
+    },
+    {
+      "id": "offer-tlao-ddca37a6",
+      "productId": "x-2026",
+      "title": "随机 2026邮箱 (辅邮)",
+      "price": 8.6,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://ai666.dnxb.cc/item/23",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:06.103Z"
+    },
+    {
+      "id": "offer-tlao-4bfa6c3b",
+      "productId": "gmail-account",
+      "title": "随机 2026 Gmail 2FA",
+      "price": 6.9,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://ai666.dnxb.cc/item/21",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:06.103Z"
+    },
+    {
+      "id": "offer-tlao-51e03abf",
+      "productId": "x-2026-2fa",
+      "title": "随机 2026邮箱 2FA+辅邮",
+      "price": 9,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://ai666.dnxb.cc/item/32",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:06.103Z"
+    },
+    {
+      "id": "offer-tlao-c33552f4",
+      "productId": "x-2020-2024",
+      "title": "随机 2020-2024年邮箱",
+      "price": 7.9,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://ai666.dnxb.cc/item/3",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:06.103Z"
+    },
+    {
+      "id": "offer-tlao-a56f3004",
+      "productId": "x-2026-2",
+      "title": "美区 2026邮箱(辅邮)",
+      "price": 10.6,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "auto",
+      "url": "https://ai666.dnxb.cc/item/26",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:06.103Z"
+    },
+    {
+      "id": "offer-tlao-7e565daf",
+      "productId": "x-2026-2fa-2",
+      "title": "美区 2026邮箱 2FA+辅",
+      "price": 11.5,
+      "stock": 250,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://ai666.dnxb.cc/item/22",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:06.103Z"
+    },
+    {
+      "id": "offer-tlao-bdb42612",
+      "productId": "x-2020-2024-2",
+      "title": "美区2020-2024年邮箱",
+      "price": 9.4,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://ai666.dnxb.cc/item/5",
+      "tags": [
+        "谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:06.103Z"
+    },
+    {
+      "id": "offer-tlao-af629844",
+      "productId": "gmail-account",
+      "title": "企业谷歌gmail账号 【2FA】",
+      "price": 2.7,
+      "stock": 0,
+      "stockStatus": "out_of_stock",
+      "delivery": "account",
+      "url": "https://ai666.dnxb.cc/item/33",
+      "tags": [
+        "企业谷歌邮箱",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:06.103Z"
+    }
+  ],
+  "full": true
+}

@@ -1,0 +1,95 @@
+{
+  "shopId": "tlao",
+  "shopName": "T佬谷歌邮箱店",
+  "snapshots": [
+    {
+      "at": "2026-12-29T12:09:14.058Z",
+      "offers": [
+        {
+          "productId": "gemini-advanced",
+          "title": "三个月 Gemini Pro 兑换卡密",
+          "price": 8,
+          "stockStatus": "out_of_stock",
+          "delivery": "cdkey"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "美区 2026 Gmail 2FA",
+          "price": 8.6,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "企业谷歌gmail账号 【2FA】",
+          "price": 2.7,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "随机 2026 Gmail 2FA",
+          "price": 6.9,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "gmail-account",
+          "title": "随机地区gmail",
+          "price": 3.8,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-2020-2024",
+          "title": "随机 2020-2024年邮箱",
+          "price": 7.9,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-2020-2024-2",
+          "title": "美区2020-2024年邮箱",
+          "price": 9.4,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        },
+        {
+          "productId": "x-2026",
+          "title": "随机 2026邮箱 (辅邮)",
+          "price": 8.6,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-2026-2",
+          "title": "美区 2026邮箱(辅邮)",
+          "price": 10.6,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-2026-2fa",
+          "title": "随机 2026邮箱 2FA+辅邮",
+          "price": 9,
+          "stockStatus": "out_of_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-2026-2fa-2",
+          "title": "美区 2026邮箱 2FA+辅",
+          "price": 11.5,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-3-gemini-pro-2026-gmail-2fa",
+          "title": "美区成品号 3个月 Gemini Pro 2026年Gmail 2FA+辅箱",
+          "price": 13.5,
+          "stockStatus": "out_of_stock",
+          "delivery": "account"
+        }
+      ]
+    }
+  ]
+}

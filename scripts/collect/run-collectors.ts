@@ -7,9 +7,10 @@
  *   npm run collect:all -- --only ac-card
  */
 import { collectDujiao, feedOutputPath, loadDatasetContext, loadSources, writeFeed } from "./dujiao";
+import { collectKami } from "./kami";
 import { collectPublicProductsApi } from "./public-products";
 
-const SUPPORTED_PLATFORMS = new Set(["dujiaoka", "public-products"]);
+const SUPPORTED_PLATFORMS = new Set(["dujiaoka", "public-products", "kami"]);
 
 async function main(): Promise<void> {
   const args = process.argv.slice(2);
@@ -33,7 +34,9 @@ async function main(): Promise<void> {
       const { feed, stats } =
         source.platform === "public-products"
           ? await collectPublicProductsApi(source, ctx)
-          : await collectDujiao(source, ctx);
+          : source.platform === "kami"
+            ? await collectKami(source, ctx)
+            : await collectDujiao(source, ctx);
       if (!dryRun) writeFeed(feed, feedOutputPath(source.id));
       // 同一轮里后续店铺可复用前面生成的自定义商品
       for (const product of feed.products) {

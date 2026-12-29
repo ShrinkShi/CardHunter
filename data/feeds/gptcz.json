@@ -1,0 +1,121 @@
+{
+  "shop": {
+    "id": "gptcz",
+    "name": "GPTCZ 卡网",
+    "domain": "fk.gptcz.cc",
+    "url": "https://fk.gptcz.cc",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "ai-subscription"
+    ],
+    "description": "GPTCZ 卡网：Kami 风格卡密发卡站，商品信息通过公开商品接口（/user/api/index/commodity）自动采集（5 个商品）。",
+    "tags": [
+      "自动采集",
+      "Kami 卡密"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "auto"
+    ],
+    "paymentMethods": [],
+    "riskNotes": [
+      "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
+      "自动采集不代表推荐或担保"
+    ],
+    "lastCheckedAt": "2026-12-29T12:09:09.795Z"
+  },
+  "products": [
+    {
+      "id": "x-chatgpt-code",
+      "name": "ChatGPT Code接码自助卡密",
+      "category": "ai-subscription",
+      "aliases": [
+        "ChatGPT Code接码自助卡密",
+        "ChatGPT  Code接码自助卡密"
+      ],
+      "description": "AI · 自动采集自 GPTCZ 卡网",
+      "tags": [
+        "自动采集"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-gptcz-f55d89e9",
+      "productId": "chatgpt-plus",
+      "title": "卡充 ChatGPT Plus 单月自助卡密",
+      "price": 115,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://fk.gptcz.cc/item/7",
+      "tags": [
+        "AI",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:09.795Z"
+    },
+    {
+      "id": "offer-gptcz-cfdf34bd",
+      "productId": "chatgpt-pro",
+      "title": "卡充 ChatGPT PRO 100",
+      "price": 650,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.gptcz.cc/item/10",
+      "tags": [
+        "AI",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:09.795Z"
+    },
+    {
+      "id": "offer-gptcz-cfdf38fe",
+      "productId": "chatgpt-pro",
+      "title": "卡充 ChatGPT PRO 200",
+      "price": 1050,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.gptcz.cc/item/13",
+      "tags": [
+        "AI",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:09.795Z"
+    },
+    {
+      "id": "offer-gptcz-cfdf45c1",
+      "productId": "chatgpt-pro",
+      "title": "卡充 ChatGPT PRO 500",
+      "price": 3150,
+      "stock": null,
+      "stockStatus": "in_stock",
+      "delivery": "auto",
+      "url": "https://fk.gptcz.cc/item/14",
+      "tags": [
+        "AI",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:09.795Z"
+    },
+    {
+      "id": "offer-gptcz-a4785c9f",
+      "productId": "x-chatgpt-code",
+      "title": "ChatGPT Code接码自助卡密",
+      "price": 4,
+      "stock": 100,
+      "stockStatus": "in_stock",
+      "delivery": "cdkey",
+      "url": "https://fk.gptcz.cc/item/8",
+      "tags": [
+        "AI",
+        "自动发货"
+      ],
+      "updatedAt": "2026-12-29T12:09:09.795Z"
+    }
+  ],
+  "full": true
+}

@@ -7870,5 +7870,2720 @@
     "updatedAt": "2026-12-29T11:50:19.857Z",
     "firstSeenAt": "2026-12-29T11:50:30.987Z",
     "isDemo": false
+  },
+  {
+    "id": "offer-kelie-22f10550",
+    "productId": "chatgpt-plus",
+    "shopId": "kelie",
+    "title": "ChatGPT Plus成品 1个月24小时质保",
+    "price": 45.6,
+    "currency": "CNY",
+    "stock": 41,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2416",
+    "tags": [
+      "GPT成品号",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-a471cdfb",
+    "productId": "chatgpt-plus",
+    "shopId": "kelie",
+    "title": "ChatGPT Plus 带电子邮件 1 个月..(质保20天)",
+    "price": 76.72,
+    "currency": "CNY",
+    "stock": 4,
+    "stockStatus": "low_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2896",
+    "tags": [
+      "GPT成品号",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-d89f02ed",
+    "productId": "chatgpt-plus",
+    "shopId": "kelie",
+    "title": ".ChatGPT Plus 带电子邮件1 个月(质保20天)",
+    "price": 80.43,
+    "currency": "CNY",
+    "stock": 4,
+    "stockStatus": "low_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2892",
+    "tags": [
+      "GPT成品号",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-4ce69cb2",
+    "productId": "chatgpt-plus",
+    "shopId": "kelie",
+    "title": "GPT Plus Ggpay 1 个月..全面质保",
+    "price": 73.97,
+    "currency": "CNY",
+    "stock": 325,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2897",
+    "tags": [
+      "GPT成品号",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-0e9d8bee",
+    "productId": "grok-plus",
+    "shopId": "kelie",
+    "title": "Grok Plus 1-3个月(24小时质保).",
+    "price": 30.31,
+    "currency": "CNY",
+    "stock": 25,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2493",
+    "tags": [
+      "grok成品",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-ad6c0ce0",
+    "productId": "x-muse-ai-10-token-2",
+    "shopId": "kelie",
+    "title": "MUSE AI 10亿 TOKEN -质保2小时",
+    "price": 0.43,
+    "currency": "CNY",
+    "stock": 1517,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2469",
+    "tags": [
+      "Muse ai成品",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-7e23078e",
+    "productId": "gmail-account",
+    "shopId": "kelie",
+    "title": "CDK 租用 Gmail. OTP 号码验证",
+    "price": 3.09,
+    "currency": "CNY",
+    "stock": 77,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2812",
+    "tags": [
+      "Gmail个人邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-e6e72ec6",
+    "productId": "capcut-pro",
+    "shopId": "kelie",
+    "title": "CapCut Pro 个人版. 10-14 天(10天质保)",
+    "price": 6.98,
+    "currency": "CNY",
+    "stock": 120,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2880",
+    "tags": [
+      "Capcut",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-b823fdef",
+    "productId": "capcut-pro",
+    "shopId": "kelie",
+    "title": "Capcut Pro团队 30 天 - 全保",
+    "price": 10.16,
+    "currency": "CNY",
+    "stock": 91,
+    "stockStatus": "in_stock",
+    "delivery": "invite",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2454",
+    "tags": [
+      "Capcut",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-ebc6e6ca",
+    "productId": "capcut-pro",
+    "shopId": "kelie",
+    "title": "Capcut Pro 团队版. 2 设备 1 个月(质保 28 天)",
+    "price": 12.71,
+    "currency": "CNY",
+    "stock": 12,
+    "stockStatus": "in_stock",
+    "delivery": "invite",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2882",
+    "tags": [
+      "Capcut",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-9a23f69f",
+    "productId": "capcut-pro",
+    "shopId": "kelie",
+    "title": "Capcut Pro 个人版 2 设备 1 个月(质保 28 天)",
+    "price": 15.11,
+    "currency": "CNY",
+    "stock": 17,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2879",
+    "tags": [
+      "Capcut",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-abd0a1ad",
+    "productId": "capcut-pro",
+    "shopId": "kelie",
+    "title": "Capcut Pro个人版12个月-全面质保",
+    "price": 150.35,
+    "currency": "CNY",
+    "stock": 4,
+    "stockStatus": "low_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2878",
+    "tags": [
+      "Capcut",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-f0414191",
+    "productId": "grok-plus",
+    "shopId": "kelie",
+    "title": "Grok Plus 1-3个月不质保",
+    "price": 33.94,
+    "currency": "CNY",
+    "stock": 48,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2887",
+    "tags": [
+      "grok成品",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-7547879e",
+    "productId": "chatgpt-plus",
+    "shopId": "kelie",
+    "title": ".ChatGPT Plus GGPay 30天 包含 20天质保",
+    "price": 82.11,
+    "currency": "CNY",
+    "stock": 14,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2868",
+    "tags": [
+      "GPT成品号",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-7a1b47cd",
+    "productId": "x-muse-ai-20-token-2",
+    "shopId": "kelie",
+    "title": "MUSE AI 20亿token [质保2小时]",
+    "price": 0.59,
+    "currency": "CNY",
+    "stock": 418,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2468",
+    "tags": [
+      "Muse ai成品",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-0ad6c0db",
+    "productId": "chatgpt-plus",
+    "shopId": "kelie",
+    "title": "ChatGPT Plus. GGPay 1 个月(质保25天)",
+    "price": 73.97,
+    "currency": "CNY",
+    "stock": 21,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2884",
+    "tags": [
+      "GPT成品号",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-2fd4a420",
+    "productId": "chatgpt-plus",
+    "shopId": "kelie",
+    "title": "ChatGPT Plus ApplePay. 1个月成品 - (28天质保)",
+    "price": 77.69,
+    "currency": "CNY",
+    "stock": 325,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2804",
+    "tags": [
+      "GPT成品号",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-fd5db71d",
+    "productId": "gmail-account",
+    "shopId": "kelie",
+    "title": "Gmail(新)- 登录全部",
+    "price": 7.07,
+    "currency": "CNY",
+    "stock": 39,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2577",
+    "tags": [
+      "Gmail个人邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-e3a8a4c6",
+    "productId": "chatgpt-plus",
+    "shopId": "kelie",
+    "title": "ChatGPT Plus Apple 1 个月全保",
+    "price": 80.69,
+    "currency": "CNY",
+    "stock": 15,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2385",
+    "tags": [
+      "GPT成品号",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-965c2fea",
+    "productId": "x-chatgpt-free-plan-googlemail-1-ip",
+    "shopId": "kelie",
+    "title": "ChatGPT (Free Plan) @googlemail -免费试用有1个月优惠 - 试用资格需越南ip",
+    "price": 1.18,
+    "currency": "CNY",
+    "stock": 40,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2785",
+    "tags": [
+      "GPT账号-免费试用/优惠计划",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-cb484069",
+    "productId": "x-chatgpt-free-plan-googlemail-1-ip-2",
+    "shopId": "kelie",
+    "title": "ChatGPT (Free Plan) @googlemail -免费试用有1个月优惠 - 试用需越南ip",
+    "price": 1.18,
+    "currency": "CNY",
+    "stock": 4903,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2263",
+    "tags": [
+      "GPT账号-免费试用/优惠计划",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-97a9ac9d",
+    "productId": "outlook-account",
+    "shopId": "kelie",
+    "title": "Outlook.com别名 OAuth2 [Graph/IMAP/POP3] | 已活跃 12-36 个月 | 100% 新账号 | 仅限 OAuth2 (购买",
+    "price": 0.03,
+    "currency": "CNY",
+    "stock": 10017,
+    "stockStatus": "in_stock",
+    "delivery": "account",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2786",
+    "tags": [
+      "微软邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-d942f05d",
+    "productId": "x-gemini-ai-plus-12",
+    "shopId": "kelie",
+    "title": "Gemini AI Plus自助充值 12个月(需要绑卡)-无质保",
+    "price": 13.47,
+    "currency": "CNY",
+    "stock": 147,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2775",
+    "tags": [
+      "gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-dfcd14db",
+    "productId": "netflix",
+    "shopId": "kelie",
+    "title": "Netflix 高级 4K 插槽 1 个月(全保)",
+    "price": 16.88,
+    "currency": "CNY",
+    "stock": 9,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2765",
+    "tags": [
+      "Netflix",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-b32a53c1",
+    "productId": "x-gmail-gpt-ytb-capcut",
+    "shopId": "kelie",
+    "title": "GMAIL 已有 GPT 试用、YTB 预置、CAPCUT",
+    "price": 9.45,
+    "currency": "CNY",
+    "stock": 637,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2490",
+    "tags": [
+      "Gmail个人邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-ec4dd52f",
+    "productId": "gmail-account",
+    "shopId": "kelie",
+    "title": "Gmail 专注于垃圾.邮件 + 2FA",
+    "price": 15.11,
+    "currency": "CNY",
+    "stock": 358,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2814",
+    "tags": [
+      "Gmail个人邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-fb941ee7",
+    "productId": "x-cdk-codex-gpt-otp",
+    "shopId": "kelie",
+    "title": ".[CDK] 租用 Codex/GPT OTP 号码",
+    "price": 2.56,
+    "currency": "CNY",
+    "stock": 1320,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2473",
+    "tags": [
+      "codex接码",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-33f9fca0",
+    "productId": "x-muse-ai-40-token-mail-2",
+    "shopId": "kelie",
+    "title": "Muse AI 40亿 Token - Mail 域名邮箱| 质保2小时",
+    "price": 0.71,
+    "currency": "CNY",
+    "stock": 27,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2826",
+    "tags": [
+      "Muse ai成品",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-246ff33b",
+    "productId": "capcut-pro",
+    "shopId": "kelie",
+    "title": "Capcut Pro 个人 12个月 - 全保",
+    "price": 150.35,
+    "currency": "CNY",
+    "stock": 30,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2877",
+    "tags": [
+      "Capcut",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-9c4b4b28",
+    "productId": "icloud-plus",
+    "shopId": "kelie",
+    "title": "美国(iCloud)密保号",
+    "price": 6.9,
+    "currency": "CNY",
+    "stock": 230,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2424",
+    "tags": [
+      "苹果ID(已开通icloud）",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-2ec5f695",
+    "productId": "gmail-account",
+    "shopId": "kelie",
+    "title": "Gmail ip随机 2012 - 2025. 带2fa-带手机号验证",
+    "price": 16.79,
+    "currency": "CNY",
+    "stock": 238,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2815",
+    "tags": [
+      "Gmail个人邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-8f9063b2",
+    "productId": "icloud-plus",
+    "shopId": "kelie",
+    "title": "香港ID(iCloud)密保号",
+    "price": 6.9,
+    "currency": "CNY",
+    "stock": 167,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2404",
+    "tags": [
+      "苹果ID(已开通icloud）",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-1325b11b",
+    "productId": "icloud-plus",
+    "shopId": "kelie",
+    "title": "日本ID(iCloud)密保号",
+    "price": 6.9,
+    "currency": "CNY",
+    "stock": 76,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2405",
+    "tags": [
+      "苹果ID(已开通icloud）",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-cda5b2f8",
+    "productId": "icloud-plus",
+    "shopId": "kelie",
+    "title": "台湾ID(iCloud)密保号",
+    "price": 6.9,
+    "currency": "CNY",
+    "stock": 148,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2406",
+    "tags": [
+      "苹果ID(已开通icloud）",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-688dd2d4",
+    "productId": "icloud-plus",
+    "shopId": "kelie",
+    "title": "中国ID(iCloud)密保号",
+    "price": 6.9,
+    "currency": "CNY",
+    "stock": 179,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2407",
+    "tags": [
+      "苹果ID(已开通icloud）",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-af4e7590",
+    "productId": "icloud-plus",
+    "shopId": "kelie",
+    "title": "韩国ID(iCloud)密保号",
+    "price": 6.9,
+    "currency": "CNY",
+    "stock": 100,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2408",
+    "tags": [
+      "苹果ID(已开通icloud）",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-e81436a2",
+    "productId": "x-id-api",
+    "shopId": "kelie",
+    "title": "美国双重ID-api登录",
+    "price": 2.07,
+    "currency": "CNY",
+    "stock": 1390,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2409",
+    "tags": [
+      "苹果双重id",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-270f1d5e",
+    "productId": "x-id-api-2",
+    "shopId": "kelie",
+    "title": "香港双重ID-api登录",
+    "price": 2.07,
+    "currency": "CNY",
+    "stock": 362,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2410",
+    "tags": [
+      "苹果双重id",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-628c7508",
+    "productId": "x-id-api-3",
+    "shopId": "kelie",
+    "title": "日本双重ID-api登录",
+    "price": 2.07,
+    "currency": "CNY",
+    "stock": 12,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2411",
+    "tags": [
+      "苹果双重id",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-dc57b5a6",
+    "productId": "x-id-api-4",
+    "shopId": "kelie",
+    "title": "台湾双重ID-api登录",
+    "price": 2.07,
+    "currency": "CNY",
+    "stock": 119,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2412",
+    "tags": [
+      "苹果双重id",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-8564bca3",
+    "productId": "x-id-api-5",
+    "shopId": "kelie",
+    "title": "中国双重ID-api登录",
+    "price": 2.07,
+    "currency": "CNY",
+    "stock": 1179,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2413",
+    "tags": [
+      "苹果双重id",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-80ef8a46",
+    "productId": "cursor-pro",
+    "shopId": "kelie",
+    "title": "GROK + GROK BOT + CURSOR + X PREMIUM 1 个月全保",
+    "price": 134.69,
+    "currency": "CNY",
+    "stock": 2,
+    "stockStatus": "low_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2382",
+    "tags": [
+      "grok成品",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-3bb97626",
+    "productId": "netflix",
+    "shopId": "kelie",
+    "title": "Netflix 高级版 10 天",
+    "price": 6.65,
+    "currency": "CNY",
+    "stock": 4,
+    "stockStatus": "low_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2301",
+    "tags": [
+      "Netflix",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-305b595a",
+    "productId": "netflix",
+    "shopId": "kelie",
+    "title": "Netflix 高级版 5 天",
+    "price": 3.32,
+    "currency": "CNY",
+    "stock": 44,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2302",
+    "tags": [
+      "Netflix",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-fc869b1f",
+    "productId": "outlook-account",
+    "shopId": "kelie",
+    "title": "Outlook 认证 - OAuth2 [IMAP/POP3/GRAPH/SMTP] 活跃期 12-36 个月 100% 真实,无跳过",
+    "price": 0.11,
+    "currency": "CNY",
+    "stock": 86921,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2278",
+    "tags": [
+      "微软邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-fe667480",
+    "productId": "outlook-account",
+    "shopId": "kelie",
+    "title": "Outlook 认证 - OAuth2 [ Graph ] 活跃期 12 - 36 个月 (随机跳过)",
+    "price": 0.08,
+    "currency": "CNY",
+    "stock": 114127,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2280",
+    "tags": [
+      "微软邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-7b936b91",
+    "productId": "x-telegram-91-api",
+    "shopId": "kelie",
+    "title": "Telegram飞机号 | 91印度 | API接码登录 |一到五年",
+    "price": 3.26,
+    "currency": "CNY",
+    "stock": 2538,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/1567",
+    "tags": [
+      "精品年号",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-dc6d75dc",
+    "productId": "chatgpt-plus",
+    "shopId": "kelie",
+    "title": "ChatGPT Plus GGPay. 1 个月成品- (质保28天)",
+    "price": 79.63,
+    "currency": "CNY",
+    "stock": 176,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/2805",
+    "tags": [
+      "GPT成品号",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-f6324fdd",
+    "productId": "chatgpt-pro",
+    "shopId": "kelie",
+    "title": "Chatgpt Pro 100美元(旧 x5)成品· 1个月 质保7天",
+    "price": 543,
+    "currency": "CNY",
+    "stock": 9999997,
+    "stockStatus": "in_stock",
+    "delivery": "unknown",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/1991",
+    "tags": [
+      "-高阶定制/升级"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-kelie-0a1ba83c",
+    "productId": "chatgpt-pro",
+    "shopId": "kelie",
+    "title": "CHATGPT PRO 200美元 1 个月成品 质保1天",
+    "price": 856,
+    "currency": "CNY",
+    "stock": 10000000,
+    "stockStatus": "in_stock",
+    "delivery": "unknown",
+    "minQuantity": 1,
+    "url": "https://123456787kelie.top/item/1993",
+    "tags": [
+      "-高阶定制/升级"
+    ],
+    "updatedAt": "2026-12-29T12:09:04.692Z",
+    "firstSeenAt": "2026-12-29T12:09:13.402Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tlao-fedcdf3a",
+    "productId": "gmail-account",
+    "shopId": "tlao",
+    "title": "美区 2026 Gmail 2FA",
+    "price": 8.6,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://ai666.dnxb.cc/item/29",
+    "tags": [
+      "谷歌邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:06.103Z",
+    "firstSeenAt": "2026-12-29T12:09:14.058Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tlao-4a9278f2",
+    "productId": "x-3-gemini-pro-2026-gmail-2fa",
+    "shopId": "tlao",
+    "title": "美区成品号 3个月 Gemini Pro 2026年Gmail 2FA+辅箱",
+    "price": 13.5,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "account",
+    "minQuantity": 1,
+    "url": "https://ai666.dnxb.cc/item/17",
+    "tags": [
+      "Gemini Pro",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:06.103Z",
+    "firstSeenAt": "2026-12-29T12:09:14.058Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tlao-6926cf9c",
+    "productId": "gemini-advanced",
+    "shopId": "tlao",
+    "title": "三个月 Gemini Pro 兑换卡密",
+    "price": 8,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://ai666.dnxb.cc/item/18",
+    "tags": [
+      "Gemini Pro",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:06.103Z",
+    "firstSeenAt": "2026-12-29T12:09:14.058Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tlao-02d14362",
+    "productId": "gmail-account",
+    "shopId": "tlao",
+    "title": "随机地区gmail",
+    "price": 3.8,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://ai666.dnxb.cc/item/31",
+    "tags": [
+      "谷歌邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:06.103Z",
+    "firstSeenAt": "2026-12-29T12:09:14.058Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tlao-ddca37a6",
+    "productId": "x-2026",
+    "shopId": "tlao",
+    "title": "随机 2026邮箱 (辅邮)",
+    "price": 8.6,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://ai666.dnxb.cc/item/23",
+    "tags": [
+      "谷歌邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:06.103Z",
+    "firstSeenAt": "2026-12-29T12:09:14.058Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tlao-4bfa6c3b",
+    "productId": "gmail-account",
+    "shopId": "tlao",
+    "title": "随机 2026 Gmail 2FA",
+    "price": 6.9,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://ai666.dnxb.cc/item/21",
+    "tags": [
+      "谷歌邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:06.103Z",
+    "firstSeenAt": "2026-12-29T12:09:14.058Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tlao-51e03abf",
+    "productId": "x-2026-2fa",
+    "shopId": "tlao",
+    "title": "随机 2026邮箱 2FA+辅邮",
+    "price": 9,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://ai666.dnxb.cc/item/32",
+    "tags": [
+      "谷歌邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:06.103Z",
+    "firstSeenAt": "2026-12-29T12:09:14.058Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tlao-c33552f4",
+    "productId": "x-2020-2024",
+    "shopId": "tlao",
+    "title": "随机 2020-2024年邮箱",
+    "price": 7.9,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "account",
+    "minQuantity": 1,
+    "url": "https://ai666.dnxb.cc/item/3",
+    "tags": [
+      "谷歌邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:06.103Z",
+    "firstSeenAt": "2026-12-29T12:09:14.058Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tlao-a56f3004",
+    "productId": "x-2026-2",
+    "shopId": "tlao",
+    "title": "美区 2026邮箱(辅邮)",
+    "price": 10.6,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://ai666.dnxb.cc/item/26",
+    "tags": [
+      "谷歌邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:06.103Z",
+    "firstSeenAt": "2026-12-29T12:09:14.058Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tlao-7e565daf",
+    "productId": "x-2026-2fa-2",
+    "shopId": "tlao",
+    "title": "美区 2026邮箱 2FA+辅",
+    "price": 11.5,
+    "currency": "CNY",
+    "stock": 250,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://ai666.dnxb.cc/item/22",
+    "tags": [
+      "谷歌邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:06.103Z",
+    "firstSeenAt": "2026-12-29T12:09:14.058Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tlao-bdb42612",
+    "productId": "x-2020-2024-2",
+    "shopId": "tlao",
+    "title": "美区2020-2024年邮箱",
+    "price": 9.4,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "account",
+    "minQuantity": 1,
+    "url": "https://ai666.dnxb.cc/item/5",
+    "tags": [
+      "谷歌邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:06.103Z",
+    "firstSeenAt": "2026-12-29T12:09:14.058Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tlao-af629844",
+    "productId": "gmail-account",
+    "shopId": "tlao",
+    "title": "企业谷歌gmail账号 【2FA】",
+    "price": 2.7,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "account",
+    "minQuantity": 1,
+    "url": "https://ai666.dnxb.cc/item/33",
+    "tags": [
+      "企业谷歌邮箱",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:06.103Z",
+    "firstSeenAt": "2026-12-29T12:09:14.058Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-137689bd",
+    "productId": "chatgpt-plus",
+    "shopId": "aisou",
+    "title": "GPT PLUS 充值卡密(IOS美区质保)",
+    "price": 124,
+    "currency": "CNY",
+    "stock": 59,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/30",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-3f43dd2c",
+    "productId": "chatgpt-go",
+    "shopId": "aisou",
+    "title": "GPT Go 充值月卡卡密(IOS印区质保)",
+    "price": 34,
+    "currency": "CNY",
+    "stock": 104,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/63",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-23935e0b",
+    "productId": "chatgpt-go",
+    "shopId": "aisou",
+    "title": "GPT Go 充值月卡卡密(卡付)",
+    "price": 30,
+    "currency": "CNY",
+    "stock": 266,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/29",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-3f023b07",
+    "productId": "chatgpt-plus",
+    "shopId": "aisou",
+    "title": "ChatGPT Plus 菲区代充卡密",
+    "price": 110,
+    "currency": "CNY",
+    "stock": 406,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/49",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-e7400aa1",
+    "productId": "chatgpt-codex-credits",
+    "shopId": "aisou",
+    "title": "Codex 点数额度充值 (Free账号勿下)",
+    "price": 75,
+    "currency": "CNY",
+    "stock": 289,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/69",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-534b4e40",
+    "productId": "chatgpt-plus",
+    "shopId": "aisou",
+    "title": "ChatGPT Plus 菲区半价优惠代充卡密",
+    "price": 55,
+    "currency": "CNY",
+    "stock": 177,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/88",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-70588532",
+    "productId": "chatgpt-team",
+    "shopId": "aisou",
+    "title": "GPT Team 母号代充(2个标准席位)",
+    "price": 310,
+    "currency": "CNY",
+    "stock": 10,
+    "stockStatus": "in_stock",
+    "delivery": "invite",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/47",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-8904e27e",
+    "productId": "x-gpt-team-5x-1-1",
+    "shopId": "aisou",
+    "title": "GPT Team 5X母号代充(1个高级+1个标准席位)",
+    "price": 950,
+    "currency": "CNY",
+    "stock": 12,
+    "stockStatus": "in_stock",
+    "delivery": "invite",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/73",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-5f67afaa",
+    "productId": "chatgpt-plus",
+    "shopId": "aisou",
+    "title": "GPT PLUS 充值12个月(IOS质保订阅)",
+    "price": 1250,
+    "currency": "CNY",
+    "stock": 3,
+    "stockStatus": "low_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/61",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-7f8161de",
+    "productId": "chatgpt-pro-5x",
+    "shopId": "aisou",
+    "title": "GPT 5X PRO 充值卡密(iOS美区质保)",
+    "price": 620,
+    "currency": "CNY",
+    "stock": 29,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/46",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-606556b8",
+    "productId": "chatgpt-pro-20x",
+    "shopId": "aisou",
+    "title": "GPT 20X PRO 充值卡密(iOS美区质保)",
+    "price": 1250,
+    "currency": "CNY",
+    "stock": 3,
+    "stockStatus": "low_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/32",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-41aa32f8",
+    "productId": "chatgpt-pro-5x",
+    "shopId": "aisou",
+    "title": "GPT PRO 5X 埃及区充值1个月",
+    "price": 605,
+    "currency": "CNY",
+    "stock": 60,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/93",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-5ac0b76e",
+    "productId": "chatgpt-pro-5x",
+    "shopId": "aisou",
+    "title": "GPT PRO 5X 智利区充值1个月",
+    "price": 600,
+    "currency": "CNY",
+    "stock": 51,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/39",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-74216308",
+    "productId": "chatgpt-pro-50x",
+    "shopId": "aisou",
+    "title": "GPT PRO 50X 智利区充值1个月(500刀版本)",
+    "price": 3020,
+    "currency": "CNY",
+    "stock": 3,
+    "stockStatus": "low_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/75",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-d5e008be",
+    "productId": "chatgpt-pro-50x",
+    "shopId": "aisou",
+    "title": "GPT 50X PRO 充值卡密(iOS美区质保)",
+    "price": 3080,
+    "currency": "CNY",
+    "stock": 1,
+    "stockStatus": "low_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/94",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-3150d624",
+    "productId": "chatgpt-pro-5x",
+    "shopId": "aisou",
+    "title": "GPT PRO 5X 菲区代充1个月",
+    "price": 645,
+    "currency": "CNY",
+    "stock": 39,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/23",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-9321c71e",
+    "productId": "chatgpt-pro-20x",
+    "shopId": "aisou",
+    "title": "GPT PRO 20X 菲区代充1个月",
+    "price": 990,
+    "currency": "CNY",
+    "stock": 46,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/24",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-194f139c",
+    "productId": "chatgpt-pro-20x",
+    "shopId": "aisou",
+    "title": "GPT PRO 20X 菲区续费1个月",
+    "price": 990,
+    "currency": "CNY",
+    "stock": 49,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/72",
+    "tags": [
+      "ChatGPT",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-12cd7689",
+    "productId": "gemini-advanced",
+    "shopId": "aisou",
+    "title": "Gemini Pro 充值卡密(iOS土区质保)",
+    "price": 130,
+    "currency": "CNY",
+    "stock": 9,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/100",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-01c95c59",
+    "productId": "gemini-ultra-5x",
+    "shopId": "aisou",
+    "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
+    "price": 620,
+    "currency": "CNY",
+    "stock": 8,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/105",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-ae971793",
+    "productId": "gemini-ultra-20x",
+    "shopId": "aisou",
+    "title": "Gemini 20X Ultra 充值卡密(iOS土区质保)",
+    "price": 1288,
+    "currency": "CNY",
+    "stock": 2,
+    "stockStatus": "low_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/106",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-e4266f94",
+    "productId": "gemini-plus",
+    "shopId": "aisou",
+    "title": "Gemini Plus 美区正价充值月卡",
+    "price": 68,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/102",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-21d638f3",
+    "productId": "gemini-advanced",
+    "shopId": "aisou",
+    "title": "Gemini Pro 美区正价充值月卡",
+    "price": 140,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/101",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-6a3aa603",
+    "productId": "gemini-ultra-5x",
+    "shopId": "aisou",
+    "title": "Gemini Ultra 5X 美区正价充值月卡",
+    "price": 690,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/103",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-7f7b743d",
+    "productId": "gemini-ultra-20x",
+    "shopId": "aisou",
+    "title": "Gemini Ultra 20X 美区正价充值月卡",
+    "price": 1390,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/104",
+    "tags": [
+      "Gemini",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-b66e1ddd",
+    "productId": "claude-pro",
+    "shopId": "aisou",
+    "title": "Claude Pro直充月卡 (IOS渠道)",
+    "price": 128,
+    "currency": "CNY",
+    "stock": 26,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/45",
+    "tags": [
+      "Claude",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-e40dcc28",
+    "productId": "claude-pro",
+    "shopId": "aisou",
+    "title": "Claude Pro 充值月卡 (美区卡付)",
+    "price": 138,
+    "currency": "CNY",
+    "stock": 25,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/95",
+    "tags": [
+      "Claude",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-b2e77ae9",
+    "productId": "x-claude-kyc-4",
+    "shopId": "aisou",
+    "title": "Claude KYC 韩国认证",
+    "price": 80,
+    "currency": "CNY",
+    "stock": 4,
+    "stockStatus": "low_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/53",
+    "tags": [
+      "Claude",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-aea97ffe",
+    "productId": "x-claude-max-5x",
+    "shopId": "aisou",
+    "title": "Claude Max 5X 充值月卡 (美区卡付)",
+    "price": 720,
+    "currency": "CNY",
+    "stock": 5,
+    "stockStatus": "low_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/86",
+    "tags": [
+      "Claude",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-41f62518",
+    "productId": "x-claude-max-20x",
+    "shopId": "aisou",
+    "title": "Claude Max 20X 充值月卡 (美区卡付)",
+    "price": 1460,
+    "currency": "CNY",
+    "stock": 11,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/87",
+    "tags": [
+      "Claude",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-0edd25b5",
+    "productId": "x-muse-10-token",
+    "shopId": "aisou",
+    "title": "Muse 10亿 Token助力自助卡密",
+    "price": 1.2,
+    "currency": "CNY",
+    "stock": 5,
+    "stockStatus": "low_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/109",
+    "tags": [
+      "Muse",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-f46a8abd",
+    "productId": "x-muse-50-token",
+    "shopId": "aisou",
+    "title": "Muse 50亿 Token助力自助卡密",
+    "price": 5.5,
+    "currency": "CNY",
+    "stock": 16,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/110",
+    "tags": [
+      "Muse",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-79bb1935",
+    "productId": "x-muse-100-token",
+    "shopId": "aisou",
+    "title": "Muse 100亿 Token助力自助卡密",
+    "price": 11,
+    "currency": "CNY",
+    "stock": 11,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/111",
+    "tags": [
+      "Muse",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-2baf0479",
+    "productId": "x-muse-300-token",
+    "shopId": "aisou",
+    "title": "Muse 300亿 Token助力自助卡密",
+    "price": 32,
+    "currency": "CNY",
+    "stock": 12,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/112",
+    "tags": [
+      "Muse",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-73562ff9",
+    "productId": "grok-super",
+    "shopId": "aisou",
+    "title": "Grok Super直充卡密-旧版订阅(3个月,非新版3合1)",
+    "price": 260,
+    "currency": "CNY",
+    "stock": 3,
+    "stockStatus": "low_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/37",
+    "tags": [
+      "Grok·X·Cursor 三合一订阅",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-dd52580a",
+    "productId": "x-x-twitter-premium",
+    "shopId": "aisou",
+    "title": "X-Twitter Premium 自助充值年卡( 旧版 )",
+    "price": 315,
+    "currency": "CNY",
+    "stock": 3,
+    "stockStatus": "low_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/74",
+    "tags": [
+      "Grok·X·Cursor 三合一订阅",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-bd82ed39",
+    "productId": "cursor-pro",
+    "shopId": "aisou",
+    "title": "Grok·X·Cursor 三合一订阅 Plus 月卡",
+    "price": 50,
+    "currency": "CNY",
+    "stock": 119,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/14",
+    "tags": [
+      "Grok·X·Cursor 三合一订阅",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-f1c7aa33",
+    "productId": "cursor-pro",
+    "shopId": "aisou",
+    "title": "Grok·X·Cursor 三合一订阅 Premium 减免33%优惠月卡",
+    "price": 134,
+    "currency": "CNY",
+    "stock": 34,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/108",
+    "tags": [
+      "Grok·X·Cursor 三合一订阅",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-cdf95cf4",
+    "productId": "cursor-pro",
+    "shopId": "aisou",
+    "title": "Grok·X·Cursor 三合一订阅 Premium 月卡",
+    "price": 198,
+    "currency": "CNY",
+    "stock": 46,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/81",
+    "tags": [
+      "Grok·X·Cursor 三合一订阅",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-d94525a4",
+    "productId": "cursor-pro",
+    "shopId": "aisou",
+    "title": "Grok·X·Cursor 三合一订阅 Super 月卡",
+    "price": 660,
+    "currency": "CNY",
+    "stock": 34,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/82",
+    "tags": [
+      "Grok·X·Cursor 三合一订阅",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-07333b3d",
+    "productId": "cursor-pro",
+    "shopId": "aisou",
+    "title": "Grok·X·Cursor 三合一订阅 Ultra 月卡",
+    "price": 1288,
+    "currency": "CNY",
+    "stock": 19,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/83",
+    "tags": [
+      "Grok·X·Cursor 三合一订阅",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-f8d4d670",
+    "productId": "x-f51bc03a",
+    "shopId": "aisou",
+    "title": "币安使用教程",
+    "price": 66666,
+    "currency": "CNY",
+    "stock": 10000000,
+    "stockStatus": "in_stock",
+    "delivery": "unknown",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/58",
+    "tags": [
+      "币安使用教程"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-aisou-38c81d1d",
+    "productId": "x-5f8634aa",
+    "shopId": "aisou",
+    "title": "欧易使用教程",
+    "price": 66666,
+    "currency": "CNY",
+    "stock": 10000000,
+    "stockStatus": "in_stock",
+    "delivery": "unknown",
+    "minQuantity": 1,
+    "url": "https://aisou.pro/item/59",
+    "tags": [
+      "欧意使用教程"
+    ],
+    "updatedAt": "2026-12-29T12:09:08.516Z",
+    "firstSeenAt": "2026-12-29T12:09:14.680Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-gptcz-f55d89e9",
+    "productId": "chatgpt-plus",
+    "shopId": "gptcz",
+    "title": "卡充 ChatGPT Plus 单月自助卡密",
+    "price": 115,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://fk.gptcz.cc/item/7",
+    "tags": [
+      "AI",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:09.795Z",
+    "firstSeenAt": "2026-12-29T12:09:15.329Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-gptcz-cfdf34bd",
+    "productId": "chatgpt-pro",
+    "shopId": "gptcz",
+    "title": "卡充 ChatGPT PRO 100",
+    "price": 650,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://fk.gptcz.cc/item/10",
+    "tags": [
+      "AI",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:09.795Z",
+    "firstSeenAt": "2026-12-29T12:09:15.329Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-gptcz-cfdf38fe",
+    "productId": "chatgpt-pro",
+    "shopId": "gptcz",
+    "title": "卡充 ChatGPT PRO 200",
+    "price": 1050,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://fk.gptcz.cc/item/13",
+    "tags": [
+      "AI",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:09.795Z",
+    "firstSeenAt": "2026-12-29T12:09:15.329Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-gptcz-cfdf45c1",
+    "productId": "chatgpt-pro",
+    "shopId": "gptcz",
+    "title": "卡充 ChatGPT PRO 500",
+    "price": 3150,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://fk.gptcz.cc/item/14",
+    "tags": [
+      "AI",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:09.795Z",
+    "firstSeenAt": "2026-12-29T12:09:15.329Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-gptcz-a4785c9f",
+    "productId": "x-chatgpt-code",
+    "shopId": "gptcz",
+    "title": "ChatGPT Code接码自助卡密",
+    "price": 4,
+    "currency": "CNY",
+    "stock": 100,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://fk.gptcz.cc/item/8",
+    "tags": [
+      "AI",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:09.795Z",
+    "firstSeenAt": "2026-12-29T12:09:15.329Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-80a2ad22",
+    "productId": "chatgpt-go",
+    "shopId": "tehuio",
+    "title": "ChatGPT Go一个月 CDK 自助激活",
+    "price": 33,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/46",
+    "tags": [
+      "ChatGPT业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-ccca1596",
+    "productId": "x-suno-premier-cdk",
+    "shopId": "tehuio",
+    "title": "Suno Premier CDK",
+    "price": 168,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/51",
+    "tags": [
+      "Grok业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-eb06b593",
+    "productId": "x-super-grok-3-cdk-3-1",
+    "shopId": "tehuio",
+    "title": "Super Grok 3月 CDK (旧版丨非3合1)",
+    "price": 298,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/55",
+    "tags": [
+      "Grok业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-b70b03b7",
+    "productId": "x-x-premiun",
+    "shopId": "tehuio",
+    "title": "X Premiun 一年 (旧版)",
+    "price": 358,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/56",
+    "tags": [
+      "Grok业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-388c419e",
+    "productId": "github-copilot-pro",
+    "shopId": "tehuio",
+    "title": "GitHub Copilot Max CDK",
+    "price": 718,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/57",
+    "tags": [
+      "Grok业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-433d0464",
+    "productId": "x-muse-10",
+    "shopId": "tehuio",
+    "title": "Muse 成品号(10亿额度)",
+    "price": 10,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "account",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/58",
+    "tags": [
+      "Grok业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-147ee4aa",
+    "productId": "x-muse-40",
+    "shopId": "tehuio",
+    "title": "Muse 成品号(40亿额度)",
+    "price": 28,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "account",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/59",
+    "tags": [
+      "Grok业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-5e9bcdf3",
+    "productId": "x-gpt-ios",
+    "shopId": "tehuio",
+    "title": "秒冲 GPT续费一个月卡密《质保订阅不质保封号》可囤 安卓ios均支持",
+    "price": 140,
+    "currency": "CNY",
+    "stock": 20,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/30",
+    "tags": [
+      "ChatGPT业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-6048c904",
+    "productId": "chatgpt-plus",
+    "shopId": "tehuio",
+    "title": "1个月GPT Plus 成品账号(质保首登)",
+    "price": 55,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "account",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/8",
+    "tags": [
+      "ChatGPT业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-926a79e1",
+    "productId": "gemini-advanced",
+    "shopId": "tehuio",
+    "title": "(仅质保首登)GeminiPro 3个月成品 使用us ip登录",
+    "price": 40,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/5",
+    "tags": [
+      "Google业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-fbfa4f7e",
+    "productId": "x-100-codex-api-pro",
+    "shopId": "tehuio",
+    "title": "100刀Codex API中转额度(纯Pro号池)",
+    "price": 100,
+    "currency": "CNY",
+    "stock": 7,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/10",
+    "tags": [
+      "ChatGPT业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-84fac5fb",
+    "productId": "gemini-advanced",
+    "shopId": "tehuio",
+    "title": "Gemini Pro 1个月自助卡密 iOS渠道 充值自己账号",
+    "price": 135,
+    "currency": "CNY",
+    "stock": 200,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/41",
+    "tags": [
+      "Google业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-49ae6cde",
+    "productId": "x-gpt-pro-1-5x",
+    "shopId": "tehuio",
+    "title": "GPT Pro 自助开通/续费 1个月(内购订阅)5x 版本 可覆盖",
+    "price": 750,
+    "currency": "CNY",
+    "stock": 100,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/13",
+    "tags": [
+      "ChatGPT业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-91ee8b63",
+    "productId": "claude-max",
+    "shopId": "tehuio",
+    "title": "Claude Max 200刀 手工代充1个月",
+    "price": 3000,
+    "currency": "CNY",
+    "stock": 10,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/32",
+    "tags": [
+      "Claude业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-60fb2e02",
+    "productId": "claude-max",
+    "shopId": "tehuio",
+    "title": "Claude Max 100刀 手工代充1个月",
+    "price": 1600,
+    "currency": "CNY",
+    "stock": 8,
+    "stockStatus": "in_stock",
+    "delivery": "recharge",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/33",
+    "tags": [
+      "Claude业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-0c362e16",
+    "productId": "x-google-2",
+    "shopId": "tehuio",
+    "title": "Google验证码(2个月内任意接)",
+    "price": 4,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/24",
+    "tags": [
+      "Google业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-669eccde",
+    "productId": "x-0-451311",
+    "shopId": "tehuio",
+    "title": "0刀虚拟卡(451311,不包任何业务,请测试后批量购买,开卡有成本,激活后无售后)",
+    "price": 6,
+    "currency": "CNY",
+    "stock": 105,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/42",
+    "tags": [
+      "Google业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-b738f1c3",
+    "productId": "x-gpt",
+    "shopId": "tehuio",
+    "title": "GPT续费一个月卡密不可囤(卡付)仅适用免费状态升级,不能覆盖会员",
+    "price": 125,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/2",
+    "tags": [
+      "ChatGPT业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-dd274974",
+    "productId": "x-gpt-pro-200-20x",
+    "shopId": "tehuio",
+    "title": "GPT Pro 200刀自助卡密20x(质保订阅)",
+    "price": 1300,
+    "currency": "CNY",
+    "stock": 100,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/34",
+    "tags": [
+      "ChatGPT业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-fb6cddb1",
+    "productId": "gemini-ultra-5x",
+    "shopId": "tehuio",
+    "title": "Gemini Ultra 5X iOS自助卡密 1个月 开通自己账号",
+    "price": 700,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/44",
+    "tags": [
+      "Google业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-9210d416",
+    "productId": "gemini-ultra-20x",
+    "shopId": "tehuio",
+    "title": "Gemini Ultra 20X自助卡密 1 个月 iOS 充自己账号",
+    "price": 1200,
+    "currency": "CNY",
+    "stock": null,
+    "stockStatus": "in_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/43",
+    "tags": [
+      "Google业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-2fb702bc",
+    "productId": "grok-supergrok",
+    "shopId": "tehuio",
+    "title": "SuperGrok成品号(质保订阅)7天会员",
+    "price": 23,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "account",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/7",
+    "tags": [
+      "Grok业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-98010487",
+    "productId": "claude-pro",
+    "shopId": "tehuio",
+    "title": "Claude Pro1个月成品号(已过kyc)质保交付30分钟内首登",
+    "price": 228,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "account",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/28",
+    "tags": [
+      "Claude业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-tehuio-f528c286",
+    "productId": "x-super-grok-1-ios",
+    "shopId": "tehuio",
+    "title": "Super Grok 自助开通卡密/支持续费 1个月iOS内购",
+    "price": 188,
+    "currency": "CNY",
+    "stock": 0,
+    "stockStatus": "out_of_stock",
+    "delivery": "cdkey",
+    "minQuantity": 1,
+    "url": "https://tehuio.com/item/31",
+    "tags": [
+      "Grok业务",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:10.843Z",
+    "firstSeenAt": "2026-12-29T12:09:15.954Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-wiki123-3ada8e72",
+    "productId": "x-codex",
+    "shopId": "wiki123",
+    "title": "codex 接码",
+    "price": 5,
+    "currency": "CNY",
+    "stock": 33,
+    "stockStatus": "in_stock",
+    "delivery": "auto",
+    "minQuantity": 1,
+    "url": "https://wiki123.top/item/3",
+    "tags": [
+      "热销产品",
+      "自动发货"
+    ],
+    "updatedAt": "2026-12-29T12:09:11.829Z",
+    "firstSeenAt": "2026-12-29T12:09:16.581Z",
+    "isDemo": false
+  },
+  {
+    "id": "offer-wiki123-9d0f13d8",
+    "productId": "x-qq-100-plus",
+    "shopId": "wiki123",
+    "title": "QQ群二维码 前100名进群领取plus优惠券",
+    "price": 9999999,
+    "currency": "CNY",
+    "stock": 10000000,
+    "stockStatus": "in_stock",
+    "delivery": "unknown",
+    "minQuantity": 1,
+    "url": "https://wiki123.top/item/4",
+    "tags": [
+      "热销产品"
+    ],
+    "updatedAt": "2026-12-29T12:09:11.829Z",
+    "firstSeenAt": "2026-12-29T12:09:16.581Z",
+    "isDemo": false
   }
 ]

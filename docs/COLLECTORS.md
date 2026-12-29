@@ -26,6 +26,7 @@ src/data/{shops,products,offers,aliases,dataset-meta}.json → 页面与检索
 | --- | --- | --- | --- |
 | `dujiaoka`（独角数卡新版前台） | `GET {baseUrl}/api/v1/public/products` | `scripts/collect/dujiao.ts` | 返回店铺全部在售商品（标题、价格、SKU、库存、分类、交付类型） |
 | `public-products`（公开商品接口自建站） | `GET {baseUrl}/api/products` | `scripts/collect/public-products.ts` | 数组或 `{ products: [...] }` / `{ data: { products: [...] } }`；支持 `catalog_type=spec_group`（规格组拆成多条报价）、`supply_paused`、`is_hidden`、`require_login`、`warranty_info`、`tags` |
+| `kami`（Kami 风格卡密发卡站） | `GET {baseUrl}/user/api/index/commodity?limit=100&page=N` | `scripts/collect/kami.ts` | `{ code: 200, data: [...] }`，每页 100 条、最多 5 页；字段 `name / user_price|price / stock（数字或"充足"）/ hide / status / delivery_way(0=自动) / inventory_hidden / category.name`；详情页 `{baseUrl}/item/{id}` |
 
 > **User-Agent**：采集器统一使用 `Mozilla/5.0 (compatible; CardHunterBot/0.2; +https://github.com/ShrinkShi/CardHunter)`。部分站点（如 catcard.uk 的 Cloudflare WAF）会拦截只含 `CardHunterBot/0.2` 或带 URL 的 UA；该 UA 仍明确标识了机器人身份与项目地址。
 
@@ -42,6 +43,12 @@ src/data/{shops,products,offers,aliases,dataset-meta}.json → 页面与检索
 | `morimm` | Morimm 卡网 | https://morimm.com | 27 条报价，ChatGPT / Gemini / Codex / Telegram 等 |
 | `aitonse` | Aitonse 小铺 | https://shop.aitonse.com | 20 条报价，Plus 卡密 / 成品号 / Team 为主 |
 | `catcard` | 猫咔 CatCard | https://catcard.uk | 39 条报价，平台 `public-products`；含规格组（中转站额度、Gemini 各档位）、暂停供应 / 隐藏商品 |
+| `kelie` | 8877 自营账号 | https://123456787kelie.top | 50 条报价，平台 `kami`；ChatGPT / Gemini / Cursor / Gmail 等成品号与卡密 |
+| `tlao` | T佬谷歌邮箱店 | https://ai666.dnxb.cc | 12 条报价，平台 `kami`；Gmail 老号 / 资格号 / GCP 号 |
+| `aisou` | Aisou 智充 | https://aisou.pro | 43 条报价，平台 `kami`；AI 订阅卡密为主 |
+| `gptcz` | GPTCZ 卡网 | https://fk.gptcz.cc | 5 条报价，平台 `kami`；ChatGPT 卡密 |
+| `tehuio` | 特惠购 Tehuio | https://tehuio.com | 24 条报价，平台 `kami`；ChatGPT / Claude / Gemini / Grok 充值 |
+| `wiki123` | Wiki123 卡网 | https://wiki123.top | 2 条报价，平台 `kami` |
 
 > 采集数据是采集时刻的快照；重新采集后再次导入即可刷新。演示数据（12 家虚构店铺）与真实采集数据可以共存，各自带 `isDemo` 标记。
 
@@ -292,9 +299,24 @@ npm run data:validate && npm test
 | 标签 | `tags[].text`、`warranty_info` | 合并进报价标签（最多 6 个） |
 | 链接 | `products/{id}/` | 规格组用规格的 `product_id` |
 
+### kami 字段映射（`scripts/collect/kami.ts`）
+
+| CardHunter | 来源字段 | 说明 |
+| --- | --- | --- |
+| 商品名 | `name` | 经 `cleanTitle` 清洗（营销标签如【卡充】会去掉） |
+| 价格 | `user_price` → `price` | 非数字 / ≤0 跳过 |
+| 库存 | `stock` + `inventory_hidden` | 数字 → 数量；`"充足"` 等文字或 `inventory_hidden=1` → `null`（数量未知，状态按上架情况）；`stock=0` → 缺货 |
+| 上下架 / 隐藏 | `status`（1=上架）、`hide`（非 0=隐藏） | 隐藏或下架 → `out_of_stock`、`stock=null`，隐藏商品加标签「隐藏商品」 |
+| 交付方式 | `delivery_way`（0=自动）+ 标题关键词 | 标题含"成品号/卡密/代充/邀请"时按关键词判定，否则按 `delivery_way` |
+| 分类名 | `category.name` | 写入标签（不参与品类推断） |
+| 链接 | `{baseUrl}/item/{id}` | |
+| 报价 id | `offer-<shopId>-<hash8(productId|title)>` | 稳定、幂等 |
+
+> 分页：每页 100 条，`data.length < 100` 或达到 5 页停止。
+
 ## 新增平台适配器
 
-参考 `scripts/collect/dujiao.ts` 或 `scripts/collect/public-products.ts`：
+参考 `scripts/collect/dujiao.ts`、`public-products.ts` 或 `kami.ts`：
 
 - 导出一个 `collectXxx(source, ctx, options)`，返回 `{ feed: { shop, products, offers, full: true }, stats }`；
 - 复用 `taxonomy.ts` 的 `cleanTitle` / `inferCategory` / `inferDelivery` 与 `resolve-product.ts` 的 `createResolveState` / `resolveProductForOffer`；

@@ -1,0 +1,25 @@
+{
+  "shopId": "wiki123",
+  "shopName": "Wiki123 卡网",
+  "snapshots": [
+    {
+      "at": "2026-12-29T12:09:16.581Z",
+      "offers": [
+        {
+          "productId": "x-codex",
+          "title": "codex 接码",
+          "price": 5,
+          "stockStatus": "in_stock",
+          "delivery": "auto"
+        },
+        {
+          "productId": "x-qq-100-plus",
+          "title": "QQ群二维码 前100名进群领取plus优惠券",
+          "price": 9999999,
+          "stockStatus": "in_stock",
+          "delivery": "unknown"
+        }
+      ]
+    }
+  ]
+}

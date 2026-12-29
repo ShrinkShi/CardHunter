@@ -73,6 +73,54 @@
       "platform": "public-products",
       "enabled": true,
       "note": "自建站公开商品接口 /api/products（含规格组 spec_group、暂停供应 supply_paused）"
+    },
+    {
+      "id": "kelie",
+      "name": "8877 自营账号",
+      "baseUrl": "https://123456787kelie.top",
+      "platform": "kami",
+      "enabled": true,
+      "note": "Kami 风格卡密站，公开商品接口 /user/api/index/commodity"
+    },
+    {
+      "id": "tlao",
+      "name": "T佬谷歌邮箱店",
+      "baseUrl": "https://ai666.dnxb.cc",
+      "platform": "kami",
+      "enabled": true,
+      "note": "Kami 风格卡密站；Gmail 老号 / 资格号 / GCP 号"
+    },
+    {
+      "id": "aisou",
+      "name": "Aisou 智充",
+      "baseUrl": "https://aisou.pro",
+      "platform": "kami",
+      "enabled": true,
+      "note": "Kami 风格卡密站；AI 订阅卡密"
+    },
+    {
+      "id": "gptcz",
+      "name": "GPTCZ 卡网",
+      "baseUrl": "https://fk.gptcz.cc",
+      "platform": "kami",
+      "enabled": true,
+      "note": "Kami 风格卡密站；ChatGPT 卡密"
+    },
+    {
+      "id": "tehuio",
+      "name": "特惠购 Tehuio",
+      "baseUrl": "https://tehuio.com",
+      "platform": "kami",
+      "enabled": true,
+      "note": "Kami 风格卡密站；ChatGPT / Claude / Gemini / Grok 充值"
+    },
+    {
+      "id": "wiki123",
+      "name": "Wiki123 卡网",
+      "baseUrl": "https://wiki123.top",
+      "platform": "kami",
+      "enabled": true,
+      "note": "Kami 风格卡密站"
     }
   ]
 }

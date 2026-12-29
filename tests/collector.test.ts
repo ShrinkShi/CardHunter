@@ -13,6 +13,7 @@ import {
   hash8,
 } from "../scripts/collect/taxonomy";
 import { collectPublicProductsApi, mapPublicApiProducts, type PublicApiProduct } from "../scripts/collect/public-products";
+import { collectKami, mapKamiItems, parseKamiStock, resolveKamiStockStatus, type KamiItem } from "../scripts/collect/kami";
 import { offerCaveat } from "../src/lib/caveats";
 import {
   collectDujiao,
@@ -62,6 +63,7 @@ const STANDARD_PRODUCTS: Record<string, { name: string; category: string }> = {
   "gemini-ultra-5x": { name: "Gemini Ultra 5x", category: "ai-subscription" },
   "gemini-ultra-20x": { name: "Gemini Ultra 20x", category: "ai-subscription" },
   "claude-ultra": { name: "Claude Ultra", category: "ai-subscription" },
+  "gmail-account": { name: "Gmail 账号", category: "account" },
 };
 
 function makeCtx(): DatasetContext {
@@ -399,6 +401,117 @@ test("人工合并映射（productOverrides）：byTitle / byCustomId 优先于�
     { shopId: "shop-x", shopName: "测试卡网", baseUrl: "https://shop-x.com", nowIso: NOW, ctx: ctx2 },
   );
   assert.equal(second[0]!.productId, "netflix", "byCustomId 映射应覆盖已有自定义商品");
+});
+
+test("Kami 库存解析：数字 / 文字 / 隐藏数量 / 下架", () => {
+  assert.equal(parseKamiStock(41, 0), 41);
+  assert.equal(parseKamiStock("充足", 0), null);
+  assert.equal(parseKamiStock("12", 0), 12);
+  assert.equal(parseKamiStock(41, 1), null);
+  assert.equal(parseKamiStock(null, 0), null);
+
+  assert.equal(resolveKamiStockStatus({ hide: 0, status: 1 }, 41), "in_stock");
+  assert.equal(resolveKamiStockStatus({ hide: 0, status: 1 }, 3), "low_stock");
+  assert.equal(resolveKamiStockStatus({ hide: 0, status: 1 }, 0), "out_of_stock");
+  assert.equal(resolveKamiStockStatus({ hide: 0, status: 1 }, null), "in_stock");
+  assert.equal(resolveKamiStockStatus({ hide: 1, status: 1 }, 41), "out_of_stock");
+  assert.equal(resolveKamiStockStatus({ hide: 0, status: 0 }, 41), "out_of_stock");
+});
+
+test("mapKamiItems：字段映射、库存文字、隐藏/下架、自定义商品", () => {
+  const ctx = makeCtx();
+  const items: KamiItem[] = [
+    { id: 2416, name: "ChatGPT Plus成品 1个月24小时质保", user_price: 45.6, price: 45.6, stock: 41, hide: 0, status: 1, delivery_way: 0, category: { name: "GPT成品号" } },
+    { id: 29, name: "【美区】2026 Gmail 2FA 【渠道二稳定抗封】", user_price: 8.6, stock: 0, hide: 0, status: 1, delivery_way: 0, category: { name: "谷歌邮箱" } },
+    { id: 30, name: "【卡充】ChatGPT Plus 单月自助卡密", user_price: 115, stock: "充足", hide: 0, status: 1, delivery_way: 0 },
+    { id: 7, name: "隐藏商品", user_price: 9, stock: 5, hide: 1, status: 1 },
+    { id: 8, name: "下架商品", user_price: 9, stock: 5, hide: 0, status: 0 },
+    { id: 9, name: "免费商品", user_price: 0, stock: 1, status: 1 },
+    { id: 10, name: "神秘服务", user_price: 12, stock: 3, hide: 0, status: 1, delivery_way: 0 },
+  ];
+  const { products, offers } = mapKamiItems(items, {
+    shopId: "shop-x",
+    shopName: "测试卡网",
+    baseUrl: "https://shop-x.com",
+    nowIso: NOW,
+    ctx,
+  });
+
+  assert.equal(offers.length, 6, "免费商品应被跳过");
+  assert.deepEqual(
+    offers.map((offer) => offer.title),
+    ["ChatGPT Plus成品 1个月24小时质保", "美区 2026 Gmail 2FA", "ChatGPT Plus 单月自助卡密", "隐藏商品", "下架商品", "神秘服务"],
+  );
+
+  const [plus, gmail, cdk, hidden, offline, mystery] = offers;
+  assert.equal(plus!.productId, "chatgpt-plus");
+  assert.equal(plus!.price, 45.6);
+  assert.equal(plus!.stock, 41);
+  assert.equal(plus!.stockStatus, "in_stock");
+  assert.equal(plus!.url, "https://shop-x.com/item/2416");
+  assert.ok(plus!.tags.includes("自动发货") && plus!.tags.includes("GPT成品号"));
+
+  assert.equal(gmail!.productId, "gmail-account");
+  assert.equal(gmail!.stockStatus, "out_of_stock");
+  assert.equal(gmail!.stock, 0);
+
+  // "充足" → 数量未知但状态有货；标题含"卡密" → cdkey
+  assert.equal(cdk!.productId, "chatgpt-plus");
+  assert.equal(cdk!.stock, null);
+  assert.equal(cdk!.stockStatus, "in_stock");
+  assert.equal(cdk!.delivery, "cdkey");
+
+  for (const offer of [hidden!, offline!]) {
+    assert.equal(offer.stockStatus, "out_of_stock");
+    assert.equal(offer.stock, null);
+  }
+  assert.ok(hidden!.tags.includes("隐藏商品"));
+
+  assert.ok(mystery!.productId.startsWith("x-"));
+  assert.equal(mystery!.stockStatus, "low_stock");
+  // 隐藏商品 / 下架商品 / 神秘服务 无法匹配标准商品 → 3 个自定义商品
+  assert.equal(products.length, 3);
+  assert.deepEqual(
+    products.map((product) => product.name).sort(),
+    ["下架商品", "神秘服务", "隐藏商品"].sort(),
+  );
+});
+
+test("collectKami：分页抓取与 feed 生成（注入假 fetch）", async () => {
+  const page1 = Array.from({ length: 100 }, (_, index) => ({
+    id: index + 1,
+    name: index === 0 ? "ChatGPT Plus 代充 月卡" : `神秘服务 ${index + 1}`,
+    user_price: 10 + index,
+    stock: 20,
+    hide: 0,
+    status: 1,
+    delivery_way: 0,
+  }));
+  const page2 = [{ id: 200, name: "ChatGPT Go 月卡 CDK", user_price: 33, stock: "充足", hide: 0, status: 1, delivery_way: 0 }];
+  let calls = 0;
+  const fakeFetch = (async (input: RequestInfo | URL) => {
+    calls += 1;
+    const url = String(input);
+    const body = url.includes("page=1") ? { code: 200, data: page1 } : { code: 200, data: page2 };
+    return new Response(JSON.stringify(body), { status: 200, headers: { "content-type": "application/json" } });
+  }) as unknown as typeof fetch;
+
+  const { feed, stats } = await collectKami(
+    { id: "shop-x", name: "测试卡网", baseUrl: "https://shop-x.com", platform: "kami" },
+    makeCtx(),
+    { fetchImpl: fakeFetch, now: new Date(NOW) },
+  );
+  assert.equal(calls, 2, "第一页满 100 条时应继续抓第二页");
+  assert.equal(stats.rawProducts, 101);
+  assert.equal(stats.offers, 101);
+  assert.equal(feed.full, true);
+  assert.equal(feed.shop.platform, "kami");
+  assert.equal(feed.shop.domain, "shop-x.com");
+  assert.equal(feed.offers[0]!.productId, "chatgpt-plus");
+  const go = feed.offers.find((offer) => offer.productId === "chatgpt-go");
+  assert.ok(go);
+  assert.equal(go!.stock, null);
+  assert.equal(go!.stockStatus, "in_stock");
 });
 
 test("offerCaveat：识别需资格号 / 无质保 / 下单前看说明", () => {

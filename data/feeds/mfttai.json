@@ -26,36 +26,9 @@
       "信息由公开接口自动采集，价格与库存可能滞后，购买前请回到原站核验",
       "自动采集不代表推荐或担保"
     ],
-    "lastCheckedAt": "2026-12-29T11:50:08.673Z"
+    "lastCheckedAt": "2026-12-29T12:08:51.530Z"
   },
-  "products": [
-    {
-      "id": "x-gemini-cdk-gemini-ultra5x",
-      "name": "Gemini 卡冲 CDK / gemini ultra5x月卡",
-      "category": "ai-subscription",
-      "aliases": [
-        "Gemini 卡冲 CDK / gemini ultra5x月卡",
-        "【官方充值】Gemini  卡冲 CDK"
-      ],
-      "description": "📢下单前请务必了解以下商品详情，下单后即默认已了解并同意详情内容 Gemini 官方卡充 CDK，充自己的谷歌账号。 会员不可升级不可覆盖，到期可续，质保掉订阅不质保封号, 掉订阅按剩余天数退款 。不保证可以使用Antigravity，Antigravity是看号资格。 发货方式：下单后发兑换网站和卡密， 自助充值(",
-      "tags": [
-        "自动采集"
-      ]
-    },
-    {
-      "id": "x-gemini-cdk-gemini-ultra20x",
-      "name": "Gemini 卡冲 CDK / gemini ultra20x月卡",
-      "category": "ai-subscription",
-      "aliases": [
-        "Gemini 卡冲 CDK / gemini ultra20x月卡",
-        "【官方充值】Gemini  卡冲 CDK"
-      ],
-      "description": "📢下单前请务必了解以下商品详情，下单后即默认已了解并同意详情内容 Gemini 官方卡充 CDK，充自己的谷歌账号。 会员不可升级不可覆盖，到期可续，质保掉订阅不质保封号, 掉订阅按剩余天数退款 。不保证可以使用Antigravity，Antigravity是看号资格。 发货方式：下单后发兑换网站和卡密， 自助充值(",
-      "tags": [
-        "自动采集"
-      ]
-    }
-  ],
+  "products": [],
   "offers": [
     {
       "id": "offer-mfttai-201e2c9e",
@@ -70,7 +43,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-2023de1d",
@@ -85,7 +58,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-773e4d99",
@@ -100,7 +73,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-77389c1a",
@@ -115,7 +88,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-773dbcb5",
@@ -130,7 +103,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-74ccf248",
@@ -145,7 +118,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-6118099b",
@@ -160,7 +133,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-611bd724",
@@ -175,7 +148,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-611625a5",
@@ -190,7 +163,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-611b4640",
@@ -205,7 +178,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-920f3485",
@@ -220,7 +193,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-920b66fc",
@@ -235,7 +208,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-92098306",
@@ -250,7 +223,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-920ea3a1",
@@ -265,7 +238,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-3739d3f8",
@@ -280,7 +253,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-24e57f1f",
@@ -295,7 +268,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-24e748d2",
@@ -310,7 +283,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-24e39b29",
@@ -325,7 +298,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-24e94ca8",
@@ -340,7 +313,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-f8e051ca",
@@ -355,7 +328,7 @@
         "GPT IOS",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-7169f631",
@@ -370,7 +343,7 @@
         "GPT IOS",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-28f69d16",
@@ -385,7 +358,7 @@
         "GPT IOS",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-0fe55359",
@@ -400,7 +373,7 @@
         "GPT IOS",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-381f843c",
@@ -415,7 +388,7 @@
         "GPT 接码",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-805404b5",
@@ -430,7 +403,7 @@
         "GPT Codex 额度",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-5b98efd3",
@@ -445,7 +418,7 @@
         "GPT Codex 额度",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-cc27ab5f",
@@ -460,7 +433,7 @@
         "GPT Codex 额度",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-b8698040",
@@ -475,7 +448,7 @@
         "GPT Codex 额度",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-394cb005",
@@ -490,7 +463,7 @@
         "GPT Codex 额度",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-0ff821fd",
@@ -505,7 +478,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-f70ff9c4",
@@ -520,7 +493,7 @@
         "GPT 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-3c702ddf",
@@ -535,7 +508,7 @@
         "GPT IOS",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-6741b08e",
@@ -550,7 +523,7 @@
         "Grok 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-8e89b484",
@@ -565,7 +538,7 @@
         "Grok 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-eb5c0be4",
@@ -580,7 +553,7 @@
         "Grok 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-958f17b6",
@@ -595,7 +568,7 @@
         "Grok 卡付",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-b01f95be",
@@ -610,7 +583,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-0b5d965d",
@@ -625,7 +598,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-2743ae0a",
@@ -640,7 +613,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-59e732c4",
@@ -655,7 +628,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     },
     {
       "id": "offer-mfttai-0b5c7b49",
@@ -670,7 +643,7 @@
         "Gemini",
         "自动发货"
       ],
-      "updatedAt": "2026-12-29T11:50:08.673Z"
+      "updatedAt": "2026-12-29T12:08:51.530Z"
     }
   ],
   "full": true
