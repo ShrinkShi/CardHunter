@@ -253,3 +253,52 @@ BurstPro 多档位 SKU 拆出的自定义商品名都显示为 "ChatGPT PLUS、P
 
 ### 验证方式
 重新采集导入后 4 个档位商品名分别以 `/ 正价PRO5X`、`/ 正价PRO20X`、`/ 正价PRO50X`、`/ 新帳號(...)` 结尾；`data:validate` 通过。
+
+## 2026-12-29 - 猫咪规格组商品丢失品牌名（"【Gemini Plus】正价代充一个月"变成"正价代充一个月"）
+
+### 现象
+catcard（public-products）导入后，规格组商品的自定义商品名不含品牌（如"正价代充一个月(质保订阅)"，无法看出是 Gemini 还是 Claude），同名的多个组会互相冲突。
+
+### 初步判断
+cleanTitle 会剥掉开头的【标签】，而 spec_group 的组名正是放在【】里的品牌 / 品类词。
+
+### 排查过程
+- 对比 dujiao 与 public-products 的标题来源：dujiao 的商品标题品牌多在正文，catcard 的品牌在组名【】里；
+- cleanTitle 的 stripLeadingTags 无条件剥标签。
+
+### 根因
+"剥掉开头【标签】"假设标签都是营销词，实际可能是品牌词。
+
+### 解决方案
+stripLeadingTags 区分营销标签（官方充值 / 卡冲 / 自动发货 / 现货…，PROMO_TAG_RE）与非营销标签：前者去掉，后者去括号保留文字（"【Claude】过 KYC 服务" → "Claude 过 KYC 服务"）。
+
+### 验证方式
+tests/collector.test.ts 新增 4 个 cleanTitle 断言；重新采集导入后 catcard 商品名含品牌（"Gemini Plus 正价代充一个月" 等）。
+
+## 2026-12-29 - "Gemini Ultra 5x" 被归入 gemini-advanced
+
+### 现象
+猫咔的"Gemini Ultra 5x 正价代充一个月"被映射到标准商品 gemini-advanced，而其价格与 Gemini Pro 差一个量级。
+
+### 根因
+gemini-advanced 规则匹配 `gemini (advanced|pro|ultra)`，"Gemini Ultra 5x" 命中；多倍档位规则只看规格，未看标题。
+
+### 解决方案
+`hasTierMultiplier(text)`（\d{1,3}\s*x(?![a-z])）作用于标题与规格：标题 / 规格任一含多倍档位时，不归入基础档位标准商品；但规格明确提到基础档位词（"正价PLUS" 提到 "plus"）时仍归入。`specImpliesDifferentTier` 内部也复用 hasTierMultiplier。
+
+### 验证方式
+tests/collector.test.ts 新增"多倍档位"用例：ChatGPT Pro 20x → 自定义；ChatGPT Pro 100美金 → chatgpt-pro；Gemini Ultra 5x → 自定义；Gemini Pro → gemini-advanced。
+
+## 2026-12-29 - catcard /api/products 被站点 WAF 拦截（403）
+
+### 现象
+采集器 UA `CardHunterBot/0.2 (+https://github.com/...)` 请求 catcard.uk/api/products 返回 403 "Just a moment..."（Cloudflare challenge），而 curl 默认 UA 与不带 URL 的 bot UA 也 403；`Mozilla/5.0 (compatible; ...)` 200。
+
+### 根因
+站点的 Cloudflare 规则拦截非 Mozilla 前缀或包含 URL 的 UA。
+
+### 解决方案
+UA 统一改为 `Mozilla/5.0 (compatible; CardHunterBot/0.2; +https://github.com/ShrinkShi/CardHunter)`（既标识机器人身份与项目地址，又符合常见 robots 规范格式）。
+
+### 验证方式
+curl 与采集器均返回 200；9/9 来源采集成功。

@@ -85,3 +85,30 @@
 ### 风险
 - 价格历史目前每家只有 1 个采集日快照，走势图需再次采集后出现；
 - 部分自定义商品名称较长（原站标题截断）；标准商品匹配规则仍需人工抽查。
+
+## 2026-12-29 - 第四轮：public-products 适配器 + 猫咔 CatCard + 归类规则修复
+
+### 变更范围
+- 新采集平台适配器；共享商品解析模块；归类规则修复；第 9 家真实卡网接入；测试与文档。
+
+### 具体改动
+- `scripts/collect/resolve-product.ts`（新）：`createResolveState` / `resolveProductForOffer`（规格优先、specImpliesDifferentTier 不回退、hasTierMultiplier 多倍档位、品牌词表、composeTierTitle）；
+- `scripts/collect/public-products.ts`（新）：fetch /api/products、mapPublicApiProducts、collectPublicProductsApi、CLI（`npm run collect:public`）；
+- `scripts/collect/dujiao.ts`：复用 resolve-product（删掉内联解析与 composeTierTitle / makeCustomProductId）；UA 更新；
+- `scripts/collect/taxonomy.ts`：PROMO_TAG_RE + stripLeadingTags 保留品牌标签文字；ai-api 增「点数/點數」；grok-supergrok 收紧；
+- `config/collector-sources.json`：新增 catcard（platform public-products）；`run-collectors.ts` 按 platform 分发（SUPPORTED_PLATFORMS）；
+- `src/lib/types.ts` + `labels.ts`：ShopPlatform 新增 `public-api`；
+- 数据：data/feeds/catcard.json、data/history/catcard.json；src/data 更新为 21 店铺 / 138 商品 / 386 报价；
+- 测试：collector.test.ts 增 3 项（多倍档位、public-products 映射、三种响应形态），共 76 个；
+- 文档：COLLECTORS（平台表 / 9 家店铺 / 多倍档位 / 标题标签处理 / public-products 字段映射 / 适配器指引）、DEVELOPMENT、PROJECT_STRUCTURE、API 概览数字、指南页；截图更新。
+
+### 验证情况
+- `npm test`：76 个（61 pass / 15 skipped demo-only / 0 fail）；
+- lint、tsc 通过；build 成功（167 个静态页面）；
+- `npm run smoke:ui` 20/20；
+- 采集 9/9 成功（含 dry-run）；导入幂等（full feed 替换：catcard 移除 22 条 / 清理 10 个孤儿商品）；`data:validate` 通过；
+- API / HTML 复核：「中转站额度」→ AI API 中转额度（¥1 起，7 条报价，含猫咔）；catcard 店铺页含「公开 API 自建站」徽标、39 条报价、访问原站。
+
+### 风险
+- public-products 字段以公开接口为准，其它自建站字段名可能不同（适配器做了常见变体兼容，未穷举）；
+- ldxp shopApi 需要有效 shop token，当前 registry 中无可用 token。

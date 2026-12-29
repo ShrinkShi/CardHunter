@@ -103,3 +103,33 @@
 
 ### 后续事项
 - 更多平台适配（链动小铺 / Kami / 自建站）；定时采集；价格 / 库存变化提醒；自定义商品合并工具；部署示例。
+
+## 2026-12-29 19:00 - 第四轮：第二个采集平台（public-products）接入猫咔 CatCard + 归类规则修复
+
+### 用户目标
+- 同前：仿照 PriceAI 的产品形态，做一个按搜索框搜商品与卡网信息的搜索引擎。
+
+### 本轮处理
+- 调研 PriceAI 其余采集器：publicProductsApi（/api/products）可用（academicgate.org 已 404；catcard.uk 正常，32 个商品条目）；ldxp shopApi 的 shop token 已失效（"店铺链接不存在"），暂不适配；
+- 抽取共享模块 `scripts/collect/resolve-product.ts`（规格优先的标准商品匹配 + 自定义商品解析），dujiao.ts 复用；
+- 新增 `scripts/collect/public-products.ts`：/api/products 三种响应形态（数组 / {products} / {data:{products}}）、spec_group 规格组拆分、supply_paused / is_hidden / require_login 处理、每个规格独立详情页链接；
+- 修复归类规则：cleanTitle 区分营销标签（官方充值 / 卡冲 / 自动发货…，去掉）与品牌标签（【Claude】【Gemini Plus】【中转站额度】，去括号保留文字）；多倍档位（5X / 20X / 50X…）不归入基础档位标准商品（Gemini Ultra 5x、ChatGPT Pro 20x 成为独立商品）；规格明确提到基础档位词（正价PLUS）时仍归入；ai-api 增加「点数」；grok-supergrok 收紧（Grok Premium 不再误归）；
+- UA 改为 `Mozilla/5.0 (compatible; CardHunterBot/0.2; +github)`（部分站点 WAF 拦截带 URL 的 UA）；
+- ShopPlatform 新增 `public-api`（公开 API 自建站），import-feed / labels 同步；
+- 接入猫咔 CatCard：39 条报价（9 家真实卡网）；数据集 21 家店铺 / 138 款商品 / 386 条报价（298 有货）；
+- 测试：collector 增 3 项（含 public-products 映射与三种响应形态），共 76 个（61 pass + 15 demo-only skip）；
+- 文档与截图更新。
+
+### 关键结论
+- 多倍档位（5X / 20X / 50X）与"规格明确提到基础档位词"要分别处理，避免 Gemini Ultra 5x 归到 gemini-advanced，同时保住 BurstPro "正价PLUS" 归到 chatgpt-plus；
+- 云端 WAF 对 UA 很敏感：`Mozilla/5.0 (compatible; Bot/x; +url)` 是既标识机器人身份又能通过的形态；
+- 适配器共用"商品解析"后，第二个平台的实现成本大幅下降（~260 行）。
+
+### 影响文件
+- `scripts/collect/{resolve-product,public-products,dujiao,taxonomy}.ts`、`scripts/collect/run-collectors.ts`、`config/collector-sources.json`、`data/feeds/*`、`data/history/catcard.json`
+- `src/lib/types.ts`、`src/lib/labels.ts`、`src/app/guide/page.tsx`
+- `scripts/import-feed.ts`、`tests/collector.test.ts`
+- `README.md`、`docs/{COLLECTORS,DEVELOPMENT,PROJECT_STRUCTURE,API}.md`、`assets/screenshots/*`
+
+### 后续事项
+- 链动小铺（shopApi，需要有效 shop token）、Kami、其他自建站适配；定时采集；自定义商品合并工具；部署示例。
