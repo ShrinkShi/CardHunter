@@ -350,3 +350,31 @@ merge 工具端到端测试后执行 `git checkout -- src/data` 回滚数据，�
 
 ### 验证方式
 `npm test` 83 个全绿；重新采集导入后 catcard 数据里 "卡充 美区 Grok Plus CDK" 标题清洗效果符合预期。
+
+## 2026-12-29 - 号池站 / 额度包 / Free 普号 被误归标准商品，拉低有货最低价
+
+### 现象
+导入 8 家新 Kami 店后，`chatgpt-plus` 有货最低价变成 ¥9.9（"国内直连号池站 ChatGPT Plus 一次性额度加量包…兑换码"），还有「Chatgpt Free 普号(hotmail 含快捷取件)」被归到 outlook-account、「free Codex 授權 RT & Json / outlook信箱…」被归到 outlook-account。
+
+### 根因
+标题里出现品牌词（ChatGPT Plus / hotmail / outlook）就命中标准商品规则，但这些是第三方号池服务 / 额度包 / Free 账号 / Codex 授权，不是对应订阅或邮箱商品本身。
+
+### 解决方案
+在 `resolveStandardProduct` 最前面加 `NON_STANDARD_TITLE_RE`（号池|號池|加量包|额度包|流量包|一次性额度|镜像站|chatgpt free|gpt 普号|free plan|codex.{0,8}(授权|rt|json)）→ 直接返回 null（生成自定义商品）；collector 测试补充 4 个排除标题。
+
+### 验证方式
+重新采集导入后 `chatgpt-plus` 最低价恢复 ¥45.6（8877 自营账号 成品号），被排除标题落到 `x-chatgpt-plus-…` / `x-chatgpt-free-hotmail` / `x-free-codex-rt-json` 等自定义商品；`data:validate` 与 83 个测试通过。
+
+## 2026-12-29 - Kami 接口 "已售罄" 文字被当成数量未知（显示有货）
+
+### 现象
+web3chirou 的部分商品 `stock` 是字符串 "已售罄"，parseKamiStock 返回 null → resolveKamiStockStatus 判为 in_stock（错误）。
+
+### 根因
+只处理了"充足"类文字与数字，未处理售罄类文字。
+
+### 解决方案
+parseKamiStock 先匹配 已售罄|售完|缺货|下架 → 0；再匹配 充足|无限|大量 → null；再尝试数字。
+
+### 验证方式
+collector 测试新增 `parseKamiStock("已售罄", 0) === 0`；重采后 web3chirou 缺货数从 281 → 计入售罄文字后保持一致/正确。

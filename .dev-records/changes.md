@@ -184,3 +184,25 @@
 ### 风险
 - kami 采集器默认最多 5 页（500 个商品），超长店铺会被截断（当前数据集最长 50 条）；
 - "充足" 库存无具体数量，展示为「有货」。
+
+## 2026-12-29 - 第八轮：Kami 再扩 8 家 + 非标准商品排除
+
+### 变更范围
+- 采集来源扩展（23 家）、Kami 库存文字处理、非标准商品排除、数据重采、测试与文档。
+
+### 具体改动
+- `config/collector-sources.json`：新增 yuebing / nikoers / shopcardai / shihuiai / talkai / web3chirou / yhmo / zhanghao66（platform kami）；
+- `scripts/collect/kami.ts`：parseKamiStock 识别"已售罄/售完/缺货/下架"→0；
+- `scripts/collect/resolve-product.ts`：`NON_STANDARD_TITLE_RE` 排除（号池/加量包/额度包/流量包/一次性额度/镜像站/ChatGPT Free/free plan/Codex 授权）；
+- 数据：新增 8 个 feed 与历史快照；src/data 更新为 35 店铺 / 340 商品（63 标准 + 277 自定义）/ 1043 报价（637 有货）；
+- 测试：collector 的不误归用例增加 4 个标题；
+- 文档：README（23 家真实卡网、数量、采集器说明）、COLLECTORS（8 家店铺、非标准商品排除说明）、DEVELOPMENT（测试描述）、API 概览数字；截图更新（shop = 账号66 批发店）。
+
+### 验证情况
+- `npm test`：83 个（67 pass / 16 skipped demo-only / 0 fail）；lint、tsc 通过；
+- `npm run build` 成功（383 个静态页面）；`smoke:ui` 20/20；`data:validate` 通过；
+- 线上复核：ChatGPT Plus 47 条 / 17 店 / ¥45.6 起；Gemini Ultra 5x 8 条 / 7 店 / ¥620 起；overview 35/340/1043/637。
+
+### 风险
+- 大店铺（蔚莱云 340 条）中大量缺货商品（281 条）会进入数据集，搜索默认展示但排序靠后；可用「仅看有货」筛选；
+- 采集偶发失败（gptcz 一次 fetch failed），沿用上次 feed；可在下一轮重新采集。

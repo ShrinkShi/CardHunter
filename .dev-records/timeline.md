@@ -212,3 +212,28 @@
 
 ### 后续事项
 - 链动小铺（shopApi，需有效 token）；定时采集 workflow；长尾自定义商品合并；Docker 实测。
+
+## 2026-12-29 20:50 - 第八轮：Kami 采集再扩 8 家 + 非标准商品排除
+
+### 用户目标
+- 同前：仿照 PriceAI 的产品形态，做一个按搜索框搜商品与卡网信息的搜索引擎。
+
+### 本轮处理
+- 探测 PriceAI kami 清单中剩余的 18 个域名，8 家可访问（fk.ybkjs.top 月饼科技社、nikoers.com、shopcardai.click、shihuiai.cn 实惠AI批发网、talkai.cyou ai-buy、web3chirou.com 蔚莱云 Ai、yh-mo.xyz、zhanghao66.com 账号66 批发店）；registry 现 23 个来源（8 独角数卡 + 1 public-products + 14 Kami）；
+- kami 适配器库存文字补充：已售罄 / 售完 / 缺货 / 下架 → 0（缺货）；充足 → 数量未知；
+- 新增 `NON_STANDARD_TITLE_RE` 非标准商品排除：号池 / 号池站 / 加量包 / 额度包 / 流量包 / 一次性额度 / 镜像站 / ChatGPT Free 普号 / free plan / Codex 授权（RT·JSON）→ 不归入标准商品，生成自定义商品；修复「国内直连号池站 ChatGPT Plus 月会员」被归入 chatgpt-plus（把有货最低价拉到 ¥9.9）与「Chatgpt Free 普号(hotmail…)」被归入 outlook-account 的问题；
+- 重新采集 + 导入全部 23 家（gptcz 一次 fetch failed，沿用上一次 feed）；
+- 数据集：35 家卡网（23 真实 + 12 演示）/ 340 款商品（63 标准 + 277 自定义）/ 1043 条报价（637 有货）；ChatGPT Plus 47 条 / 17 店 / ¥45.6 起；Gemini Ultra 5x 8 条 / 7 店 / ¥620 起；
+- 测试 83 个（新增 4 个排除标题用例）；文档与截图更新。
+
+### 关键结论
+- 采集规模上来后，"标题含品牌词但不是该商品"（号池站、额度包、Free 普号、Codex 授权）是拉低标准商品最低价的主要噪声来源，需要显式排除清单；
+- kami 接口的库存字段混合了数字与文字（"已售罄" / "充足"），文字要先归一化再判断状态。
+
+### 影响文件
+- `config/collector-sources.json`、`scripts/collect/{kami,resolve-product}.ts`
+- `data/feeds/{8家}.json`、`data/history/*`、`src/data/*.json`
+- `tests/collector.test.ts`、`README.md`、`docs/{COLLECTORS,DEVELOPMENT,API}.md`、`assets/screenshots/*`
+
+### 后续事项
+- 链动小铺（shopApi，需 token）；长尾自定义商品合并；定时采集；Docker 实测。
