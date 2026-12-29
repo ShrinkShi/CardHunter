@@ -206,3 +206,30 @@
 ### 风险
 - 大店铺（蔚莱云 340 条）中大量缺货商品（281 条）会进入数据集，搜索默认展示但排序靠后；可用「仅看有货」筛选；
 - 采集偶发失败（gptcz 一次 fetch failed），沿用上次 feed；可在下一轮重新采集。
+
+## 2026-12-29 - 第九轮：数据看板 / 最低价审计 / 定金与捆绑包归类修复
+
+### 变更范围
+- 质量审计脚本、/status 数据看板、三类误归类修复、展示层"需补差价"徽标、文档与截图。
+
+### 具体改动
+- `scripts/audit-prices.ts`（新）+ `npm run audit:prices`：按标准商品列出 Top-N 有货报价，SUSPICIOUS_RE / CONDITIONAL_RE 标记，--strict 非零退出；
+- `src/app/status/page.tsx`（新）+ `src/lib/sources.ts`（新）：数据看板（概览卡 / 库存分布 / 卡网表含历史快照数 / 来源登记表）；
+- `scripts/collect/taxonomy.ts`：cleanTitle 保留含补差价/定金/补款的括号；github-copilot-pro 规则改 `copilot(?!\s*max)`；
+- `scripts/collect/resolve-product.ts`：NON_STANDARD_TITLE_RE 扩充 补差价/定金/三合一/二合一/合集/组合套餐/捆绑；
+- `src/lib/caveats.ts`：新增「需补差价」徽标规则；OfferLine 与商品页自动生效；
+- `src/components/SiteFooter.tsx`、`src/app/sitemap.ts`：页脚加"数据看板"、sitemap 加 /status；
+- 数据重采：gptcz 本轮 fetch failed 一次（沿用上次 feed）；数据集 35 店铺 / 352 商品 / 1043 报价；
+- 测试：collector.test.ts 增 cleanTitle 保留价格括号、排除与徽标断言，共 83 个；
+- 文档：COLLECTORS/DEVELOPMENT/PROJECT_STRUCTURE/DEPLOYMENT/README 同步；新增 assets/screenshots/status.png。
+
+### 验证情况
+- `npm test`：83 个（67 pass / 16 skipped / 0 fail）；lint、tsc 通过；
+- `npm run build` 成功（396 个静态页面，含 /status）；`smoke:ui` 20/20；
+- `npm run audit:prices -- --strict`：63 个标准商品，0 条疑似误归类；
+- /status HTTP 200，内容复核（35 家卡网 · 23 家真实采集 · 55 个快照 · 23/23 来源）；
+- 线上复核：ChatGPT Pro 最低价 ¥543（39 条/12 店）、Cursor Pro ¥115.9、GitHub Copilot Pro ¥82.9。
+
+### 风险
+- /status 是构建期静态页，数据更新后需重新构建；
+- audit 的标记基于正则，可能有漏报（需人工抽查配合）。

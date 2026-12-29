@@ -237,3 +237,29 @@
 
 ### 后续事项
 - 链动小铺（shopApi，需 token）；长尾自定义商品合并；定时采集；Docker 实测。
+
+## 2026-12-29 21:05 - 第九轮：数据看板 + 最低价审计 + 定金/捆绑包归类修复
+
+### 用户目标
+- 同前：仿照 PriceAI 的产品形态，做一个按搜索框搜商品与卡网信息的搜索引擎。
+
+### 本轮处理
+- 新增 `scripts/audit-prices.ts` + `npm run audit:prices`：对 63 个标准商品列出最便宜的有货报价，标记 [疑似]（号池/加量包/额度包/试用/免费/补差价/定金/三合一/合集…）与 [条件]（半价/资格/无质保/拼车/三人车/旧版/接码…），`--strict` 用于扩源回归；
+- 人工审计发现并修复三类误归类：① NikoCard「GPT Pro代充一个月 200$（…补差价…）」¥10 被归到 chatgpt-pro；② Aisou/账号66 的「Grok·X·Cursor 三合一订阅」被归到 cursor-pro；③ 特惠购「GitHub Copilot Max CDK」被归到 github-copilot-pro；
+- 修复手段：cleanTitle 保留含"补差价/定金/补款"的括号说明；NON_STANDARD_TITLE_RE 扩充（补差价/定金/三合一/合集/组合套餐等）；github-copilot-pro 规则改为 `copilot(?!\s*max)`；报价行新增「需补差价」徽标；
+- 新增 `/status` 数据看板（构建期静态页）：数据集规模、库存分布、35 家卡网报价/有货/最近核验/历史快照数、23 个采集来源登记表；页脚与 sitemap 同步；
+- 文档：COLLECTORS（排除词扩充、"扩源后的质量检查"章节）、DEVELOPMENT / PROJECT_STRUCTURE（audit-prices / sources.ts / status）、DEPLOYMENT（上线检查清单加 audit:prices / /status）、README；新增 status 截图；
+- 验证：83 测试全绿、lint/tsc、build（396 静态页含 /status）、smoke 20/20、/status HTTP 200 + 内容复核、audit strict 0 疑似。
+
+### 关键结论
+- "最低价审计"是扩源后最有用的回归检查：自动发现定金链接（标价 ¥10）、捆绑包（三合一）、档位变体（Copilot Max）三类误归类；
+- cleanTitle 剥联系方式括号时，可能把"补差价"这类价格条件一起剥掉——价格类括号要保留，并在展示层加徽标。
+
+### 影响文件
+- `scripts/audit-prices.ts`（新）、`src/app/status/page.tsx`（新）、`src/lib/sources.ts`（新）
+- `scripts/collect/taxonomy.ts`（cleanTitle / copilot 规则）、`scripts/collect/resolve-product.ts`（排除清单）、`src/lib/caveats.ts`（需补差价）
+- `src/components/SiteFooter.tsx`、`src/app/sitemap.ts`、`tests/collector.test.ts`
+- `README.md`、`docs/*`、`assets/screenshots/status.png`
+
+### 后续事项
+- 定时采集 workflow（workflow_dispatch）；长尾自定义商品合并；Docker 实测；价格历史随采集积累。

@@ -378,3 +378,22 @@ parseKamiStock 先匹配 已售罄|售完|缺货|下架 → 0；再匹配 充足
 
 ### 验证方式
 collector 测试新增 `parseKamiStock("已售罄", 0) === 0`；重采后 web3chirou 缺货数从 281 → 计入售罄文字后保持一致/正确。
+
+## 2026-12-29 - 三类新的误归类（定金链接 / 三合一捆绑包 / Copilot Max）
+
+### 现象
+最低价审计发现：① chatgpt-pro 最低价 ¥10（NikoCard "GPT Pro代充一个月 200$(… 下单后补差价找客服…)"，实为补差价定金）；② cursor-pro 最低价 ¥49（"Grok·X·Cursor 三合一订阅 Plus 月卡"，是 Grok+X+Cursor 捆绑包）；③ github-copilot-pro 出现 "GitHub Copilot Max CDK" ¥718（Copilot Max ≠ Copilot Pro）。
+
+### 根因
+- cleanTitle 会剥掉含"客服"的括号，把"下单后补差价"的价格说明一起剥掉，导致排除规则在清洗后标题上失效（resolver 收到的是原始标题，规则修复后已解决）；
+- NON_STANDARD_TITLE_RE 未覆盖定金 / 补差价 / 捆绑包词；
+- github-copilot-pro 规则 `copilot` 太宽，"Copilot Max" 也命中。
+
+### 解决方案
+- NON_STANDARD_TITLE_RE 增加 补差价/補差價/补差/定金/訂金/订金/补拍/补款/三合一/二合一/四合一/多合一/合集/组合套餐/捆綁；
+- cleanTitle 保留含 补差/定金/补款 的括号；
+- github-copilot-pro 规则改为 `copilot(?!\s*max)`；
+- caveats 新增「需补差价」徽标，报价行展示。
+
+### 验证方式
+`npm run audit:prices -- --strict`：63 个标准商品 0 条疑似；tests/collector.test.ts 新增用例；线上 ChatGPT Pro ¥543 / Cursor Pro ¥115.9 / GitHub Copilot Pro ¥82.9。
