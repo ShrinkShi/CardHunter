@@ -93,6 +93,16 @@ test("别名与热门词配置可用", () => {
   }
 });
 
+test("别名配置包含常用拼音词（weiruan / naifei / wangpan / youxi）", () => {
+  const terms = (canonical: string) => aliases.groups.find((group) => group.canonical === canonical)?.terms ?? [];
+  assert.ok(terms("microsoft").includes("weiruan"));
+  assert.ok(terms("netflix").includes("naifei"));
+  assert.ok(terms("netdisk").includes("wangpan"));
+  assert.ok(terms("game").includes("youxi"));
+  assert.ok(terms("member").includes("huiyuan"));
+  assert.ok(terms("recharge").includes("daichong"));
+});
+
 test("summarizePrices：有货最低价优先，缺货只作为兜底", () => {
   const base = offers[0]!;
   const summary = summarizePrices([

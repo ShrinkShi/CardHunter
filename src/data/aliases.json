@@ -13,7 +13,8 @@
       "terms": [
         "claude",
         "anthropic",
-        "克劳德"
+        "克劳德",
+        "kelaode"
       ]
     },
     {
@@ -36,14 +37,16 @@
       "terms": [
         "netflix",
         "奈飞",
-        "网飞"
+        "网飞",
+        "naifei"
       ]
     },
     {
       "canonical": "youtube",
       "terms": [
         "youtube",
-        "油管"
+        "油管",
+        "youguan"
       ]
     },
     {
@@ -58,21 +61,24 @@
       "terms": [
         "microsoft",
         "微软",
-        "m365"
+        "m365",
+        "weiruan"
       ]
     },
     {
       "canonical": "google",
       "terms": [
         "google",
-        "谷歌"
+        "谷歌",
+        "guge"
       ]
     },
     {
       "canonical": "apple",
       "terms": [
         "apple",
-        "苹果"
+        "苹果",
+        "pingguo"
       ]
     },
     {
@@ -103,7 +109,9 @@
       "terms": [
         "网盘",
         "云盘",
-        "云存储"
+        "云存储",
+        "wangpan",
+        "yunpan"
       ]
     },
     {
@@ -115,21 +123,25 @@
         "v2ray",
         "ss",
         "科学上网",
-        "梯子"
+        "梯子",
+        "jichang",
+        "jiedian"
       ]
     },
     {
       "canonical": "vpn",
       "terms": [
         "vpn",
-        "加速器"
+        "加速器",
+        "jiasuqi"
       ]
     },
     {
       "canonical": "api",
       "terms": [
         "api",
-        "token"
+        "token",
+        "jiekou"
       ]
     },
     {
@@ -161,7 +173,9 @@
         "账号",
         "成品号",
         "账户",
-        "帐号"
+        "帐号",
+        "zhanghao",
+        "chengpinhao"
       ]
     },
     {
@@ -169,7 +183,8 @@
       "terms": [
         "邮箱",
         "email",
-        "mail"
+        "mail",
+        "youxiang"
       ]
     },
     {
@@ -177,7 +192,9 @@
       "terms": [
         "会员",
         "订阅",
-        "vip"
+        "vip",
+        "huiyuan",
+        "dingyue"
       ]
     },
     {
@@ -186,7 +203,9 @@
         "代充",
         "直充",
         "充值",
-        "续费"
+        "续费",
+        "daichong",
+        "chongzhi"
       ]
     },
     {
@@ -194,7 +213,8 @@
       "terms": [
         "卡密",
         "cdk",
-        "兑换码"
+        "兑换码",
+        "kami"
       ]
     },
     {
@@ -212,7 +232,8 @@
         "team",
         "席位",
         "邀请",
-        "拼车"
+        "拼车",
+        "tuandui"
       ]
     },
     {
@@ -227,7 +248,8 @@
       "terms": [
         "设计",
         "作图",
-        "美工"
+        "美工",
+        "sheji"
       ]
     },
     {
@@ -242,14 +264,31 @@
       "terms": [
         "学习",
         "课程",
-        "coursera"
+        "coursera",
+        "xuexi",
+        "kecheng"
       ]
     },
     {
       "canonical": "video",
       "terms": [
         "视频",
-        "剪辑"
+        "剪辑",
+        "jianji"
+      ]
+    },
+    {
+      "canonical": "music",
+      "terms": [
+        "yinyue",
+        "音乐"
+      ]
+    },
+    {
+      "canonical": "game",
+      "terms": [
+        "youxi",
+        "游戏"
       ]
     }
   ],

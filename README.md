@@ -45,7 +45,7 @@ CardHunter 想解决的是「**我想买某个东西，哪家卡网在卖、多�
 
 | 模块 | 说明 |
 | --- | --- |
-| 首页搜索 | 大搜索框 + 输入联想（商品名 / 别名 / 卡网名 / 品类）+ 热门搜索词 + 最近搜索 |
+| 首页搜索 | 大搜索框 + 输入联想（商品名 / 别名 / 卡网名 / 品类）+ 热门搜索词 + 最近搜索；支持中文、英文、别名与**拼音**（`weiruan` → 微软、`naifei` → 奈飞、`wangpan` → 网盘、`youxi` → 游戏） |
 | 搜索页 | 输入即搜（160ms 防抖），结果、筛选、排序、分页全部同步到 URL，可分享、可前进后退 |
 | 商品聚合 | 命中的报价按标准商品聚合；「有货最低价」只统计有货与库存紧张的报价，缺货/未知明确标注 |
 | 筛选与分面 | 品类、卡网、交付方式、价格区间、仅看有货；分面计数基于查询级结果，不受当前筛选影响 |
@@ -54,11 +54,11 @@ CardHunter 想解决的是「**我想买某个东西，哪家卡网在卖、多�
 | 卡网大全 / 卡网页 | 按品类浏览卡网；店铺概况、在售商品、最近更新报价、风险提示、联系方式与支付方式 |
 | 使用指南 | 搜索原理、数据接入方式、风险边界的可读说明（`/guide`） |
 | 检索 API | `/api/search`、`/api/suggest`、`/api/overview`，见 [docs/API.md](docs/API.md) |
-| 数据工具 | 数据校验、统计、演示数据生成器、Feed 导入脚本（`npm run data:validate` 等） |
+| 数据工具 | 数据校验、统计、演示数据生成器、Feed 导入脚本（`npm run data:validate` 等）；自定义商品合并工具（`npm run merge:product`，映射写入 `config/product-overrides.json`，后续采集自动归入标准商品） |
 | 采集器 | 两种公开接口采集器（`npm run collect:all`）：独角数卡 `/api/v1/public/products` 与公开商品接口 `/api/products`（猫咔 CatCard 等）；自动匹配标准商品（规格优先、多倍档位 5X/20X 不归入基础档位）、为无法匹配的商品生成自定义条目、推断品类与交付方式，输出 feed JSON 后导入；完整 feed 导入时替换该店旧报价并清理孤儿商品 |
 | 价格历史 | 每次导入记录快照到 `data/history/<shopId>.json`；商品页展示近 30 天「有货最低价」走势、历史最低价与较首次变化（快照 ≥2 个采集日后出曲线） |
 | 报价提示 | 从原站标题自动识别「需资格/搭配」「无质保」「下单前看说明」等限制条件，在报价行以提示徽标展示 |
-| 测试 | 76 个 Node 单元测试（分词 / 排序 / 筛选 / 分面 / 数据完整性 / 采集器映射 / 价格历史）+ 20 项浏览器交互冒烟检查 |
+| 测试 | 79 个 Node 单元测试（分词 / 排序 / 筛选 / 分面 / 数据完整性 / 采集器映射 / 价格历史 / 合并映射）+ 20 项浏览器交互冒烟检查 |
 | 其他 | 深色模式、响应式布局、SEO（metadata / sitemap / robots / JSON-LD）、无障碍标签 |
 
 ## 技术栈
@@ -156,8 +156,10 @@ CardHunter/
 │  │  ├─ labels.ts / format.ts / types.ts
 │  └─ data/                   # JSON 数据集（见上）
 ├─ scripts/                   # 演示数据生成、校验、统计、Feed 导入、UI 冒烟
+│  ├─ merge-products.ts       # 自定义商品合并工具（--list / --from --to）
 │  └─ collect/                # 采集器：taxonomy.ts / resolve-product.ts / dujiao.ts / public-products.ts / run-collectors.ts
-├─ config/collector-sources.json  # 采集来源登记表（id / 名称 / baseUrl / enabled）
+├─ config/collector-sources.json  # 采集来源登记表（id / 名称 / baseUrl / platform / enabled）
+├─ config/product-overrides.json   # 自定义商品 → 标准商品的人工合并映射（merge:product 维护）
 ├─ data/feeds/                # 采集器输出的 feed JSON（审计与重复导入用）
 ├─ data/history/              # 每次导入记录的价格历史快照（按店铺）
 ├─ tests/                     # node:test 单元测试 + fixtures/dataset.ts 夹具
@@ -177,13 +179,14 @@ CardHunter/
 | `npm run build` / `npm run start` | 生产构建 / 启动生产服务 |
 | `npm run lint` | ESLint 检查 |
 | `npm run typecheck` | TypeScript 类型检查（`tsc --noEmit`） |
-| `npm test` | 运行 76 个单元测试（node:test + tsx；其中 15 个依赖演示数据的断言在混合数据集下自动跳过） |
+| `npm test` | 运行 79 个单元测试（node:test + tsx；其中 16 个依赖演示数据的断言在混合数据集下自动跳过） |
 | `npm run data:validate` | 校验数据集（ID、引用、价格、库存、演示边界） |
 | `npm run data:stats` | 打印数据集统计 |
 | `npm run import:feed -- <feed.json> [--dry-run]` | 导入外部 Feed（真实卡网数据） |
 | `npm run collect:all` | 采集 registry 中启用的独角数卡来源，输出 `data/feeds/<id>.json` |
 | `npm run collect:dujiao -- --source <id>` | 采集单个独角数卡来源（或 `--url <baseUrl> --id <id> --name <名称>`） |
 | `npm run collect:public -- --source <id>` | 采集单个 public-products 来源（`/api/products`） |
+| `npm run merge:product -- --list` / `--from <x-...> --to <标准商品>` | 查看 / 合并自定义商品到标准商品（写入 `config/product-overrides.json`） |
 | `npm run smoke:ui` | 浏览器交互冒烟测试（需先启动服务与本机 Chrome/Edge） |
 
 ## 文档
@@ -192,6 +195,7 @@ CardHunter/
 - [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) — 本地开发、测试、搜索模块与样式系统
 - [docs/DATA.md](docs/DATA.md) — 数据模型、校验规则、Feed 导入与真实数据接入
 - [docs/COLLECTORS.md](docs/COLLECTORS.md) — 独角数卡采集器、来源登记表、映射规则与合规注意
+- [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) — Node / Docker / Vercel 部署与定时采集思路
 - [docs/API.md](docs/API.md) — `/api/search`、`/api/suggest`、`/api/overview` 的参数与响应
 - 站内 `/guide` — 面向普通用户的搜索原理与风险说明
 
@@ -208,10 +212,11 @@ CardHunter/
 - [x] 采集器：独角数卡公开商品接口采集器（已接入 8 家真实卡网）
 - [x] 价格历史：导入时记录快照，商品页展示近 30 天走势与历史最低价
 - [ ] 更多发卡网系统适配：链动小铺（shopApi）、Kami、其他自建站（目前已支持独角数卡与 public-products 公开接口）
-- [ ] 定时采集（cron / GitHub Actions）与价格 / 库存变化提醒
+- [ ] 定时采集（cron / GitHub Actions）与价格 / 库存变化提醒（思路见 docs/DEPLOYMENT.md）
 - [ ] 用户提交：卡网 / 商品提交与审核流程
 - [ ] 数据持久化：把 JSON 数据集迁移到数据库（如 Supabase / SQLite）以支持更大规模
-- [ ] 部署示例：Vercel / Docker / Cloudflare 的部署说明
+- [x] 部署说明：Node / Docker / Vercel（docs/DEPLOYMENT.md + Dockerfile，Docker 未在本机验证）
+- [ ] Cloudflare / 容器编排等更多部署示例
 
 ## 参考与致谢
 

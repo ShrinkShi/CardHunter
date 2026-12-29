@@ -214,6 +214,16 @@ test("价格区间非法时自动交换，负数被忽略", () => {
   assert.equal(negative.appliedFilters.priceMin, undefined);
 });
 
+test("拼音搜索：weiruan / naifei / wangpan / youxi 命中对应商品", { skip: demoSkip }, () => {
+  assert.equal(search({ q: "naifei" }).products[0]?.product.id, "netflix");
+  assert.equal(search({ q: "weiruan" }).products[0]?.product.id, "microsoft-365");
+  assert.ok(search({ q: "wangpan" }).products.some((hit) => hit.product.id === "baidu-netdisk-svip"));
+  const game = search({ q: "youxi" });
+  assert.ok(game.totalProducts > 0);
+  assert.ok(game.products.every((hit) => hit.product.category === "game"));
+  assert.equal(search({ q: "kelaode" }).products[0]?.product.id, "claude-pro");
+});
+
 test("suggest：前缀 / 子串 / 空查询", { skip: demoSkip }, () => {
   const empty = suggest("");
   assert.ok(empty.length > 0);

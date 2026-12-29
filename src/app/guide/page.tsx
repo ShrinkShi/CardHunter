@@ -84,6 +84,8 @@ export default function GuidePage() {
               <li>
                 别名组在 <code>src/data/aliases.json</code> 中维护，例如 <code>gpt / chatgpt / openai</code>、
                 <code>奈飞 / netflix / 网飞</code>、<code>网盘 / 云盘 / 云存储</code>。查询里的词会自动扩展到同组词，权重 0.75。
+                别名组里还包含常用拼音：<code>weiruan</code>（微软）、<code>naifei</code>（奈飞）、<code>wangpan</code>（网盘）、
+                <code>youxi</code>（游戏）、<code>huiyuan</code>（会员）、<code>daichong</code>（代充）等。
               </li>
               <li>
                 意图词（「哪家」「便宜」「多少钱」「推荐」「会员」等）只做低权重加分，不影响召回门槛，所以
@@ -158,6 +160,10 @@ export default function GuidePage() {
               <li>
                 <strong>手工维护</strong>：按上述结构直接编辑 JSON，然后运行 <code>npm run data:validate</code> 与
                 <code>npm test</code>。把记录里的 <code>isDemo</code> 去掉或设为 <code>false</code>，并填写真实的域名与商品链接，页面就会显示「去原站」按钮。
+              </li>
+              <li>
+                <strong>合并自定义商品</strong>：采集时无法匹配标准商品的标题会生成 <code>x-</code> 开头的自定义商品；确认归属后可用
+                <code>npm run merge:product -- --from x-… --to 标准商品id</code> 合并（映射写入 <code>config/product-overrides.json</code>，后续采集自动归入）。
               </li>
               <li>
                 <strong>Feed 导入</strong>：准备一个 feed JSON（包含 <code>shop</code>、可选的 <code>products</code> 与

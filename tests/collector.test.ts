@@ -320,6 +320,27 @@ test("collectPublicProductsApi：解析数组 / { products } / { data: { product
   );
 });
 
+test("人工合并映射（productOverrides）：byTitle / byCustomId 优先于自动规则", () => {
+  const ctx = makeCtx();
+  ctx.productOverrides = { byTitle: { "gpt 5x pro": "chatgpt-pro" }, byCustomId: {} };
+  const { offers } = mapDujiaoProducts(
+    [{ slug: "x", title: { "zh-CN": "GPT 5x pro" }, price_amount: "650", stock_status: "in_stock", auto_stock_available: 1, fulfillment_type: "auto" }],
+    { shopId: "shop-x", shopName: "测试卡网", baseUrl: "https://shop-x.com", nowIso: NOW, ctx },
+  );
+  assert.equal(offers[0]!.productId, "chatgpt-pro", "byTitle 映射应覆盖多倍档位规则");
+
+  const ctx2 = makeCtx();
+  ctx2.existingProductIds.add("x-mystery");
+  ctx2.existingProductNames.set("神秘服务", "x-mystery");
+  ctx2.productCategoryById.set("x-mystery", "other");
+  ctx2.productOverrides = { byTitle: {}, byCustomId: { "x-mystery": "netflix" } };
+  const { offers: second } = mapDujiaoProducts(
+    [{ slug: "m", title: { "zh-CN": "神秘服务" }, price_amount: "10", stock_status: "in_stock", auto_stock_available: 1, fulfillment_type: "auto" }],
+    { shopId: "shop-x", shopName: "测试卡网", baseUrl: "https://shop-x.com", nowIso: NOW, ctx: ctx2 },
+  );
+  assert.equal(second[0]!.productId, "netflix", "byCustomId 映射应覆盖已有自定义商品");
+});
+
 test("offerCaveat：识别需资格号 / 无质保 / 下单前看说明", () => {
   assert.equal(offerCaveat("gpt plus半价号官方充值(菲律宾区)"), "需资格/搭配");
   assert.equal(offerCaveat("GPT PLUS 菲区半价代充 账号必须有单月半价资格"), "需资格/搭配");

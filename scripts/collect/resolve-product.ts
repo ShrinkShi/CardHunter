@@ -108,6 +108,15 @@ export function resolveProductForOffer(params: {
 }): string {
   const { rawTitle, spec, rawFullTitle, categoryName, description, shopName, ctx, state } = params;
 
+  // 0) 人工合并映射（config/product-overrides.json）：按清洗后的标题直接归入指定标准商品
+  const overrides = ctx.productOverrides;
+  if (overrides) {
+    const titleKey = cleanTitle(rawTitle).toLowerCase();
+    const fullKey = cleanTitle(rawFullTitle).toLowerCase();
+    const mapped = overrides.byTitle[titleKey] ?? overrides.byTitle[fullKey];
+    if (mapped && ctx.existingProductIds.has(mapped)) return mapped;
+  }
+
   // 1) 规格能唯一确定标准商品 → 直接采用（规格是最具体的证据）
   if (spec) {
     const specMatches = matchAllStandardProducts(spec).filter((id) => ctx.existingProductIds.has(id));
@@ -146,6 +155,9 @@ export function resolveProductForOffer(params: {
   };
 
   if (knownId) {
+    // 人工合并映射：已存在的自定义商品被指定归入标准商品
+    const mapped = ctx.productOverrides?.byCustomId[knownId];
+    if (mapped && ctx.existingProductIds.has(mapped)) return mapped;
     // 已存在的自定义商品：品类与推断不一致时，随 feed 一并更新
     const currentCategory = ctx.productCategoryById.get(knownId);
     if (currentCategory && currentCategory !== targetCategory) {

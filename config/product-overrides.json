@@ -1,0 +1,5 @@
+{
+  "note": "把采集时自动生成的自定义商品（x- 开头）合并到标准商品的映射。byTitle 以清洗后的商品标题（小写）为键；byCustomId 以自定义商品 id 为键。由 npm run merge:product 维护，也可手工编辑。",
+  "byTitle": {},
+  "byCustomId": {}
+}

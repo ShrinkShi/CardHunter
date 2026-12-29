@@ -209,9 +209,38 @@ npm run data:validate && npm test
 
 ### 把自定义商品合并为标准商品
 
-1. 在 `src/data/products.json` 里新建标准商品（或复用已有 id）；
-2. 把对应报价的 `productId` 改成标准商品 id（`data/feeds/*.json` 与 `src/data/offers.json` 都可以改）；
-3. 或者在 `scripts/collect/taxonomy.ts` 的 `PRODUCT_RULES` 里加一条规则，下次采集自动归类（记得补测试）。
+**方式一：合并工具（推荐）**
+
+```bash
+npm run merge:product -- --list                                    # 查看自定义商品（x- 开头）与报价数
+npm run merge:product -- --from x-gpt-5x-pro --to chatgpt-pro      # 合并（--dry-run 只预览）
+npm run data:validate && npm test
+```
+
+工具会：
+
+1. 把 `--from` 商品的全部报价 `productId` 改为 `--to`；
+2. 从 `src/data/products.json` 移除 `--from`；
+3. 把映射写入 `config/product-overrides.json`（`byCustomId` + `byTitle`）。采集器在 `resolveProductForOffer` 里**最先**检查该映射，因此下次采集时同一标题 / 同一自定义商品 id 会直接归入标准商品，不会再次生成自定义条目。
+
+`config/product-overrides.json` 也可以手工编辑：
+
+```json
+{
+  "byTitle": { "gpt 5x pro": "chatgpt-pro" },
+  "byCustomId": { "x-gpt-5x-pro": "chatgpt-pro" }
+}
+```
+
+> `byTitle` 以清洗后的商品标题（小写）为键；`byCustomId` 以自定义商品 id 为键。目标商品必须已存在于 `products.json`（如需要新的标准商品，先手工添加）。
+
+**方式二：改规则**
+
+在 `scripts/collect/taxonomy.ts` 的 `PRODUCT_RULES` 里加一条规则，下次采集自动归类（记得补 `tests/collector.test.ts` 的用例）。
+
+**方式三：手工编辑 JSON**
+
+把对应报价的 `productId` 改成标准商品 id，并删除自定义商品条目。
 
 ## 幂等与重复采集
 

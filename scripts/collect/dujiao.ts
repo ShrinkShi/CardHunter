@@ -116,6 +116,13 @@ export interface Feed {
   full?: boolean;
 }
 
+export interface ProductOverrides {
+  /** 清洗后的商品标题（小写）→ 标准商品 id。 */
+  byTitle: Record<string, string>;
+  /** 自定义商品 id（x- 开头）→ 标准商品 id。 */
+  byCustomId: Record<string, string>;
+}
+
 export interface DatasetContext {
   existingProductIds: Set<string>;
   /** 小写商品名 → 商品 id（复用已存在的自定义商品，实现跨店铺聚合）。 */
@@ -123,6 +130,23 @@ export interface DatasetContext {
   /** 商品 id → 品类 id。 */
   productCategoryById: Map<string, string>;
   categoryIds: Set<string>;
+  /** 人工维护的合并映射（config/product-overrides.json，由 npm run merge:product 维护）。 */
+  productOverrides?: ProductOverrides;
+}
+
+export const OVERRIDES_FILE = resolve(ROOT, "config/product-overrides.json");
+
+/** 读取人工维护的"自定义商品 → 标准商品"合并映射（文件不存在时返回空映射）。 */
+export function loadProductOverrides(file = OVERRIDES_FILE): ProductOverrides {
+  try {
+    const raw = JSON.parse(readFileSync(file, "utf8")) as Partial<ProductOverrides>;
+    return {
+      byTitle: raw.byTitle && typeof raw.byTitle === "object" ? raw.byTitle : {},
+      byCustomId: raw.byCustomId && typeof raw.byCustomId === "object" ? raw.byCustomId : {},
+    };
+  } catch {
+    return { byTitle: {}, byCustomId: {} };
+  }
 }
 
 export function loadDatasetContext(dataDir = DATA_DIR): DatasetContext {
@@ -137,6 +161,7 @@ export function loadDatasetContext(dataDir = DATA_DIR): DatasetContext {
     existingProductNames: new Map(products.map((product) => [String(product.name).toLowerCase(), product.id])),
     productCategoryById: new Map(products.map((product) => [product.id, product.category])),
     categoryIds: new Set(categories.map((category) => category.id)),
+    productOverrides: loadProductOverrides(),
   };
 }
 

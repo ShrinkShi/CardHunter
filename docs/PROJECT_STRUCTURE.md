@@ -50,7 +50,8 @@ CardHunter/
 │  ├─ seed-demo-data.mjs           # 演示数据生成器（确定性）
 │  ├─ validate-data.ts             # 数据校验
 │  ├─ data-stats.ts                # 数据统计
-│  ├─ import-feed.ts               # Feed 导入
+│  ├─ import-feed.ts               # Feed 导入（full feed 替换旧报价 + 价格历史快照）
+│  ├─ merge-products.ts            # 自定义商品合并工具（--list / --from --to → product-overrides.json）
 │  ├─ smoke-ui.mjs                 # 浏览器交互冒烟测试（playwright-core + 本机 Chrome）
 │  └─ collect/
 │     ├─ taxonomy.ts               # 标题清洗、品类推断、交付方式推断、标准商品匹配规则、档位/多倍档位判断
@@ -59,6 +60,8 @@ CardHunter/
 │     ├─ public-products.ts        # 公开商品接口采集器（/api/products，如猫咔 CatCard）
 │     └─ run-collectors.ts         # 依次运行 registry 中启用的来源（按 platform 分发）
 ├─ config/collector-sources.json   # 采集来源登记表（id / name / baseUrl / platform / enabled）
+├─ config/product-overrides.json   # 自定义商品 → 标准商品的人工合并映射（merge:product 维护）
+├─ Dockerfile / .dockerignore      # 生产镜像（docs/DEPLOYMENT.md 有说明）
 ├─ data/feeds/                     # 采集器输出的 feed JSON（data/feeds/<id>.json）
 ├─ data/history/                   # 每次导入记录的价格历史快照（data/history/<shopId>.json）
 ├─ tests/
@@ -67,7 +70,7 @@ CardHunter/
 │  ├─ engine.test.ts               # 基于夹具的引擎行为测试
 │  ├─ collector.test.ts            # 采集器规则与映射测试
 │  └─ history.test.ts              # 价格历史聚合测试
-├─ docs/                           # 本文档、DEVELOPMENT、DATA、COLLECTORS、API
+├─ docs/                           # 本文档、DEVELOPMENT、DATA、COLLECTORS、API、DEPLOYMENT
 ├─ assets/screenshots/             # README 截图
 ├─ .dev-records/                   # 开发过程记录
 ├─ package.json / tsconfig.json / next.config.ts / postcss.config.mjs / eslint.config.mjs
