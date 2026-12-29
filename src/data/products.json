@@ -1,0 +1,948 @@
+[
+  {
+    "id": "chatgpt-plus",
+    "name": "ChatGPT Plus",
+    "category": "ai-subscription",
+    "brand": "OpenAI",
+    "aliases": [
+      "GPT Plus",
+      "ChatGPT 会员",
+      "Plus 会员",
+      "chatgpt plus 订阅"
+    ],
+    "description": "OpenAI 的 ChatGPT Plus 订阅，支持 GPT 系列模型、联网与高级工具。",
+    "tags": [
+      "AI",
+      "订阅",
+      "热门"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "chatgpt-pro",
+    "name": "ChatGPT Pro",
+    "category": "ai-subscription",
+    "brand": "OpenAI",
+    "aliases": [
+      "GPT Pro",
+      "ChatGPT Pro 会员",
+      "ChatGPT Pro 订阅"
+    ],
+    "description": "OpenAI 的高阶 ChatGPT Pro 订阅，包含更高额度的模型与工具使用。",
+    "tags": [
+      "AI",
+      "订阅",
+      "高阶"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "chatgpt-team",
+    "name": "ChatGPT Team 席位",
+    "category": "ai-subscription",
+    "brand": "OpenAI",
+    "aliases": [
+      "ChatGPT Team",
+      "Team 席位",
+      "GPT Team 会员",
+      "ChatGPT 团队版"
+    ],
+    "description": "ChatGPT Team 团队版席位，通过邀请链接加入团队工作区。",
+    "tags": [
+      "AI",
+      "团队版",
+      "席位"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "chatgpt-go",
+    "name": "ChatGPT Go",
+    "category": "ai-subscription",
+    "brand": "OpenAI",
+    "aliases": [
+      "GPT Go",
+      "ChatGPT Go 会员",
+      "ChatGPT 轻量版"
+    ],
+    "description": "ChatGPT 的轻量订阅档位，适合日常问答与轻度使用。",
+    "tags": [
+      "AI",
+      "订阅",
+      "入门"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "claude-pro",
+    "name": "Claude Pro",
+    "category": "ai-subscription",
+    "brand": "Anthropic",
+    "aliases": [
+      "Claude 会员",
+      "Claude Pro 会员",
+      "克劳德 Pro"
+    ],
+    "description": "Anthropic 的 Claude Pro 订阅，提供更高用量与优先访问。",
+    "tags": [
+      "AI",
+      "订阅",
+      "热门"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "claude-max",
+    "name": "Claude Max",
+    "category": "ai-subscription",
+    "brand": "Anthropic",
+    "aliases": [
+      "Claude Max 会员",
+      "Claude Max 订阅"
+    ],
+    "description": "Anthropic 的高阶 Claude Max 订阅，面向重度使用者。",
+    "tags": [
+      "AI",
+      "订阅",
+      "高阶"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "gemini-advanced",
+    "name": "Google AI Pro",
+    "category": "ai-subscription",
+    "brand": "Google",
+    "aliases": [
+      "Gemini Advanced",
+      "Gemini Pro",
+      "谷歌 AI 会员",
+      "Google AI Pro 会员"
+    ],
+    "description": "Google AI Pro（原 Gemini Advanced）订阅，包含 Gemini 高级模型与 Google 生态权益。",
+    "tags": [
+      "AI",
+      "订阅",
+      "Google"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "grok-supergrok",
+    "name": "Grok SuperGrok",
+    "category": "ai-subscription",
+    "brand": "xAI",
+    "aliases": [
+      "Grok 会员",
+      "SuperGrok",
+      "Grok Pro",
+      "Grok 订阅"
+    ],
+    "description": "xAI 的 Grok 高级订阅，提供更高额度与高级功能。",
+    "tags": [
+      "AI",
+      "订阅",
+      "xAI"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "cursor-pro",
+    "name": "Cursor Pro",
+    "category": "ai-subscription",
+    "brand": "Anysphere",
+    "aliases": [
+      "Cursor 会员",
+      "Cursor 专业版",
+      "Cursor 订阅"
+    ],
+    "description": "AI 代码编辑器 Cursor 的 Pro 订阅，包含高级模型与更高补全额度。",
+    "tags": [
+      "AI",
+      "编程",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "perplexity-pro",
+    "name": "Perplexity Pro",
+    "category": "ai-subscription",
+    "brand": "Perplexity",
+    "aliases": [
+      "Perplexity 会员",
+      "困惑度 Pro",
+      "Perplexity 订阅"
+    ],
+    "description": "AI 搜索产品 Perplexity 的 Pro 订阅，包含高级模型与无限检索。",
+    "tags": [
+      "AI",
+      "搜索",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "github-copilot-pro",
+    "name": "GitHub Copilot Pro",
+    "category": "ai-subscription",
+    "brand": "GitHub",
+    "aliases": [
+      "Copilot Pro",
+      "GitHub Copilot 会员",
+      "Copilot 订阅"
+    ],
+    "description": "GitHub Copilot 的 Pro 订阅，提供更高代码补全与对话额度。",
+    "tags": [
+      "AI",
+      "编程",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney 会员",
+    "category": "design",
+    "brand": "Midjourney",
+    "aliases": [
+      "MJ 会员",
+      "Midjourney 订阅",
+      "Midjourney 标准版"
+    ],
+    "description": "AI 绘画工具 Midjourney 的会员订阅，按月提供生成额度。",
+    "tags": [
+      "AI",
+      "绘画",
+      "设计"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "openai-api-key",
+    "name": "OpenAI API Key",
+    "category": "ai-api",
+    "brand": "OpenAI",
+    "aliases": [
+      "OpenAI Key",
+      "GPT API Key",
+      "OpenAI 额度",
+      "GPT API"
+    ],
+    "description": "OpenAI API 额度 Key，适合开发调试与轻量调用。",
+    "tags": [
+      "API",
+      "Key",
+      "额度"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "claude-api-key",
+    "name": "Claude API Key",
+    "category": "ai-api",
+    "brand": "Anthropic",
+    "aliases": [
+      "Claude Key",
+      "Claude API 额度",
+      "Anthropic API"
+    ],
+    "description": "Anthropic Claude API 额度 Key，支持 Messages 接口调用。",
+    "tags": [
+      "API",
+      "Key",
+      "额度"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "gemini-api-key",
+    "name": "Gemini API Key",
+    "category": "ai-api",
+    "brand": "Google",
+    "aliases": [
+      "Gemini Key",
+      "Google AI API",
+      "Gemini API 额度"
+    ],
+    "description": "Google Gemini API 额度 Key，适合多模态与文本调用。",
+    "tags": [
+      "API",
+      "Key",
+      "额度"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "deepseek-api",
+    "name": "DeepSeek API 额度",
+    "category": "ai-api",
+    "brand": "DeepSeek",
+    "aliases": [
+      "DeepSeek API",
+      "深度求索 API",
+      "DeepSeek 余额"
+    ],
+    "description": "DeepSeek 官方 API 额度充值，适合国内开发者使用。",
+    "tags": [
+      "API",
+      "国产模型",
+      "额度"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "api-relay-credit",
+    "name": "AI API 中转额度",
+    "category": "ai-api",
+    "brand": "多家",
+    "aliases": [
+      "API 中转",
+      "中转站额度",
+      "API 余额",
+      "中转 API",
+      "API 中转站"
+    ],
+    "description": "第三方 AI API 中转站额度，可调用 GPT、Claude、Gemini 等模型，倍率因站而异。",
+    "tags": [
+      "API",
+      "中转",
+      "额度"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "openrouter-credit",
+    "name": "OpenRouter 额度",
+    "category": "ai-api",
+    "brand": "OpenRouter",
+    "aliases": [
+      "OpenRouter API",
+      "OpenRouter Credit",
+      "OpenRouter Key"
+    ],
+    "description": "OpenRouter 聚合 API 额度，一个 Key 调用多家模型。",
+    "tags": [
+      "API",
+      "聚合",
+      "额度"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "netflix",
+    "name": "Netflix 会员",
+    "category": "streaming",
+    "brand": "Netflix",
+    "aliases": [
+      "奈飞",
+      "Netflix 订阅",
+      "奈飞会员",
+      "Netflix 拼车"
+    ],
+    "description": "Netflix 流媒体会员，常见交付方式为成品号、拼车车位或代充。",
+    "tags": [
+      "影音",
+      "流媒体",
+      "热门"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify Premium",
+    "category": "streaming",
+    "brand": "Spotify",
+    "aliases": [
+      "Spotify 会员",
+      "声田会员",
+      "Spotify 音乐会员"
+    ],
+    "description": "Spotify 音乐会员，支持个人或家庭组代充与成品号。",
+    "tags": [
+      "影音",
+      "音乐",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "youtube-premium",
+    "name": "YouTube Premium",
+    "category": "streaming",
+    "brand": "YouTube",
+    "aliases": [
+      "油管会员",
+      "YouTube 会员",
+      "油管 Premium",
+      "YouTube 去广告"
+    ],
+    "description": "YouTube Premium 会员，包含去广告、后台播放与音乐服务。",
+    "tags": [
+      "影音",
+      "流媒体",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "disney-plus",
+    "name": "Disney+ 会员",
+    "category": "streaming",
+    "brand": "Disney",
+    "aliases": [
+      "Disney+",
+      "迪士尼会员",
+      "Disney Plus"
+    ],
+    "description": "Disney+ 流媒体会员，提供迪士尼、漫威、星战等内容。",
+    "tags": [
+      "影音",
+      "流媒体",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "iqiyi",
+    "name": "爱奇艺 VIP",
+    "category": "streaming",
+    "brand": "爱奇艺",
+    "aliases": [
+      "爱奇艺会员",
+      "iQIYI 会员",
+      "爱奇艺黄金会员"
+    ],
+    "description": "爱奇艺黄金 VIP 会员，支持手机、平板与电脑端。",
+    "tags": [
+      "影音",
+      "国内视频",
+      "会员"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "tencent-video",
+    "name": "腾讯视频 VIP",
+    "category": "streaming",
+    "brand": "腾讯视频",
+    "aliases": [
+      "腾讯视频会员",
+      "腾讯 VIP",
+      "腾讯视频超级会员"
+    ],
+    "description": "腾讯视频 VIP 会员，支持多端使用与热剧抢先看。",
+    "tags": [
+      "影音",
+      "国内视频",
+      "会员"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "microsoft-365",
+    "name": "Microsoft 365",
+    "category": "software",
+    "brand": "Microsoft",
+    "aliases": [
+      "Office 365",
+      "微软 365",
+      "M365",
+      "Office 365 家庭版"
+    ],
+    "description": "Microsoft 365 订阅，包含 Word、Excel、PowerPoint 与 OneDrive 空间。",
+    "tags": [
+      "软件",
+      "办公",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "office-2021",
+    "name": "Office 2021 永久版",
+    "category": "software",
+    "brand": "Microsoft",
+    "aliases": [
+      "Office 2021",
+      "Office 永久版",
+      "Office 密钥",
+      "Office 2021 激活码"
+    ],
+    "description": "Office 2021 买断制授权密钥，一次激活长期使用。",
+    "tags": [
+      "软件",
+      "办公",
+      "买断"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "adobe-creative-cloud",
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "brand": "Adobe",
+    "aliases": [
+      "Adobe 全家桶",
+      "Adobe CC",
+      "PS 全家桶",
+      "Adobe 订阅"
+    ],
+    "description": "Adobe Creative Cloud 全家桶订阅，包含 Photoshop、Illustrator、Premiere 等应用。",
+    "tags": [
+      "软件",
+      "设计",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "jetbrains-all-products",
+    "name": "JetBrains 全家桶",
+    "category": "software",
+    "brand": "JetBrains",
+    "aliases": [
+      "JetBrains 全产品包",
+      "IDEA 会员",
+      "JetBrains 授权",
+      "IntelliJ IDEA 会员"
+    ],
+    "description": "JetBrains All Products Pack 授权，包含 IDEA、PyCharm、WebStorm 等 IDE。",
+    "tags": [
+      "软件",
+      "开发工具",
+      "授权"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "windows-11-key",
+    "name": "Windows 11 激活密钥",
+    "category": "software",
+    "brand": "Microsoft",
+    "aliases": [
+      "Windows 11 密钥",
+      "Win11 Key",
+      "Windows 激活码",
+      "Win11 激活码"
+    ],
+    "description": "Windows 11 专业版/家庭版激活密钥，一机一码。",
+    "tags": [
+      "软件",
+      "系统",
+      "密钥"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "baidu-netdisk-svip",
+    "name": "百度网盘 SVIP",
+    "category": "cloud",
+    "brand": "百度",
+    "aliases": [
+      "百度网盘会员",
+      "百度云超级会员",
+      "网盘 SVIP",
+      "百度网盘超级会员"
+    ],
+    "description": "百度网盘超级会员，提供下载加速与大空间。",
+    "tags": [
+      "网盘",
+      "会员",
+      "热门"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "quark-netdisk-svip",
+    "name": "夸克网盘 SVIP",
+    "category": "cloud",
+    "brand": "夸克",
+    "aliases": [
+      "夸克网盘会员",
+      "夸克 SVIP",
+      "夸克会员"
+    ],
+    "description": "夸克网盘超级会员，支持高速下载与大容量存储。",
+    "tags": [
+      "网盘",
+      "会员",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "aliyun-drive-vip",
+    "name": "阿里云盘 VIP",
+    "category": "cloud",
+    "brand": "阿里云盘",
+    "aliases": [
+      "阿里云盘会员",
+      "阿里云盘 SVIP",
+      "阿里云盘超级会员"
+    ],
+    "description": "阿里云盘会员，提供更大空间与高速传输。",
+    "tags": [
+      "网盘",
+      "会员",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "google-one",
+    "name": "Google One",
+    "category": "cloud",
+    "brand": "Google",
+    "aliases": [
+      "Google One 会员",
+      "谷歌云盘",
+      "Google 云存储",
+      "谷歌 One"
+    ],
+    "description": "Google One 云存储订阅，包含更大 Google 云端空间。",
+    "tags": [
+      "云存储",
+      "Google",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "icloud-plus",
+    "name": "iCloud+",
+    "category": "cloud",
+    "brand": "Apple",
+    "aliases": [
+      "iCloud 会员",
+      "iCloud 储存空间",
+      "苹果云盘",
+      "iCloud 空间"
+    ],
+    "description": "iCloud+ 存储空间订阅，适合 Apple 生态用户扩容。",
+    "tags": [
+      "云存储",
+      "Apple",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "airport-subscription",
+    "name": "机场订阅",
+    "category": "network",
+    "brand": "多家",
+    "aliases": [
+      "机场推荐",
+      "SS 订阅",
+      "V2Ray 订阅",
+      "科学上网",
+      "机场节点"
+    ],
+    "description": "网络代理机场订阅，按流量或时长计费，支持 Clash、v2rayN 等客户端。",
+    "tags": [
+      "网络",
+      "机场",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "clash-node",
+    "name": "Clash 节点套餐",
+    "category": "network",
+    "brand": "多家",
+    "aliases": [
+      "Clash 节点",
+      "Clash 订阅",
+      "节点套餐",
+      "Clash 配置"
+    ],
+    "description": "Clash 节点订阅套餐，提供多地区节点与流量套餐。",
+    "tags": [
+      "网络",
+      "Clash",
+      "节点"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "vpn-account",
+    "name": "VPN 账号",
+    "category": "network",
+    "brand": "多家",
+    "aliases": [
+      "VPN 会员",
+      "加速器账号",
+      "VPN 订阅",
+      "网络加速会员"
+    ],
+    "description": "VPN 或网络加速器账号，按账号时长计费。",
+    "tags": [
+      "网络",
+      "VPN",
+      "账号"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "steam-gift-card",
+    "name": "Steam 充值卡",
+    "category": "game",
+    "brand": "Steam",
+    "aliases": [
+      "Steam 点卡",
+      "Steam 充值",
+      "Steam 钱包码",
+      "Steam 礼品卡"
+    ],
+    "description": "Steam 钱包充值卡密，按面值充值到 Steam 账号。",
+    "tags": [
+      "游戏",
+      "点卡",
+      "Steam"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "psn-gift-card",
+    "name": "PSN 点卡",
+    "category": "game",
+    "brand": "PlayStation",
+    "aliases": [
+      "PSN 充值卡",
+      "PlayStation 点卡",
+      "PSN 礼品卡"
+    ],
+    "description": "PlayStation Network 点卡，按面值充值到 PSN 账号。",
+    "tags": [
+      "游戏",
+      "点卡",
+      "PSN"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "xbox-gift-card",
+    "name": "Xbox 礼品卡",
+    "category": "game",
+    "brand": "Xbox",
+    "aliases": [
+      "Xbox 充值卡",
+      "Xbox 点卡",
+      "Xbox 礼品码"
+    ],
+    "description": "Xbox 礼品卡，按面值充值到微软账号。",
+    "tags": [
+      "游戏",
+      "点卡",
+      "Xbox"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "nintendo-eshop-card",
+    "name": "Nintendo eShop 点卡",
+    "category": "game",
+    "brand": "Nintendo",
+    "aliases": [
+      "Switch 点卡",
+      "任天堂点卡",
+      "eShop 卡",
+      "任天堂 eShop"
+    ],
+    "description": "Nintendo eShop 点卡，按面值充值到任天堂账号。",
+    "tags": [
+      "游戏",
+      "点卡",
+      "Switch"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "gmail-account",
+    "name": "Gmail 账号",
+    "category": "account",
+    "brand": "Google",
+    "aliases": [
+      "谷歌邮箱",
+      "Gmail 邮箱",
+      "Google 账号",
+      "Gmail 成品号"
+    ],
+    "description": "Gmail 邮箱成品账号，可用于注册与验证各类海外服务。",
+    "tags": [
+      "账号",
+      "邮箱",
+      "Google"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "outlook-account",
+    "name": "Outlook 账号",
+    "category": "account",
+    "brand": "Microsoft",
+    "aliases": [
+      "Outlook 邮箱",
+      "微软邮箱",
+      "Hotmail 账号",
+      "Outlook 成品号"
+    ],
+    "description": "Outlook / Hotmail 邮箱成品账号，部分带辅助邮箱。",
+    "tags": [
+      "账号",
+      "邮箱",
+      "Microsoft"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "apple-id",
+    "name": "Apple ID",
+    "category": "account",
+    "brand": "Apple",
+    "aliases": [
+      "美区 Apple ID",
+      "苹果账号",
+      "Apple 账号",
+      "美区苹果 ID"
+    ],
+    "description": "Apple ID 成品账号，常见为美区或港区，用于下载应用与订阅。",
+    "tags": [
+      "账号",
+      "Apple",
+      "成品号"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "notion-plus",
+    "name": "Notion Plus",
+    "category": "learning",
+    "brand": "Notion",
+    "aliases": [
+      "Notion 会员",
+      "Notion 订阅",
+      "Notion AI",
+      "Notion 团队版"
+    ],
+    "description": "Notion Plus 订阅，提供无限文件块、访客与版本历史。",
+    "tags": [
+      "效率",
+      "笔记",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "grammarly-premium",
+    "name": "Grammarly Premium",
+    "category": "learning",
+    "brand": "Grammarly",
+    "aliases": [
+      "Grammarly 会员",
+      "语法检查会员",
+      "Grammarly 订阅"
+    ],
+    "description": "Grammarly Premium 英文写作助手会员，提供高级语法与改写建议。",
+    "tags": [
+      "效率",
+      "写作",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "coursera-plus",
+    "name": "Coursera Plus",
+    "category": "learning",
+    "brand": "Coursera",
+    "aliases": [
+      "Coursera 会员",
+      "Coursera 年卡",
+      "Coursera 订阅"
+    ],
+    "description": "Coursera Plus 年卡，可访问大部分课程与专业证书项目。",
+    "tags": [
+      "学习",
+      "课程",
+      "年卡"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "baidu-wenku-vip",
+    "name": "百度文库 VIP",
+    "category": "learning",
+    "brand": "百度",
+    "aliases": [
+      "百度文库会员",
+      "文库 VIP",
+      "百度文库会员"
+    ],
+    "description": "百度文库 VIP 会员，提供文档下载与专享内容。",
+    "tags": [
+      "学习",
+      "文档",
+      "会员"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "canva-pro",
+    "name": "Canva Pro",
+    "category": "design",
+    "brand": "Canva",
+    "aliases": [
+      "Canva 会员",
+      "可画会员",
+      "Canva 团队版",
+      "Canva 订阅"
+    ],
+    "description": "Canva Pro 会员，解锁高级模板、素材与品牌工具。",
+    "tags": [
+      "设计",
+      "模板",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "figma-professional",
+    "name": "Figma Professional",
+    "category": "design",
+    "brand": "Figma",
+    "aliases": [
+      "Figma 会员",
+      "Figma 专业版",
+      "Figma 订阅"
+    ],
+    "description": "Figma Professional 席位，提供无限文件历史与团队组件库。",
+    "tags": [
+      "设计",
+      "协作",
+      "订阅"
+    ],
+    "isDemo": true
+  },
+  {
+    "id": "capcut-pro",
+    "name": "剪映专业版",
+    "category": "design",
+    "brand": "字节跳动",
+    "aliases": [
+      "剪映会员",
+      "CapCut Pro",
+      "剪映 VIP",
+      "剪映专业版会员"
+    ],
+    "description": "剪映专业版会员，提供高级素材、特效与云空间。",
+    "tags": [
+      "设计",
+      "视频",
+      "会员"
+    ],
+    "isDemo": true
+  }
+]

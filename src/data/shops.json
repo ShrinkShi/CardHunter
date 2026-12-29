@@ -1,0 +1,489 @@
+[
+  {
+    "id": "xinghe-faka",
+    "name": "星河发卡",
+    "domain": "xinghe-faka.example",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "ai-api",
+      "streaming",
+      "software",
+      "cloud"
+    ],
+    "description": "综合型数字商品发卡站，覆盖 AI 订阅、影音会员、软件授权与网盘会员，主打自动发货和库存实时更新。",
+    "tags": [
+      "综合",
+      "自动发货",
+      "老牌"
+    ],
+    "deliveryTypes": [
+      "auto",
+      "recharge",
+      "account",
+      "cdkey",
+      "invite"
+    ],
+    "paymentMethods": [
+      "支付宝",
+      "微信支付",
+      "USDT"
+    ],
+    "contact": {
+      "qq": "10000-0001",
+      "telegram": "@xinghe_demo",
+      "group": "星河发卡售后群（演示）"
+    },
+    "riskNotes": [
+      "部分低价商品为共享账号，下单前请确认是否独享",
+      "大额订单建议先小额试单"
+    ],
+    "foundedAt": "2024-03-18",
+    "lastCheckedAt": "2026-12-29T08:40:00+08:00",
+    "featured": true,
+    "url": "https://xinghe-faka.example",
+    "isDemo": true
+  },
+  {
+    "id": "yunshan-shop",
+    "name": "云杉小铺",
+    "domain": "yunshan-shop.example",
+    "platform": "ldxp",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "ai-api",
+      "learning",
+      "design"
+    ],
+    "description": "专注 AI 订阅与效率工具，提供代充、成品号与团队席位，客服响应较快，支持续费提醒。",
+    "tags": [
+      "AI 订阅",
+      "链动小铺",
+      "人工售后"
+    ],
+    "deliveryTypes": [
+      "recharge",
+      "account",
+      "invite",
+      "cdkey"
+    ],
+    "paymentMethods": [
+      "支付宝",
+      "微信支付"
+    ],
+    "contact": {
+      "qq": "10000-0002",
+      "group": "云杉小铺售后群（演示）"
+    },
+    "riskNotes": [
+      "官方风控期可能延迟发货",
+      "代充类商品需提供账号，请勿使用主账号密码"
+    ],
+    "foundedAt": "2024-09-02",
+    "lastCheckedAt": "2026-12-29T10:15:00+08:00",
+    "featured": true,
+    "url": "https://yunshan-shop.example",
+    "isDemo": true
+  },
+  {
+    "id": "beian-card",
+    "name": "北岸卡网",
+    "domain": "beian-card.example",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "streaming",
+      "software",
+      "cloud",
+      "design"
+    ],
+    "description": "影音会员与软件授权为主，商品描述较完整，支持卡密自动发货与代充两种交付方式。",
+    "tags": [
+      "影音会员",
+      "软件授权",
+      "自动发货"
+    ],
+    "deliveryTypes": [
+      "auto",
+      "recharge",
+      "cdkey",
+      "account"
+    ],
+    "paymentMethods": [
+      "支付宝",
+      "微信支付"
+    ],
+    "contact": {
+      "qq": "10000-0003",
+      "telegram": "@beian_demo"
+    },
+    "riskNotes": [
+      "影音拼车类商品存在车主跑路风险，建议按月购买"
+    ],
+    "foundedAt": "2024-06-11",
+    "lastCheckedAt": "2026-12-29T09:05:00+08:00",
+    "url": "https://beian-card.example",
+    "isDemo": true
+  },
+  {
+    "id": "moyu-digital",
+    "name": "墨鱼数字",
+    "domain": "moyu-digital.example",
+    "platform": "self-hosted",
+    "status": "active",
+    "categories": [
+      "ai-api",
+      "account",
+      "ai-subscription",
+      "network"
+    ],
+    "description": "自建站，主打 AI API 额度、成品账号与网络服务，商品按额度分档，支持批量采购。",
+    "tags": [
+      "API 额度",
+      "成品账号",
+      "自建站"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "account",
+      "recharge"
+    ],
+    "paymentMethods": [
+      "支付宝",
+      "USDT"
+    ],
+    "contact": {
+      "telegram": "@moyu_demo",
+      "qq": "10000-0004"
+    },
+    "riskNotes": [
+      "API 额度类商品存在上游封禁风险，建议按需小额购买",
+      "成品账号不保证长期可用"
+    ],
+    "foundedAt": "2024-11-20",
+    "lastCheckedAt": "2026-12-29T07:30:00+08:00",
+    "url": "https://moyu-digital.example",
+    "isDemo": true
+  },
+  {
+    "id": "qingning-vip",
+    "name": "青柠会员",
+    "domain": "qingning-vip.example",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "streaming",
+      "cloud",
+      "learning"
+    ],
+    "description": "卡密自动发货为主，覆盖影音会员、网盘扩容与学习会员，下单后即时出码。",
+    "tags": [
+      "影音",
+      "网盘",
+      "卡密自动发货"
+    ],
+    "deliveryTypes": [
+      "auto",
+      "cdkey",
+      "recharge"
+    ],
+    "paymentMethods": [
+      "支付宝",
+      "微信支付"
+    ],
+    "contact": {
+      "qq": "10000-0005"
+    },
+    "riskNotes": [
+      "卡密一经发出不支持无理由退款",
+      "到账时间以官方为准，通常 5 分钟内"
+    ],
+    "foundedAt": "2025-01-08",
+    "lastCheckedAt": "2026-12-29T11:00:00+08:00",
+    "url": "https://qingning-vip.example",
+    "isDemo": true
+  },
+  {
+    "id": "dengta-faka",
+    "name": "灯塔发卡",
+    "domain": "dengta-faka.example",
+    "platform": "dujiaoka",
+    "status": "unstable",
+    "categories": [
+      "ai-subscription",
+      "streaming",
+      "cloud",
+      "game",
+      "software"
+    ],
+    "description": "低价综合发卡站，品类多、价格低，但库存同步和发货稳定性一般，近期有缺货未及时更新的反馈。",
+    "tags": [
+      "低价",
+      "综合",
+      "库存波动"
+    ],
+    "deliveryTypes": [
+      "auto",
+      "recharge",
+      "cdkey",
+      "account"
+    ],
+    "paymentMethods": [
+      "支付宝"
+    ],
+    "contact": {
+      "qq": "10000-0006"
+    },
+    "riskNotes": [
+      "部分商品更新不及时，下单前请先确认库存",
+      "近期有缺货未同步的反馈，建议小额试单"
+    ],
+    "foundedAt": "2025-03-27",
+    "lastCheckedAt": "2026-12-27T18:20:00+08:00",
+    "featured": false,
+    "url": "https://dengta-faka.example",
+    "isDemo": true
+  },
+  {
+    "id": "shiguang-shop",
+    "name": "拾光小铺",
+    "domain": "shiguang-shop.example",
+    "platform": "ldxp",
+    "status": "active",
+    "categories": [
+      "learning",
+      "design",
+      "software",
+      "ai-subscription"
+    ],
+    "description": "学习与设计类工具会员为主，支持团队版邀请与年卡，适合学生和设计从业者。",
+    "tags": [
+      "学习",
+      "设计",
+      "团队版"
+    ],
+    "deliveryTypes": [
+      "invite",
+      "account",
+      "cdkey",
+      "recharge"
+    ],
+    "paymentMethods": [
+      "支付宝",
+      "微信支付"
+    ],
+    "contact": {
+      "qq": "10000-0007",
+      "group": "拾光小铺交流群（演示）"
+    },
+    "riskNotes": [
+      "团队版邀请需使用指定邮箱",
+      "年卡类商品请确认有效期与续费方式"
+    ],
+    "foundedAt": "2025-02-14",
+    "lastCheckedAt": "2026-12-28T21:10:00+08:00",
+    "url": "https://shiguang-shop.example",
+    "isDemo": true
+  },
+  {
+    "id": "tiean-digital",
+    "name": "铁锚数字",
+    "domain": "tiean-digital.example",
+    "platform": "self-hosted",
+    "status": "active",
+    "categories": [
+      "game",
+      "software",
+      "streaming"
+    ],
+    "description": "游戏点卡、CDK 与软件授权专营，卡密类商品为主，支持批量采购与对公结算。",
+    "tags": [
+      "游戏点卡",
+      "CDK",
+      "批量采购"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "auto",
+      "recharge"
+    ],
+    "paymentMethods": [
+      "支付宝",
+      "微信支付",
+      "USDT"
+    ],
+    "contact": {
+      "qq": "10000-0008",
+      "telegram": "@tiean_demo"
+    },
+    "riskNotes": [
+      "点卡类商品请确认区服与面值",
+      "跨区商品可能受平台风控影响"
+    ],
+    "foundedAt": "2024-08-05",
+    "lastCheckedAt": "2026-12-29T06:50:00+08:00",
+    "url": "https://tiean-digital.example",
+    "isDemo": true
+  },
+  {
+    "id": "yuelun-card",
+    "name": "月轮卡网",
+    "domain": "yuelun-card.example",
+    "platform": "dujiaoka",
+    "status": "active",
+    "categories": [
+      "cloud",
+      "network",
+      "streaming"
+    ],
+    "description": "网盘会员、机场订阅与网络服务为主，商品更新频率较高，支持自动发货。",
+    "tags": [
+      "网盘",
+      "机场订阅",
+      "自动发货"
+    ],
+    "deliveryTypes": [
+      "auto",
+      "cdkey",
+      "account",
+      "recharge"
+    ],
+    "paymentMethods": [
+      "支付宝",
+      "微信支付"
+    ],
+    "contact": {
+      "qq": "10000-0009",
+      "telegram": "@yuelun_demo"
+    },
+    "riskNotes": [
+      "机场类服务存在跑路风险，建议月付",
+      "网盘代充需提供手机号或账号"
+    ],
+    "foundedAt": "2025-04-16",
+    "lastCheckedAt": "2026-12-29T09:40:00+08:00",
+    "url": "https://yuelun-card.example",
+    "isDemo": true
+  },
+  {
+    "id": "songguo-faka",
+    "name": "松果发卡",
+    "domain": "songguo-faka.example",
+    "platform": "kami",
+    "status": "active",
+    "categories": [
+      "ai-subscription",
+      "ai-api",
+      "learning"
+    ],
+    "description": "AI 订阅与 API 卡密自动发货，界面简洁，支持订单查询与自动补发。",
+    "tags": [
+      "AI 订阅",
+      "卡密",
+      "自动发货"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "auto",
+      "recharge",
+      "account"
+    ],
+    "paymentMethods": [
+      "支付宝",
+      "微信支付"
+    ],
+    "contact": {
+      "qq": "10000-0010"
+    },
+    "riskNotes": [
+      "卡密类商品请及时验证并保存订单号",
+      "共享类账号请勿存放重要资料"
+    ],
+    "foundedAt": "2025-05-03",
+    "lastCheckedAt": "2026-12-29T10:55:00+08:00",
+    "url": "https://songguo-faka.example",
+    "isDemo": true
+  },
+  {
+    "id": "jizhou-shop",
+    "name": "极昼小铺",
+    "domain": "jizhou-shop.example",
+    "platform": "ldxp",
+    "status": "active",
+    "categories": [
+      "software",
+      "design",
+      "learning",
+      "ai-subscription"
+    ],
+    "description": "软件授权与设计工具为主，提供官方激活密钥和团队席位，支持开具电子发票（演示）。",
+    "tags": [
+      "软件授权",
+      "设计工具",
+      "团队席位"
+    ],
+    "deliveryTypes": [
+      "cdkey",
+      "invite",
+      "account",
+      "recharge"
+    ],
+    "paymentMethods": [
+      "支付宝",
+      "微信支付"
+    ],
+    "contact": {
+      "qq": "10000-0011",
+      "group": "极昼小铺售后群（演示）"
+    },
+    "riskNotes": [
+      "密钥类商品请当场验证，过期不支持补发",
+      "团队席位需提供邀请邮箱"
+    ],
+    "foundedAt": "2025-06-21",
+    "lastCheckedAt": "2026-12-28T20:05:00+08:00",
+    "url": "https://jizhou-shop.example",
+    "isDemo": true
+  },
+  {
+    "id": "wudao-digital",
+    "name": "雾岛数字",
+    "domain": "wudao-digital.example",
+    "platform": "self-hosted",
+    "status": "unstable",
+    "categories": [
+      "account",
+      "ai-api",
+      "network",
+      "streaming"
+    ],
+    "description": "成品账号与 API 额度为主的自建站，商品种类较杂，近期在线率和发货速度有波动。",
+    "tags": [
+      "成品账号",
+      "API 额度",
+      "自建站"
+    ],
+    "deliveryTypes": [
+      "account",
+      "cdkey",
+      "recharge"
+    ],
+    "paymentMethods": [
+      "支付宝",
+      "USDT"
+    ],
+    "contact": {
+      "telegram": "@wudao_demo"
+    },
+    "riskNotes": [
+      "成品账号存在找回风险，建议购买后立即修改绑定信息",
+      "近期发货速度有波动"
+    ],
+    "foundedAt": "2025-07-09",
+    "lastCheckedAt": "2026-12-26T14:30:00+08:00",
+    "url": "https://wudao-digital.example",
+    "isDemo": true
+  }
+]

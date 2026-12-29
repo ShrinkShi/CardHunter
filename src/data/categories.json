@@ -1,0 +1,125 @@
+[
+  {
+    "id": "ai-subscription",
+    "name": "AI 订阅会员",
+    "shortName": "AI 订阅",
+    "description": "ChatGPT、Claude、Gemini、Grok、Cursor 等 AI 产品的会员订阅、代充与成品账号。",
+    "keywords": [
+      "AI",
+      "订阅",
+      "会员",
+      "人工智能"
+    ]
+  },
+  {
+    "id": "ai-api",
+    "name": "AI API 与额度",
+    "shortName": "AI API",
+    "description": "OpenAI、Claude、Gemini 等 API Key、中转额度与开发额度包。",
+    "keywords": [
+      "API",
+      "Key",
+      "额度",
+      "接口"
+    ]
+  },
+  {
+    "id": "streaming",
+    "name": "影音会员",
+    "shortName": "影音",
+    "description": "Netflix、Spotify、YouTube Premium、Disney+ 与国内视频音乐会员。",
+    "keywords": [
+      "影音",
+      "流媒体",
+      "音乐",
+      "视频",
+      "会员"
+    ]
+  },
+  {
+    "id": "software",
+    "name": "软件授权",
+    "shortName": "软件",
+    "description": "Microsoft 365、Adobe、JetBrains、Windows 等软件授权与订阅。",
+    "keywords": [
+      "软件",
+      "授权",
+      "激活",
+      "正版",
+      "办公"
+    ]
+  },
+  {
+    "id": "cloud",
+    "name": "网盘与云服务",
+    "shortName": "网盘",
+    "description": "百度网盘、夸克、阿里云盘、Google One、iCloud 等扩容与会员。",
+    "keywords": [
+      "网盘",
+      "云盘",
+      "云存储",
+      "扩容",
+      "会员"
+    ]
+  },
+  {
+    "id": "network",
+    "name": "网络与加速",
+    "shortName": "网络",
+    "description": "机场订阅、Clash 节点、VPN 与网络加速服务。",
+    "keywords": [
+      "网络",
+      "代理",
+      "加速"
+    ]
+  },
+  {
+    "id": "game",
+    "name": "游戏与点卡",
+    "shortName": "游戏",
+    "description": "Steam、PSN、Xbox、Nintendo 点卡与游戏 CDK。",
+    "keywords": [
+      "游戏",
+      "点卡",
+      "CDK",
+      "充值卡",
+      "礼品卡"
+    ]
+  },
+  {
+    "id": "account",
+    "name": "成品账号与邮箱",
+    "shortName": "账号",
+    "description": "Gmail、Outlook 等邮箱账号与各类平台成品号、老号。",
+    "keywords": [
+      "账号",
+      "成品号",
+      "邮箱",
+      "账户"
+    ]
+  },
+  {
+    "id": "learning",
+    "name": "学习与效率",
+    "shortName": "学习",
+    "description": "Notion、Grammarly、Coursera、百度文库等学习与效率工具会员。",
+    "keywords": [
+      "学习",
+      "效率",
+      "课程",
+      "文档"
+    ]
+  },
+  {
+    "id": "design",
+    "name": "设计与创作",
+    "shortName": "设计",
+    "description": "Canva、Figma、Midjourney、剪映等设计与创作工具会员。",
+    "keywords": [
+      "设计",
+      "创作",
+      "模板",
+      "视频"
+    ]
+  }
+]

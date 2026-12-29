@@ -1,0 +1,39 @@
+{
+  "name": "cardhunter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CardHunter — 卡网商品与店铺搜索引擎",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "data:validate": "tsx scripts/validate-data.ts",
+    "data:stats": "tsx scripts/data-stats.ts",
+    "import:feed": "tsx scripts/import-feed.ts",
+    "smoke:ui": "node scripts/smoke-ui.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "16.5.3",
+    "playwright-core": "^1.66.1",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "groups": [
+    {
+      "canonical": "chatgpt",
+      "terms": [
+        "chatgpt",
+        "gpt",
+        "openai"
+      ]
+    },
+    {
+      "canonical": "claude",
+      "terms": [
+        "claude",
+        "anthropic",
+        "克劳德"
+      ]
+    },
+    {
+      "canonical": "gemini",
+      "terms": [
+        "gemini",
+        "谷歌ai"
+      ]
+    },
+    {
+      "canonical": "grok",
+      "terms": [
+        "grok",
+        "xai",
+        "supergrok"
+      ]
+    },
+    {
+      "canonical": "netflix",
+      "terms": [
+        "netflix",
+        "奈飞",
+        "网飞"
+      ]
+    },
+    {
+      "canonical": "youtube",
+      "terms": [
+        "youtube",
+        "油管"
+      ]
+    },
+    {
+      "canonical": "spotify",
+      "terms": [
+        "spotify",
+        "声田"
+      ]
+    },
+    {
+      "canonical": "microsoft",
+      "terms": [
+        "microsoft",
+        "微软",
+        "m365"
+      ]
+    },
+    {
+      "canonical": "google",
+      "terms": [
+        "google",
+        "谷歌"
+      ]
+    },
+    {
+      "canonical": "apple",
+      "terms": [
+        "apple",
+        "苹果"
+      ]
+    },
+    {
+      "canonical": "adobe",
+      "terms": [
+        "adobe",
+        "全家桶"
+      ]
+    },
+    {
+      "canonical": "jetbrains",
+      "terms": [
+        "jetbrains",
+        "idea",
+        "pycharm",
+        "webstorm"
+      ]
+    },
+    {
+      "canonical": "baidu",
+      "terms": [
+        "baidu",
+        "百度"
+      ]
+    },
+    {
+      "canonical": "netdisk",
+      "terms": [
+        "网盘",
+        "云盘",
+        "云存储"
+      ]
+    },
+    {
+      "canonical": "airport",
+      "terms": [
+        "机场",
+        "节点",
+        "clash",
+        "v2ray",
+        "ss",
+        "科学上网",
+        "梯子"
+      ]
+    },
+    {
+      "canonical": "vpn",
+      "terms": [
+        "vpn",
+        "加速器"
+      ]
+    },
+    {
+      "canonical": "api",
+      "terms": [
+        "api",
+        "token"
+      ]
+    },
+    {
+      "canonical": "key",
+      "terms": [
+        "key",
+        "密钥",
+        "激活码"
+      ]
+    },
+    {
+      "canonical": "relay",
+      "terms": [
+        "中转",
+        "中转站",
+        "relay"
+      ]
+    },
+    {
+      "canonical": "credit",
+      "terms": [
+        "额度",
+        "余额"
+      ]
+    },
+    {
+      "canonical": "account",
+      "terms": [
+        "账号",
+        "成品号",
+        "账户",
+        "帐号"
+      ]
+    },
+    {
+      "canonical": "email",
+      "terms": [
+        "邮箱",
+        "email",
+        "mail"
+      ]
+    },
+    {
+      "canonical": "member",
+      "terms": [
+        "会员",
+        "订阅",
+        "vip"
+      ]
+    },
+    {
+      "canonical": "recharge",
+      "terms": [
+        "代充",
+        "直充",
+        "充值",
+        "续费"
+      ]
+    },
+    {
+      "canonical": "cdkey",
+      "terms": [
+        "卡密",
+        "cdk",
+        "兑换码"
+      ]
+    },
+    {
+      "canonical": "giftcard",
+      "terms": [
+        "礼品卡",
+        "点卡",
+        "充值卡"
+      ]
+    },
+    {
+      "canonical": "team",
+      "terms": [
+        "团队版",
+        "team",
+        "席位",
+        "邀请",
+        "拼车"
+      ]
+    },
+    {
+      "canonical": "steam",
+      "terms": [
+        "steam",
+        "蒸汽"
+      ]
+    },
+    {
+      "canonical": "design",
+      "terms": [
+        "设计",
+        "作图",
+        "美工"
+      ]
+    },
+    {
+      "canonical": "writing",
+      "terms": [
+        "写作",
+        "grammarly"
+      ]
+    },
+    {
+      "canonical": "learn",
+      "terms": [
+        "学习",
+        "课程",
+        "coursera"
+      ]
+    },
+    {
+      "canonical": "video",
+      "terms": [
+        "视频",
+        "剪辑"
+      ]
+    }
+  ],
+  "intentTerms": [
+    "会员",
+    "订阅",
+    "价格",
+    "多少钱",
+    "便宜",
+    "推荐",
+    "哪家",
+    "靠谱",
+    "购买",
+    "商品",
+    "卡网",
+    "店铺",
+    "有没有",
+    "求",
+    "哪个",
+    "好用",
+    "正规",
+    "安全",
+    "最低价",
+    "低价",
+    "现货",
+    "自动发货"
+  ],
+  "hotKeywords": [
+    "ChatGPT Plus",
+    "Claude Pro",
+    "Netflix 会员",
+    "Office 365",
+    "百度网盘 SVIP",
+    "API 中转",
+    "Steam 充值卡",
+    "Gmail 账号",
+    "Canva Pro",
+    "机场订阅",
+    "Cursor Pro",
+    "夸克网盘"
+  ]
+}

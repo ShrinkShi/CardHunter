@@ -1,0 +1,7 @@
+{
+  "name": "CardHunter",
+  "version": 1,
+  "generatedAt": "2026-12-29T12:00:00+08:00",
+  "demo": true,
+  "note": "当前数据集为演示数据：店铺为虚构名称，域名使用 .example 保留后缀，价格与库存不代表任何真实卡网。"
+}

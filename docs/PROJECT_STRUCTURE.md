@@ -1,0 +1,104 @@
+# 项目结构
+
+```text
+CardHunter/
+├─ src/
+│  ├─ app/
+│  │  ├─ layout.tsx                # 根布局：metadata、主题初始化脚本、页头、页脚
+│  │  ├─ globals.css               # Tailwind 4 + 设计 token + 组件类
+│  │  ├─ page.tsx                  # 首页（服务端组件）
+│  │  ├─ search/page.tsx           # 搜索页：解析 URL → 服务端检索 → 交给 SearchExperience
+│  │  ├─ products/[id]/page.tsx    # 商品详情（SSG，generateStaticParams）
+│  │  ├─ shops/page.tsx            # 卡网大全（按品类筛选）
+│  │  ├─ shops/[id]/page.tsx       # 卡网页（SSG）
+│  │  ├─ guide/page.tsx            # 使用指南（静态）
+│  │  ├─ api/
+│  │  │  ├─ search/route.ts        # GET /api/search
+│  │  │  ├─ suggest/route.ts       # GET /api/suggest
+│  │  │  └─ overview/route.ts      # GET /api/overview
+│  │  ├─ sitemap.ts / robots.ts
+│  │  ├─ error.tsx / not-found.tsx / icon.svg
+│  ├─ components/
+│  │  ├─ SiteHeader.tsx            # 客户端：导航、页头搜索框、主题切换
+│  │  ├─ SiteFooter.tsx            # 服务端：链接、演示数据声明
+│  │  ├─ SearchInput.tsx           # 客户端：输入联想、最近搜索、键盘选择（首页 / 页头 / 搜索页共用）
+│  │  ├─ HomeSearch.tsx            # 客户端：首页大搜索框 + 热门词
+│  │  ├─ SearchExperience.tsx      # 客户端：搜索页全部交互（状态、URL、筛选、结果、加载更多）
+│  │  ├─ ProductCard.tsx           # 首页 / 同类商品卡
+│  │  ├─ ShopCard.tsx              # 卡网目录卡
+│  │  ├─ OfferLine.tsx             # 报价行（卡网 + 交付方式 + 价格 + 库存）
+│  │  ├─ badges.tsx                # 库存 / 交付 / 店铺状态 / 演示 徽标
+│  │  ├─ CategoryIcon.tsx          # 品类图标映射
+│  │  ├─ SectionHeading.tsx / Logo.tsx / JsonLd.tsx / ThemeToggle.tsx
+│  ├─ lib/
+│  │  ├─ search/
+│  │  │  ├─ text.ts                # 归一化、分词、带位置分词
+│  │  │  ├─ types.ts               # 搜索请求 / 结果类型
+│  │  │  ├─ engine.ts              # 索引、BM25、过滤、聚合、分面、排序、suggest
+│  │  │  └─ params.ts              # URL 状态解析与构建
+│  │  ├─ data.ts                   # 数据集加载、查找表、统计、聚合辅助（服务端 / 脚本使用）
+│  │  ├─ labels.ts                 # 展示文案常量（客户端可安全引用）
+│  │  ├─ format.ts                 # 价格 / 时间格式化、cn
+│  │  └─ types.ts                  # 数据模型类型
+│  └─ data/
+│     ├─ categories.json / shops.json / products.json / offers.json
+│     ├─ aliases.json / dataset-meta.json
+├─ scripts/
+│  ├─ seed-demo-data.mjs           # 演示数据生成器（确定性）
+│  ├─ validate-data.ts             # 数据校验
+│  ├─ data-stats.ts                # 数据统计
+│  ├─ import-feed.ts               # Feed 导入
+│  └─ smoke-ui.mjs                 # 浏览器交互冒烟测试（playwright-core + 本机 Chrome）
+├─ tests/
+│  ├─ text.test.ts / search.test.ts / data.test.ts
+├─ docs/                           # 本文档等
+├─ assets/screenshots/             # README 截图
+├─ .dev-records/                   # 开发过程记录
+├─ package.json / tsconfig.json / next.config.ts / postcss.config.mjs / eslint.config.mjs
+```
+
+## 数据流
+
+```text
+src/data/*.json
+   │  import（构建期打包 / 运行期读取）
+   ▼
+src/lib/data.ts ── 查找表、统计、价格聚合 ──► 首页 / 商品页 / 卡网页（服务端组件，构建期或请求期渲染）
+   │
+   ▼
+src/lib/search/engine.ts
+   │  getIndex()：惰性构建一次（报价倒排 + 店铺倒排 + 别名表 + 意图短语）
+   │  search(request)：分词 → 扩展 → BM25 → 门槛 → 加权 → 过滤 → 聚合 → 分面 → 排序 → 分页
+   ▼
+SearchResult（JSON 可序列化）
+   ├─► src/app/search/page.tsx（SSR 初始结果）──► SearchExperience（客户端水合）
+   └─► src/app/api/search/route.ts（GET /api/search）──► SearchExperience 的后续请求
+```
+
+## 搜索页请求流程
+
+```text
+用户输入 / 点击筛选 / 切换排序 / 切换页签
+        │  setState(next)
+        ▼
+useEffect：buildSearchParams(state) 与上次不同？
+        │  是 → history.replaceState('/search?...') → 160ms 防抖
+        ▼
+fetch('/api/search?' + qs) ──► search(toSearchRequest(parseSearchState(qs)))
+        │  （AbortController 取消旧请求；requestSeq 丢弃过期响应）
+        ▼
+setResult / setProducts / setShops → 重新渲染结果、分面、计数
+```
+
+- 初次进入 `/search?...`：服务端组件已计算 `initialResult`，客户端首屏无需等待接口；
+- 点击「加载更多」：不改变 `state`，直接以 `page + 1` / `shopPage + 1` 请求并追加结果；
+- 浏览器前进 / 后退：`popstate` 时从 `window.location.search` 还原 `state`，触发同样的请求流程。
+
+## 职责边界
+
+| 位置 | 可以做什么 | 不要做什么 |
+| --- | --- | --- |
+| `src/app/**/page.tsx`（服务端） | 读取数据集、调用 `search()`、组装 metadata、渲染静态结构 | 使用浏览器 API |
+| `src/components/*`（客户端） | 交互、fetch `/api/*`、读写 `localStorage`、操作 URL | 从 `@/lib/data` 导入（会把整个数据集打进客户端包） |
+| `src/lib/search/*` | 纯函数式检索与 URL 状态处理 | 访问 DOM / 网络 |
+| `scripts/*` | 读写 `src/data/*.json`、启动浏览器冒烟 | 在运行时被页面引用 |
