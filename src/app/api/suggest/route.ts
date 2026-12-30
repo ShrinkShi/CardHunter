@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { suggest } from "@/lib/search/engine";
+import { suggest } from "@/lib/search/default-engine";
 
 export const dynamic = "force-dynamic";
 

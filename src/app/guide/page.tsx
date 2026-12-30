@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { Link } from "@/components/AppLink";
 import { getDatasetStats, shops } from "@/lib/data";
 import { formatDateTime, formatPrice } from "@/lib/format";
 

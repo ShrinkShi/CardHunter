@@ -53,10 +53,7 @@ export const metadata: Metadata = {
     title: "CardHunter | 卡网搜索引擎",
     description: "聚合发卡网的商品报价、库存与店铺信息，一个搜索框搜遍卡网。",
   },
-  icons: {
-    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
-    shortcut: ["/icon.svg"],
-  },
+  // 图标由 src/app/icon.svg 自动生成（Next 会按 basePath 加前缀，适配 GitHub Pages 子路径）
 };
 
 export default function RootLayout({

@@ -75,6 +75,42 @@ docker run --rm -p 3000:3000 \
 - Vercel 上商品页 / 卡网页是构建期静态页面，价格历史在构建时读取 `data/history/`；要更新数据，需要在本地或 CI 重新采集、提交数据后再触发部署；
 - 采集脚本（`npm run collect:all`）不要放到 Vercel 的构建命令里（构建环境不保证能访问各卡网站点，且会让构建变慢）；建议本地或 CI 执行后提交 `src/data/`、`data/feeds/`、`data/history/`。
 
+## 方式四：GitHub Pages（静态导出，推荐公开演示）
+
+GitHub Pages 只能托管静态文件，因此提供了 `output: "export"` 的构建路径：
+
+```bash
+npm run build:pages     # 产物在 out/；basePath=/CardHunter，站点=https://<user>.github.io/CardHunter
+```
+
+`scripts/build-pages.mjs` 做了这些事：
+
+1. 生成 `public/search-dataset.json`（`scripts/build-static-data.mjs`，浏览器端检索数据，约 600 KB）；
+2. 临时把 `src/app/api` 改名为 `src/app/_api`（下划线目录不参与路由）—— 静态导出不支持动态 Route Handler；
+3. 以 `GITHUB_PAGES=true NEXT_PUBLIC_BASE_PATH=/CardHunter NEXT_PUBLIC_SEARCH_PATH=/search/ NEXT_PUBLIC_SITE_URL=https://shrinkshi.github.io/CardHunter` 运行 `next build`；
+4. 无论成功失败都恢复 `src/app/api`，并在 `out/` 写入 `.nojekyll`（防止 Jekyll 忽略 `_next/`）。
+
+**与 Node 部署的差异**
+
+| | Node 部署（`npm run build && npm run start`） | GitHub Pages 静态导出 |
+| --- | --- | --- |
+| 页面 | SSR / SSG | 全部预渲染为静态 HTML |
+| 搜索 | 浏览器端检索（同左） + `/api/search` 等路由供外部调用 | 仅浏览器端检索：首次加载 `/search-dataset.json` 后在本地建索引，输入 / 筛选 / 排序全部本地完成 |
+| `/api/search`、`/api/suggest`、`/api/overview` | 可用 | 不可用（静态托管没有服务端） |
+| `/search?q=`、`/shops?category=` 的 SEO 元信息 | 可按查询词生成 | 固定为通用标题（静态页） |
+
+**自动部署**：`.github/workflows/deploy-pages.yml` 在 push 到 `main` 或手动触发（workflow_dispatch）时运行 `npm ci` → `npm run build:pages` → 上传 `out/` → 部署。首次使用需在仓库 **Settings → Pages → Build and deployment → Source 选择 “GitHub Actions”**（也可以用 `gh api -X POST repos/<owner>/<repo>/pages -f build_type=workflow` 开启）。
+
+**本地预览静态导出**：需要把 `out/` 挂载在 `/CardHunter/` 路径下才能匹配 basePath，例如：
+
+```bash
+mkdir -p /tmp/pages/CardHunter && cp -r out/. /tmp/pages/CardHunter/
+python -m http.server 4173 --directory /tmp/pages
+# 打开 http://127.0.0.1:4173/CardHunter/
+```
+
+**自定义域名 / 仓库名不是 CardHunter**：构建时覆盖环境变量 `PAGES_BASE_PATH=/你的仓库名 PAGES_SITE_URL=https://你的域名 npm run build:pages`；仓库名与路径不一致时 basePath 必须等于站点子路径。
+
 ## 定时采集（GitHub Actions）
 
 仓库内置了 `.github/workflows/collect.yml`：**手动触发**（Actions → collect-prices → Run workflow）会依次执行 `collect:all` → `import:feed` → `data:validate` → `audit:prices --strict` → `npm test`，并用 `peter-evans/create-pull-request` 自动创建 / 更新 PR（分支 `collect/prices`），合并前可审查价格变化。
@@ -117,6 +153,7 @@ jobs:
 - [ ] `NEXT_PUBLIC_SITE_URL` 已设为正式域名；
 - [ ] 抽查商品页「去原站」链接可打开、价格与更新时间合理；
 - [ ] `npm run audit:prices -- --strict` 通过（无疑似误归类的最低价报价）；
+- [ ] GitHub Pages：`npm run build:pages` 成功、`out/index.html` 与 `out/search-dataset.json` 存在、`out/.nojekyll` 存在；在 `/CardHunter/` 子路径下用浏览器确认搜索可用；
 - [ ] 打开 `/status` 数据看板确认卡网、来源与快照数符合预期；
 - [ ] 页脚与指南页的「数据说明 / 风险边界」符合你的运营口径；
 - [ ] 如需开源，添加 `LICENSE` 文件（当前仓库未声明许可证）。

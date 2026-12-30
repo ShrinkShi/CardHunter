@@ -9,7 +9,6 @@
  *
  * 排序目标：让"用户真正想找的商品"排在最前，同时缺货、过期、低质报价不会因为低价被推到最前。
  */
-import { dataset } from "@/lib/data";
 import { latestIso, timeValue } from "@/lib/format";
 import { DELIVERY_SHORT_LABELS, PLATFORM_LABELS } from "@/lib/labels";
 import type { Category, Dataset, DeliveryType, Offer, Product, Shop } from "@/lib/types";
@@ -880,23 +879,4 @@ function suggest(query: string, limit = 8): string[] {
 }
 
   return { search, suggest };
-}
-
-// ---------------------------------------------------------------------------
-// 默认引擎：使用仓库数据集 src/data（进程内单例，首次调用时构建索引）
-// ---------------------------------------------------------------------------
-
-let defaultEngine: SearchEngine | null = null;
-
-export function getDefaultEngine(): SearchEngine {
-  if (!defaultEngine) defaultEngine = createSearchEngine(dataset);
-  return defaultEngine;
-}
-
-export function search(request: SearchRequest, options?: { now?: number }): SearchResult {
-  return getDefaultEngine().search(request, options);
-}
-
-export function suggest(query: string, limit = 8): string[] {
-  return getDefaultEngine().suggest(query, limit);
 }

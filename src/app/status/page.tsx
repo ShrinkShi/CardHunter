@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { Link } from "@/components/AppLink";
 import { DatabaseZap, History, Radio, Store } from "lucide-react";
 import { ShopStatusBadge } from "@/components/badges";
 import { getDatasetStats, getShopSummary, meta, offers, shops } from "@/lib/data";

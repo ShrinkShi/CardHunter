@@ -2,6 +2,7 @@
 
 import { Clock, Flame, Search, X } from "lucide-react";
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
+import { getClientEngine } from "@/lib/client/search-client";
 import { cn } from "@/lib/format";
 
 const RECENT_KEY = "cardhunter:recent-searches";
@@ -52,7 +53,7 @@ interface SearchInputProps {
 }
 
 /**
- * 搜索输入框：输入联想（/api/suggest）、最近搜索、热门词、键盘上下选择。
+ * 搜索输入框：输入联想（浏览器端引擎的 suggest）、最近搜索、热门词、键盘上下选择。
  * 首页、页头、搜索页共用同一个组件，保证交互一致。
  */
 export function SearchInput({
@@ -77,28 +78,23 @@ export function SearchInput({
 
   const trimmed = value.trim();
 
-  // 输入联想：防抖 120ms，过期响应按查询词丢弃
+  // 输入联想：防抖 120ms，用浏览器端引擎的 suggest（首次会加载静态数据集），过期结果按查询词丢弃
   useEffect(() => {
     if (!showSuggestions || !trimmed) return;
-    const controller = new AbortController();
-    const timer = window.setTimeout(async () => {
-      try {
-        const res = await fetch(`/api/suggest?q=${encodeURIComponent(trimmed)}`, { signal: controller.signal });
-        if (!res.ok) return;
-        const data: unknown = await res.json();
-        const raw =
-          typeof data === "object" && data !== null && Array.isArray((data as { suggestions?: unknown }).suggestions)
-            ? (data as { suggestions: unknown[] }).suggestions
-            : [];
-        const items = raw.filter((item): item is string => typeof item === "string").slice(0, 8);
-        setSuggestState({ query: trimmed, items });
-      } catch {
-        // 请求被取消或网络异常：保留上一次结果即可
-      }
+    let cancelled = false;
+    const timer = window.setTimeout(() => {
+      getClientEngine()
+        .then((engine) => {
+          if (cancelled) return;
+          setSuggestState({ query: trimmed, items: engine.suggest(trimmed, 8) });
+        })
+        .catch(() => {
+          // 数据集加载失败：不显示联想即可（搜索页会展示错误提示）
+        });
     }, 120);
     return () => {
+      cancelled = true;
       window.clearTimeout(timer);
-      controller.abort();
     };
   }, [trimmed, showSuggestions]);
 

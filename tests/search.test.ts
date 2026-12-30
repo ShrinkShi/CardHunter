@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { search, suggest } from "../src/lib/search/engine";
+import { search, suggest } from "../src/lib/search/default-engine";
 import { isInStock, meta } from "../src/lib/data";
 import type { SearchResult } from "../src/lib/search/types";
 

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Link } from "@/components/AppLink";
 import { offerCaveat } from "@/lib/caveats";
 import { formatPrice } from "@/lib/format";
 import { DELIVERY_SHORT_LABELS } from "@/lib/labels";

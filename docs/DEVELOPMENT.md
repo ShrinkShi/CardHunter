@@ -82,20 +82,32 @@ SMOKE_BASE_URL=http://127.0.0.1:3000 CHROME_PATH="C:/Program Files/Google/Chrome
 | `engine.ts` | 索引构建、BM25 打分、过滤、聚合、分面、排序、分页、`suggest`；导出 `createSearchEngine(dataset)` 工厂与默认引擎单例（`search` / `suggest` / `getDefaultEngine`） |
 | `params.ts` | URL 状态 `SearchState` 的解析 / 校验 / 构建（`parseSearchState`、`toSearchRequest`、`buildSearchParams`、`buildSearchHref`） |
 
-### 引擎工厂
+### 引擎工厂与浏览器端检索
 
 ```ts
-import { createSearchEngine, search, suggest } from "@/lib/search/engine";
+// 浏览器端（src/lib/client/search-client.ts）：加载静态数据集后构建引擎
+import { loadClientSearch, getClientEngine } from "@/lib/client/search-client";
+const { dataset, engine } = await loadClientSearch();     // fetch /search-dataset.json
+engine.search({ q: "ChatGPT Plus" });
 
-// 默认引擎：使用 src/data 数据集，首次调用时惰性构建索引（进程内单例）
+// Node / 脚本：默认引擎（src/lib/search/default-engine.ts，读取 src/data）
+import { search, suggest } from "@/lib/search/default-engine";
 const result = search({ q: "ChatGPT Plus" });
 
 // 任意数据集：测试 / 多数据集场景
+import { createSearchEngine } from "@/lib/search/engine";
 const engine = createSearchEngine(customDataset);
-engine.search({ q: "..." });
 ```
 
-引擎内部不读取模块级全局数据：`createSearchEngine(data)` 把索引与辅助函数都收在闭包里。`tests/engine.test.ts` 使用 `tests/fixtures/dataset.ts` 夹具，因此采集 / 导入真实数据不会让引擎行为测试失效。
+`engine.ts` 是纯函数实现（不依赖 Node API，不读取模块级全局数据），因此同一份代码既跑在 Node 也跑在浏览器；`default-engine.ts` 负责 Node 侧的默认引擎（读取 `src/data` 单例）。`tests/engine.test.ts` 使用 `tests/fixtures/dataset.ts` 夹具，因此采集 / 导入真实数据不会让引擎行为测试失效。
+
+### GitHub Pages 静态导出（`npm run build:pages`）
+
+- `scripts/build-static-data.mjs` 把 `src/data/*.json` 汇总为 `public/search-dataset.json`（predev / prebuild 自动运行，已 gitignore）；
+- `scripts/build-pages.mjs` 临时把 `src/app/api` 改名为 `src/app/_api`（静态导出不支持动态 Route Handler），以 `GITHUB_PAGES=true` 运行 `next build`（`output: export`、`basePath=/CardHunter`、`trailingSlash: true`），结束后恢复；
+- 静态模式下：`/search` 是静态壳，`SearchExperience` 在浏览器端加载数据集、建索引并完成全部检索；`/shops` 的品类筛选由客户端组件 `ShopsDirectory` 完成；`SearchInput` 的联想来自浏览器端引擎；
+- 所有站内 `<Link>` 统一使用 `src/components/AppLink.tsx`（`prefetch={false}`）：静态导出下 Next 预取的 `__next.xxx.__PAGE__.txt` 在纯静态主机上会 404；
+- `metadata.icons` 不再手写 `/icon.svg`（basePath 不会被自动加前缀），改用文件式 `src/app/icon.svg`（Next 自动带 basePath）。
 
 ### 索引
 

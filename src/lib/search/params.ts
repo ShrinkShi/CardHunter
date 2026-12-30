@@ -116,9 +116,15 @@ export function buildSearchParams(state: SearchState): URLSearchParams {
   return params;
 }
 
+/**
+ * 搜索页路径：静态导出（trailingSlash）时为 "/search/"，本地 / Node 部署为 "/search"。
+ * 由 NEXT_PUBLIC_SEARCH_PATH 注入（见 scripts/build-pages.mjs）。
+ */
+const SEARCH_PATH = process.env.NEXT_PUBLIC_SEARCH_PATH ?? "/search";
+
 export function buildSearchHref(state: SearchState): string {
   const query = buildSearchParams(state).toString();
-  return query ? `/search?${query}` : "/search";
+  return query ? `${SEARCH_PATH}?${query}` : SEARCH_PATH;
 }
 
 export function hasActiveFilters(state: SearchState): boolean {

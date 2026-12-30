@@ -65,9 +65,9 @@ try {
   check("首页输入联想出现 Netflix 相关项", options.some((text) => text.includes("Netflix")), options.join(" | "));
 
   await heroInput.press("Enter");
-  await page.waitForURL(/\/search\?q=/, { timeout: 15000 });
+  await page.waitForURL(/\/search\/?\?q=/, { timeout: 15000 });
   await page.waitForTimeout(900);
-  check("回车后跳转到搜索页", page.url().includes("/search?q="), page.url());
+  check("回车后跳转到搜索页", page.url().includes("/search") && page.url().includes("q="), page.url());
   const searchBody = await page.locator("main").innerText();
   check("搜索页展示 Netflix 会员", searchBody.includes("Netflix 会员"));
   check("展示“有货最低价”口径", searchBody.includes("有货最低价"));

@@ -7,9 +7,9 @@ CardHunter/
 │  │  ├─ layout.tsx                # 根布局：metadata、主题初始化脚本、页头、页脚
 │  │  ├─ globals.css               # Tailwind 4 + 设计 token + 组件类
 │  │  ├─ page.tsx                  # 首页（服务端组件）
-│  │  ├─ search/page.tsx           # 搜索页：解析 URL → 服务端检索 → 交给 SearchExperience
+│  │  ├─ search/page.tsx           # 搜索页（静态壳）：由 SearchExperience 在浏览器端加载数据集并检索
 │  │  ├─ products/[id]/page.tsx    # 商品详情（SSG，generateStaticParams）
-│  │  ├─ shops/page.tsx            # 卡网大全（按品类筛选）
+│  │  ├─ shops/page.tsx            # 卡网大全（静态；品类筛选由 ShopsDirectory 在客户端完成）
 │  │  ├─ shops/[id]/page.tsx       # 卡网页（SSG）
 │  │  ├─ guide/page.tsx            # 使用指南（静态）
 │  │  ├─ status/page.tsx           # 数据看板（数据集 / 卡网 / 来源登记表）
@@ -24,7 +24,9 @@ CardHunter/
 │  │  ├─ SiteFooter.tsx            # 服务端：链接、演示数据声明
 │  │  ├─ SearchInput.tsx           # 客户端：输入联想、最近搜索、键盘选择（首页 / 页头 / 搜索页共用）
 │  │  ├─ HomeSearch.tsx            # 客户端：首页大搜索框 + 热门词
-│  │  ├─ SearchExperience.tsx      # 客户端：搜索页全部交互（状态、URL、筛选、结果、加载更多）
+│  │  ├─ SearchExperience.tsx      # 客户端：搜索页全部交互（加载静态数据集 → 浏览器端引擎 → 状态 / URL / 筛选 / 结果 / 加载更多）
+│  │  ├─ ShopsDirectory.tsx        # 客户端：卡网大全品类筛选（读取 ?category= 本地过滤）
+│  │  ├─ AppLink.tsx               # 站内 Link 封装（prefetch=false，避免静态导出下 RSC 预取 404）
 │  │  ├─ ProductCard.tsx           # 首页 / 同类商品卡
 │  │  ├─ ShopCard.tsx              # 卡网目录卡
 │  │  ├─ OfferLine.tsx             # 报价行（卡网 + 交付方式 + 价格 + 库存）
@@ -36,7 +38,8 @@ CardHunter/
 │  │  ├─ search/
 │  │  │  ├─ text.ts                # 归一化、分词、带位置分词
 │  │  │  ├─ types.ts               # 搜索请求 / 结果类型
-│  │  │  ├─ engine.ts              # 索引、BM25、过滤、聚合、分面、排序、suggest
+│  │  │  ├─ engine.ts              # 索引、BM25、过滤、聚合、分面、排序、suggest（纯函数，浏览器 / Node 通用）
+│  │  │  ├─ default-engine.ts      # Node 默认引擎（读取 src/data 单例；/api/* 使用）
 │  │  │  └─ params.ts              # URL 状态解析与构建
 │  │  ├─ data.ts                   # 数据集加载、查找表、统计、聚合辅助（服务端 / 脚本使用）
 │  │  ├─ history.ts                # 价格历史：每日有货最低价、历史统计、读取 data/history
@@ -53,6 +56,8 @@ CardHunter/
 │  ├─ validate-data.ts             # 数据校验
 │  ├─ data-stats.ts                # 数据统计
 │  ├─ import-feed.ts               # Feed 导入（full feed 替换旧报价 + 价格历史快照）
+│  ├─ build-static-data.mjs        # 生成 public/search-dataset.json（浏览器端检索数据）
+│  ├─ build-pages.mjs              # GitHub Pages 静态导出（移出 /api → next build → 恢复 → .nojekyll）
 │  ├─ merge-products.ts            # 自定义商品合并工具（--list / --from --to → product-overrides.json）
 │  ├─ audit-prices.ts              # 标准商品最低价审计（疑似误归类 / 条件标记）
 │  ├─ smoke-ui.mjs                 # 浏览器交互冒烟测试（playwright-core + 本机 Chrome）
@@ -63,7 +68,7 @@ CardHunter/
 │     ├─ public-products.ts        # 公开商品接口采集器（/api/products，如猫咔 CatCard）
 │     ├─ kami.ts                   # Kami 风格卡密站采集器（/user/api/index/commodity）
 │     └─ run-collectors.ts         # 依次运行 registry 中启用的来源（按 platform 分发）
-├─ .github/                        # ISSUE_TEMPLATE（提交卡网 / 问题反馈）+ workflows/collect.yml（手动采集 → PR）
+├─ .github/                        # ISSUE_TEMPLATE（提交卡网 / 问题反馈）+ workflows/{collect.yml（采集 → PR）, deploy-pages.yml（GitHub Pages）}
 ├─ config/collector-sources.json   # 采集来源登记表（id / name / baseUrl / platform / enabled）
 ├─ config/product-overrides.json   # 自定义商品 → 标准商品的人工合并映射（merge:product 维护）
 ├─ Dockerfile / .dockerignore      # 生产镜像（docs/DEPLOYMENT.md 有说明）

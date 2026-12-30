@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Link } from "@/components/AppLink";
 
 export function LogoMark({ className = "h-8 w-8" }: { className?: string }) {
   return (

@@ -29,3 +29,6 @@ yarn-error.log*
 # runtime caches
 /.cache
 /tmp
+
+# 浏览器端检索数据（构建时由 scripts/build-static-data.mjs 生成）
+/public/search-dataset.json

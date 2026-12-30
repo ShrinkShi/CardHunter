@@ -1,116 +1,133 @@
 "use client";
 
-import Link from "next/link";
+import { Link } from "@/components/AppLink";
 import { ChevronDown, RotateCcw, SlidersHorizontal } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CategoryIcon } from "@/components/CategoryIcon";
 import { OfferLine } from "@/components/OfferLine";
 import { SearchInput } from "@/components/SearchInput";
 import { ShopStatusBadge } from "@/components/badges";
+import { assetUrl, loadClientSearch } from "@/lib/client/search-client";
 import { cn, formatPrice, formatShortDate } from "@/lib/format";
 import { DELIVERY_LABELS, DELIVERY_FILTER_ORDER, PLATFORM_LABELS } from "@/lib/labels";
+import type { SearchEngine } from "@/lib/search/engine";
 import {
+  buildSearchHref,
   buildSearchParams,
   hasActiveFilters,
   parseSearchState,
+  toSearchRequest,
   type SearchState,
 } from "@/lib/search/params";
 import type { ProductHit, SearchFacets, SearchResult, SearchSort, SearchType, ShopHit } from "@/lib/search/types";
+import type { Dataset } from "@/lib/types";
 
 interface Option {
   id: string;
   name: string;
 }
 
-interface SearchExperienceProps {
-  initialState: SearchState;
-  initialResult: SearchResult;
-  hotKeywords: string[];
-  shopOptions: Option[];
-  categoryOptions: Array<Option & { shortName: string }>;
-}
-
-type LoadMode = "replace" | "moreProducts" | "moreShops";
+const EMPTY_STATE: SearchState = {
+  q: "",
+  type: "all",
+  category: "",
+  shop: "",
+  stock: "",
+  delivery: "",
+  priceMin: "",
+  priceMax: "",
+  sort: "relevance",
+  page: 1,
+  shopPage: 1,
+};
 
 function sanitizePriceInput(raw: string): string {
   const cleaned = raw.replace(/[^\d.]/g, "").replace(/(\..*)\./g, "$1").slice(0, 8);
   return cleaned;
 }
 
-export function SearchExperience({
-  initialState,
-  initialResult,
-  hotKeywords,
-  shopOptions,
-  categoryOptions,
-}: SearchExperienceProps) {
-  const [state, setState] = useState<SearchState>(initialState);
-  const [queryInput, setQueryInput] = useState(initialState.q);
-  const [result, setResult] = useState<SearchResult>(initialResult);
-  const [products, setProducts] = useState<ProductHit[]>(initialResult.products);
-  const [shops, setShops] = useState<ShopHit[]>(initialResult.shops);
-  const [loading, setLoading] = useState(false);
+type LoadMode = "replace" | "moreProducts" | "moreShops";
+
+/**
+ * 搜索页（浏览器端检索）。
+ *
+ * 静态导出（GitHub Pages）没有服务端 API，因此数据集以 /search-dataset.json 静态文件提供：
+ * 浏览器加载一次后在本机构建索引（createSearchEngine），搜索 / 筛选 / 排序 / 分页全部在本地完成；
+ * 状态同步到 URL，浏览器前进 / 后退可还原。
+ */
+export function SearchExperience() {
+  const [ready, setReady] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [state, setState] = useState<SearchState>(EMPTY_STATE);
+  const [queryInput, setQueryInput] = useState("");
+  const [result, setResult] = useState<SearchResult | null>(null);
+  const [products, setProducts] = useState<ProductHit[]>([]);
+  const [shops, setShops] = useState<ShopHit[]>([]);
+  const [dataset, setDataset] = useState<Dataset | null>(null);
 
-  const abortRef = useRef<AbortController | null>(null);
-  const requestSeq = useRef(0);
-  const lastRequestedKey = useRef(buildSearchParams(initialState).toString());
+  const engineRef = useRef<SearchEngine | null>(null);
+  const lastRequestedKey = useRef<string | null>(null);
 
-  const runSearch = useCallback(async (next: SearchState, mode: LoadMode) => {
-    abortRef.current?.abort();
-    const controller = new AbortController();
-    abortRef.current = controller;
-    const seq = requestSeq.current + 1;
-    requestSeq.current = seq;
-    setLoading(true);
-    setError(null);
-    try {
-      const qs = buildSearchParams(next).toString();
-      const res = await fetch(`/api/search${qs ? `?${qs}` : ""}`, { signal: controller.signal, cache: "no-store" });
-      if (!res.ok) throw new Error(`搜索服务返回 HTTP ${res.status}`);
-      const data = (await res.json()) as SearchResult;
-      if (seq !== requestSeq.current) return;
-      setResult(data);
-      if (mode === "replace") {
-        setProducts(data.products);
-        setShops(data.shops);
-      } else if (mode === "moreProducts") {
-        setProducts((prev) => [...prev, ...data.products]);
-      } else {
-        setShops((prev) => [...prev, ...data.shops]);
-      }
-    } catch (err) {
-      if (err instanceof DOMException && err.name === "AbortError") return;
-      if (seq === requestSeq.current) {
-        setError(err instanceof Error ? err.message : "搜索失败，请稍后重试");
-      }
-    } finally {
-      if (seq === requestSeq.current) setLoading(false);
+  const runSearch = useCallback((next: SearchState, mode: LoadMode) => {
+    const engine = engineRef.current;
+    if (!engine) return;
+    const res = engine.search(toSearchRequest(next));
+    setResult(res);
+    if (mode === "replace") {
+      setProducts(res.products);
+      setShops(res.shops);
+    } else if (mode === "moreProducts") {
+      setProducts((prev) => [...prev, ...res.products]);
+    } else {
+      setShops((prev) => [...prev, ...res.shops]);
     }
   }, []);
 
-  // 状态变化 → 同步 URL → 防抖请求（输入时自动搜索）
+  // 首次加载：静态数据集 → 浏览器端引擎 → 从 URL 还原状态并搜索
   useEffect(() => {
+    let cancelled = false;
+    loadClientSearch()
+      .then(({ dataset: loadedDataset, engine }) => {
+        if (cancelled) return;
+        engineRef.current = engine;
+        setDataset(loadedDataset);
+        const initial = parseSearchState(new URLSearchParams(window.location.search));
+        lastRequestedKey.current = buildSearchParams(initial).toString();
+        setState(initial);
+        setQueryInput(initial.q);
+        runSearch(initial, "replace");
+        setReady(true);
+      })
+      .catch((loadError: unknown) => {
+        if (!cancelled) setError(loadError instanceof Error ? loadError.message : "加载搜索数据失败");
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [runSearch]);
+
+  // 状态变化 → 同步 URL → 本地搜索（无需网络请求）
+  useEffect(() => {
+    if (!ready) return;
     const key = buildSearchParams(state).toString();
     if (key === lastRequestedKey.current) return;
     lastRequestedKey.current = key;
-    window.history.replaceState(null, "", key ? `/search?${key}` : "/search");
-    const timer = window.setTimeout(() => {
-      void runSearch(state, "replace");
-    }, 160);
-    return () => window.clearTimeout(timer);
-  }, [state, runSearch]);
+    window.history.replaceState(null, "", assetUrl(buildSearchHref(state)));
+    runSearch(state, "replace");
+  }, [state, ready, runSearch]);
 
-  // 浏览器前进/后退时从 URL 还原状态
+  // 浏览器前进 / 后退时从 URL 还原状态
   useEffect(() => {
     const onPopState = () => {
       const next = parseSearchState(new URLSearchParams(window.location.search));
+      lastRequestedKey.current = buildSearchParams(next).toString();
       setQueryInput(next.q);
       setState(next);
+      runSearch(next, "replace");
     };
     window.addEventListener("popstate", onPopState);
     return () => window.removeEventListener("popstate", onPopState);
-  }, []);
+  }, [runSearch]);
 
   const update = useCallback((patch: Partial<SearchState>) => {
     setState((prev) => ({ ...prev, page: 1, shopPage: 1, ...patch }));
@@ -140,30 +157,42 @@ export function SearchExperience({
   }, []);
 
   const loadMoreProducts = () => {
-    if (loading) return;
-    void runSearch({ ...state, page: result.productPage + 1 }, "moreProducts");
+    if (!result) return;
+    runSearch({ ...state, page: result.productPage + 1 }, "moreProducts");
   };
 
   const loadMoreShops = () => {
-    if (loading) return;
-    void runSearch({ ...state, shopPage: result.shopPage + 1 }, "moreShops");
+    if (!result) return;
+    runSearch({ ...state, shopPage: result.shopPage + 1 }, "moreShops");
   };
 
+  const shopOptions = useMemo<Option[]>(
+    () => (dataset ? dataset.shops.map((shop) => ({ id: shop.id, name: shop.name })) : []),
+    [dataset],
+  );
+  const categoryOptions = useMemo<Array<Option & { shortName: string }>>(
+    () => (dataset ? dataset.categories.map((category) => ({ id: category.id, name: category.name, shortName: category.shortName })) : []),
+    [dataset],
+  );
+  const hotKeywords = useMemo(() => dataset?.aliases.hotKeywords ?? [], [dataset]);
+
   const hasFilters = hasActiveFilters(state);
-  const tabs: Array<{ key: SearchType; label: string; count: number }> = [
-    { key: "all", label: "全部", count: result.counts.products + result.counts.shops },
-    { key: "product", label: "商品", count: result.counts.products },
-    { key: "shop", label: "卡网", count: result.counts.shops },
-  ];
+  const tabs: Array<{ key: SearchType; label: string; count: number }> = result
+    ? [
+        { key: "all", label: "全部", count: result.counts.products + result.counts.shops },
+        { key: "product", label: "商品", count: result.counts.products },
+        { key: "shop", label: "卡网", count: result.counts.shops },
+      ]
+    : [];
 
   const activeChips = useMemo(() => {
     const chips: Array<{ key: string; label: string; onRemove: () => void }> = [];
     if (state.category) {
-      const name = categoryOptions.find((c) => c.id === state.category)?.name ?? state.category;
+      const name = categoryOptions.find((category) => category.id === state.category)?.name ?? state.category;
       chips.push({ key: "category", label: `品类：${name}`, onRemove: () => update({ category: "" }) });
     }
     if (state.shop) {
-      const name = shopOptions.find((s) => s.id === state.shop)?.name ?? state.shop;
+      const name = shopOptions.find((shop) => shop.id === state.shop)?.name ?? state.shop;
       chips.push({ key: "shop", label: `卡网：${name}`, onRemove: () => update({ shop: "" }) });
     }
     if (state.stock === "in") {
@@ -186,10 +215,34 @@ export function SearchExperience({
     return chips;
   }, [state.category, state.shop, state.stock, state.delivery, state.priceMin, state.priceMax, categoryOptions, shopOptions, update]);
 
+  if (!ready || !result) {
+    return (
+      <main className="ch-shell pb-16 pt-8">
+        <div className="mx-auto max-w-3xl text-center">
+          <p className="ch-kicker">搜索</p>
+          <h1 className="ch-display mt-2 text-2xl text-ink sm:text-3xl">搜索卡网商品与店铺</h1>
+          <p className="mt-2 text-center text-sm text-muted">
+            支持商品名、品牌、别名与卡网名，中英文混搜。例如：ChatGPT Plus、奈飞会员、API 中转、星河发卡。
+          </p>
+          <div className="ch-card mx-auto mt-8 max-w-md p-6 text-sm text-muted">
+            {error ? (
+              <span role="alert" className="text-danger">
+                加载搜索数据失败：{error}。请检查网络后刷新页面重试。
+              </span>
+            ) : (
+              "正在加载搜索数据…"
+            )}
+          </div>
+        </div>
+      </main>
+    );
+  }
+
   const showProducts = state.type !== "shop";
   const showShops = state.type !== "product";
   const hasAnyResults = result.counts.products > 0 || result.counts.shops > 0;
   const activeFilterCount = activeChips.length;
+  const loading = false;
 
   return (
     <main className="ch-shell pb-16 pt-8">
@@ -206,7 +259,7 @@ export function SearchExperience({
             value={queryInput}
             onChange={(value) => {
               setQueryInput(value);
-              // 输入即搜：状态变化会经过 160ms 防抖后请求 /api/search 并同步 URL
+              // 输入即搜：状态变化后立即在浏览器端检索并同步 URL
               update({ q: value.trim() });
             }}
             onSubmit={submitQuery}

@@ -88,10 +88,15 @@ npm run dev
 # 打开 http://localhost:3000/search 搜索页
 # 打开 http://localhost:3000/shops  卡网大全
 
-# 3. 生产构建与启动
+# 3. 生产构建与启动（Node 部署，含 /api/* 路由）
 npm run build
 npm run start
+
+# 4. GitHub Pages 静态导出（纯静态，无 /api/*，搜索在浏览器端完成）
+npm run build:pages          # 产物在 out/，basePath=/CardHunter
 ```
+
+**GitHub Pages 在线版**：<https://shrinkshi.github.io/CardHunter/>（由 `.github/workflows/deploy-pages.yml` 在 push 到 main 后自动构建部署）。
 
 可选环境变量（见 [.env.example](.env.example)）：
 
@@ -143,17 +148,18 @@ CardHunter/
 ├─ src/
 │  ├─ app/                    # App Router 页面与 API
 │  │  ├─ page.tsx             # 首页
-│  │  ├─ search/page.tsx      # 搜索页（服务端取初始结果 + 客户端交互）
+│  │  ├─ search/page.tsx      # 搜索页（静态壳 + 浏览器端检索 SearchExperience）
 │  │  ├─ products/[id]/       # 商品详情
 │  │  ├─ shops/               # 卡网大全 + 卡网页
 │  │  ├─ guide/page.tsx       # 使用指南
 │  │  ├─ status/page.tsx      # 数据看板（数据集 / 卡网 / 来源登记表）
-│  │  ├─ api/search|suggest|overview/  # Route Handlers
+│  │  ├─ api/search|suggest|overview/  # Route Handlers（仅 Node 部署；静态导出时由 build:pages 临时移出）
 │  │  ├─ layout.tsx / globals.css      # 布局、主题脚本、设计 token
 │  │  ├─ sitemap.ts / robots.ts / error.tsx / not-found.tsx
-│  ├─ components/             # 页面与业务组件（SearchInput、SearchExperience、ShopCard 等）
+│  ├─ components/             # 页面与业务组件（SearchInput、SearchExperience、ShopCard、ShopsDirectory、AppLink 等）
 │  ├─ lib/
-│  │  ├─ search/              # text.ts 分词、engine.ts 索引与打分（createSearchEngine 工厂）、params.ts URL 状态
+│  │  ├─ search/              # text.ts 分词、engine.ts 索引与打分（createSearchEngine 工厂，纯函数可跑在浏览器）、default-engine.ts（Node 默认引擎）、params.ts URL 状态
+│  │  ├─ client/search-client.ts # 浏览器端检索：加载 /search-dataset.json 并构建引擎
 │  │  ├─ data.ts              # 数据集加载、聚合与展示辅助
 │  │  ├─ history.ts           # 价格历史：每日有货最低价聚合、历史统计
 │  │  ├─ sources.ts           # 读取 config/collector-sources.json（数据看板用）
@@ -163,8 +169,10 @@ CardHunter/
 ├─ scripts/                   # 演示数据生成、校验、统计、Feed 导入、UI 冒烟
 │  ├─ merge-products.ts       # 自定义商品合并工具（--list / --from --to）
 │  ├─ audit-prices.ts         # 标准商品最低价审计（疑似误归类 / 条件标记）
+│  ├─ build-static-data.mjs   # 生成 public/search-dataset.json（浏览器端检索数据）
+│  ├─ build-pages.mjs         # GitHub Pages 静态导出（临时移出 /api、next build、恢复、写 .nojekyll）
 │  └─ collect/                # 采集器：taxonomy.ts / resolve-product.ts / dujiao.ts / public-products.ts / kami.ts / run-collectors.ts
-├─ .github/                   # ISSUE_TEMPLATE（提交卡网 / 问题反馈）+ workflows/collect.yml（采集 PR）
+├─ .github/                   # ISSUE_TEMPLATE（提交卡网 / 问题反馈）+ workflows/{collect.yml, deploy-pages.yml}
 ├─ config/collector-sources.json  # 采集来源登记表（id / 名称 / baseUrl / platform / enabled）
 ├─ config/product-overrides.json   # 自定义商品 → 标准商品的人工合并映射（merge:product 维护）
 ├─ data/feeds/                # 采集器输出的 feed JSON（审计与重复导入用）
@@ -183,7 +191,8 @@ CardHunter/
 | 命令 | 作用 |
 | --- | --- |
 | `npm run dev` | 启动开发服务（默认 3000 端口） |
-| `npm run build` / `npm run start` | 生产构建 / 启动生产服务 |
+| `npm run build` / `npm run start` | 生产构建 / 启动生产服务（Node 部署，含 `/api/*`） |
+| `npm run build:pages` | GitHub Pages 静态导出（`output: export`，basePath `/CardHunter`，产物 `out/`；搜索在浏览器端完成） |
 | `npm run lint` | ESLint 检查 |
 | `npm run typecheck` | TypeScript 类型检查（`tsc --noEmit`） |
 | `npm test` | 运行 83 个单元测试（node:test + tsx；其中 16 个依赖演示数据的断言在混合数据集下自动跳过） |

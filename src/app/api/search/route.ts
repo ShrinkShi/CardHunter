@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { search } from "@/lib/search/engine";
+import { search } from "@/lib/search/default-engine";
 import { parseSearchState, toSearchRequest } from "@/lib/search/params";
 
 export const dynamic = "force-dynamic";

@@ -2,6 +2,9 @@
 
 CardHunter 提供三个只读 JSON 接口，均由 Next.js Route Handlers 实现（`src/app/api/*/route.ts`）。所有接口只读取仓库内数据集，不写任何数据，也不需要鉴权。
 
+> **部署差异**：这些接口只在 **Node 部署**（`npm run build && npm run start` / 自建服务器）可用。
+> **GitHub Pages 静态导出**（`npm run build:pages`）不包含 `/api/*`——前端搜索改为在浏览器端完成（加载 `/search-dataset.json` 后用同一套检索引擎在本地检索），接口文档仅适用于自建 Node 部署。
+
 ## GET /api/search
 
 搜索商品与卡网。
