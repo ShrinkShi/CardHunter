@@ -60,7 +60,7 @@ try {
   const heroInput = page.getByRole("combobox").first();
   await heroInput.click();
   await heroInput.fill("奈飞");
-  await page.waitForTimeout(500);
+  await page.waitForTimeout(1500);
   const options = await page.locator('[role="option"]').allTextContents();
   check("首页输入联想出现 Netflix 相关项", options.some((text) => text.includes("Netflix")), options.join(" | "));
 

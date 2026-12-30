@@ -78,6 +78,17 @@ export function SearchInput({
 
   const trimmed = value.trim();
 
+  // 空闲时预加载静态数据集（浏览器端引擎），这样用户开始输入时联想已经就绪
+  useEffect(() => {
+    if (!showSuggestions) return;
+    const timer = window.setTimeout(() => {
+      void getClientEngine().catch(() => {
+        // 预加载失败不处理：真正输入时会重试并在搜索页给出错误提示
+      });
+    }, 300);
+    return () => window.clearTimeout(timer);
+  }, [showSuggestions]);
+
   // 输入联想：防抖 120ms，用浏览器端引擎的 suggest（首次会加载静态数据集），过期结果按查询词丢弃
   useEffect(() => {
     if (!showSuggestions || !trimmed) return;
