@@ -3,7 +3,7 @@
 import { Search } from "lucide-react";
 import { Link } from "@/components/AppLink";
 import { usePathname, useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { cn } from "@/lib/format";
 import { Logo } from "./Logo";
 import { ThemeToggle } from "./ThemeToggle";
@@ -20,6 +20,11 @@ export function SiteHeader() {
   const router = useRouter();
   const [q, setQ] = useState("");
   const onSearchPage = pathname === "/search";
+
+  // 水合完成标记：供冒烟测试（scripts/smoke-ui.mjs）等待客户端可交互后再输入
+  useEffect(() => {
+    document.documentElement.dataset.hydrated = "true";
+  }, []);
 
   const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
 

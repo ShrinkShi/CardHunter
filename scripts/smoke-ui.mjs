@@ -46,9 +46,15 @@ function check(name, condition, detail = "") {
   console.log(`${ok ? "✓" : "✗"} ${name}${detail ? ` — ${detail}` : ""}`);
 }
 
+async function waitHydrated() {
+  // SiteHeader 在客户端水合完成后会在 <html> 上设置 data-hydrated="true"
+  await page.waitForFunction(() => document.documentElement.dataset.hydrated === "true", null, { timeout: 20000 });
+}
+
 async function goto(path) {
   await page.goto(`${BASE}${path}`, { waitUntil: "domcontentloaded" });
   await page.locator("main").first().waitFor({ state: "visible", timeout: 15000 });
+  await waitHydrated();
   await page.waitForTimeout(500);
 }
 
@@ -66,6 +72,12 @@ try {
 
   await heroInput.press("Enter");
   await page.waitForURL(/\/search\/?\?q=/, { timeout: 15000 });
+  await waitHydrated();
+  await page
+    .locator("section[aria-labelledby='products-heading']")
+    .first()
+    .waitFor({ state: "visible", timeout: 15000 })
+    .catch(() => {});
   await page.waitForTimeout(900);
   check("回车后跳转到搜索页", page.url().includes("/search") && page.url().includes("q="), page.url());
   const searchBody = await page.locator("main").innerText();
