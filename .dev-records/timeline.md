@@ -284,3 +284,40 @@
 
 ### 后续事项（Backlog）
 - 更多发卡网系统适配（链动小铺需有效 shop token）；长尾自定义商品合并；价格变化提醒 / 关注清单；Docker 构建实测；启用 workflow 每日定时。
+
+## 2026-12-30 14:00 - 第十一轮：GitHub Pages 部署（静态导出 + 浏览器端检索）
+
+### 用户目标
+- 「把这个项目使用 githubpage 部署」——用 GitHub Pages 托管 CardHunter。
+
+### 本轮处理
+- 静态导出改造（`output: "export"`，basePath `/CardHunter`，trailingSlash）：
+  - `engine.ts` 拆出 `default-engine.ts`（Node 默认引擎）；`engine.ts` 成为纯函数，可在浏览器运行；
+  - 新增 `src/lib/client/search-client.ts`：fetch `/search-dataset.json` 后 `createSearchEngine(dataset)`；
+  - `SearchExperience` 改为浏览器端检索（加载数据集 → 从 URL 还原状态 → 本地搜索 / 筛选 / 分页），`/search` 变成静态壳；
+  - `SearchInput` 联想改用浏览器端引擎，并空闲预加载数据集；
+  - `/shops` 品类筛选改为客户端 `ShopsDirectory`（读取 ?category= 本地过滤）；
+  - `sitemap.ts` / `robots.ts` 加 `force-static`；
+  - 新增 `AppLink`（prefetch=false）替换所有站内 Link，消除静态导出下 RSC 预取的 404；
+  - 移除手写 `metadata.icons`（basePath 不加前缀导致 /icon.svg 404），改用文件式 `app/icon.svg`；
+- 构建：`scripts/build-static-data.mjs`（public/search-dataset.json，~600KB）+ `scripts/build-pages.mjs`（临时把 src/app/api 改名 _api → next build → 恢复 → 写 out/.nojekyll；失败也恢复，并自愈上次中断残留）；
+- 部署：`.github/workflows/deploy-pages.yml`（push main / workflow_dispatch → npm ci → build:pages → upload-pages-artifact → deploy-pages）；`gh api -X POST .../pages -f build_type=workflow` 开启 Pages；
+- 验证：本地静态服务器挂载 /CardHunter/ 子路径 smoke 20/20；Node 模式 build + smoke 20/20 + /api 200；GitHub Pages 线上 smoke 20/20；https://shrinkshi.github.io/CardHunter/ 全路由 200。
+
+### 关键结论
+- GitHub Pages 无服务端：把搜索完整搬到浏览器端（同一套纯函数引擎 + 静态数据集 JSON）是可行且体验更好的方案（输入即搜无网络延迟）；
+- 静态导出下 Next 的 Link 预取会请求不存在的 RSC 文件 → 统一 prefetch=false；
+- 手写 metadata.icons 的绝对路径不会带 basePath → 用文件式 icon；
+- 冒烟测试在慢网络下会在水合前输入 → SiteHeader 写 data-hydrated 标记，测试等待水合后再操作。
+
+### 影响文件
+- `next.config.ts`、`package.json`、`.gitignore`、`public/.nojekyll`
+- `src/lib/search/{engine,default-engine,params}.ts`、`src/lib/client/search-client.ts`
+- `src/components/{SearchExperience,SearchInput,ShopsDirectory,AppLink,SiteHeader}.tsx` 及 14 处 Link 导入
+- `src/app/{search/page,shops/page,layout,sitemap,robots}.tsx`、`src/app/api/*`（改 import）
+- `scripts/{build-static-data.mjs,build-pages.mjs,smoke-ui.mjs}`、`.github/workflows/deploy-pages.yml`
+- `README.md`、`docs/{DEPLOYMENT,API,DEVELOPMENT,PROJECT_STRUCTURE}.md`
+
+### 后续事项
+- 自定义域名 / 仓库改名时调整 PAGES_BASE_PATH / PAGES_SITE_URL；
+- 静态部署下 `/api/*` 不可用（需要 API 时用 Node 部署）。

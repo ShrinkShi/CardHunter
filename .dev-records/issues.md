@@ -397,3 +397,29 @@ collector 测试新增 `parseKamiStock("已售罄", 0) === 0`；重采后 web3ch
 
 ### 验证方式
 `npm run audit:prices -- --strict`：63 个标准商品 0 条疑似；tests/collector.test.ts 新增用例；线上 ChatGPT Pro ¥543 / Cursor Pro ¥115.9 / GitHub Copilot Pro ¥82.9。
+
+## 2026-12-30 - 静态导出踩坑记录（GitHub Pages）
+
+### 1) `output: export` 下 robots/sitemap 报错
+现象：`export const dynamic = "force-static"/export const revalidate not configured on route "/robots.txt" with "output: export"`。
+解决：`src/app/robots.ts`、`src/app/sitemap.ts` 加 `export const dynamic = "force-static"`。
+
+### 2) 构建失败后 `src/app/api` 没被恢复（_api 残留）
+现象：第一次静态导出因 robots 报错失败后，`src/app/_api` 残留、`src/app/api` 消失。
+根因：build-pages.mjs 的 run() 在子进程失败时直接 process.exit()，跳过 finally 的恢复。
+解决：run() 改为抛异常、主流程 catch 记录 exitCode、finally 恢复；启动时若发现 `_api` 残留且 `api` 缺失则自动恢复。
+
+### 3) 静态站点控制台 404（Next Link 预取）
+现象：smoke 在静态站点上 19/20，控制台报 404：`/CardHunter/products/xxx/__next.products.$d$id.__PAGE__.txt`、`/CardHunter/search/__next.search.__PAGE__.txt`。
+根因：静态导出产物里 RSC 文件路径与 Link 预取请求路径不一致（纯静态主机无法重写）。
+解决：新增 AppLink（`prefetch={false}`），把 14 个文件的 `import Link from "next/link"` 统一替换为 AppLink。
+
+### 4) `/icon.svg` 404（basePath 未加到 metadata.icons）
+现象：静态站点控制台 `/icon.svg` 404。
+根因：`metadata.icons` 里手写的 `/icon.svg` 不会被 Next 加 basePath。
+解决：删除手写 icons，改用文件式 `src/app/icon.svg`（导出的 link 自动带 `/CardHunter/` 前缀）。
+
+### 5) 线上冒烟在慢网络下水合前输入
+现象：线上 smoke 首页联想 ✗、回车后跳到 `/search/`（q 丢失）。
+根因：Playwright 在 React 水合前 fill 输入框；水合时受控组件把值重置为空。
+解决：SiteHeader 挂载后写 `document.documentElement.dataset.hydrated="true"`；smoke 的 goto / 跳转后等待该标记再操作。

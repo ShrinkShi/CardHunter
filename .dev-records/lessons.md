@@ -195,3 +195,17 @@ Kami 店里有"号池站 ChatGPT Plus 月会员"、"ChatGPT Plus 一次性额度
 
 ### 下次建议
 扩源或改匹配规则后的固定流程：`collect → import → validate → audit:prices --strict → test`。
+
+## 2026-12-30 - 静态托管（GitHub Pages）下的 Next.js 应用：把检索搬到浏览器端
+
+### 场景
+Next.js App Router 应用依赖 `/api/search` 与 searchParams 服务端渲染，需要部署到只支持静态文件的 GitHub Pages。
+
+### 经验
+- 把"纯函数检索引擎"复用到浏览器（静态数据集 JSON + createSearchEngine）比预生成海量静态结果页更简单、体验更好（输入即搜无网络延迟）；
+- 静态导出前先盘点所有动态能力：Route Handlers（用构建脚本临时移出）、searchParams 页面（改客户端过滤）、metadata 路由（force-static）、`metadata.icons` 绝对路径（basePath 不生效）、Link 预取（静态主机上 404 → prefetch=false）；
+- 构建脚本"临时改名 + 恢复"必须用 try/finally 且失败时不直接 process.exit；
+- 慢网络下浏览器测试要等客户端水合（用一个 data-hydrated 标记）再输入。
+
+### 下次建议
+新项目若要部署静态托管，从一开始就把搜索/筛选设计为浏览器端可运行（引擎纯函数 + 数据 JSON），避免后期改造。

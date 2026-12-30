@@ -253,3 +253,30 @@
 ### 风险
 - workflow 未在 GitHub Actions 上实际运行过（本地无法触发）；首次运行如遇站点屏蔽 / 依赖问题需按日志调整；
 - Issue 表单需要仓库启用 Issues（默认开启）。
+
+## 2026-12-30 - 第十一轮：GitHub Pages 静态部署
+
+### 变更范围
+- 搜索改为浏览器端检索；静态导出构建；Pages 部署 workflow；冒烟测试水合等待；文档。
+
+### 具体改动
+- `next.config.ts`：`GITHUB_PAGES=true` → `output: export`、`basePath`、`trailingSlash`、`images.unoptimized`；
+- `src/lib/search/engine.ts` 去掉 data 依赖，新增 `default-engine.ts`（Node 默认引擎）；`params.ts` 的 SEARCH_PATH 可由 `NEXT_PUBLIC_SEARCH_PATH` 注入；
+- 新增 `src/lib/client/search-client.ts`、`src/components/ShopsDirectory.tsx`、`src/components/AppLink.tsx`；
+- `SearchExperience.tsx` 重写为浏览器端检索；`SearchInput.tsx` 联想改客户端并预加载；`search/page.tsx` 静态化；`shops/page.tsx` 静态化；`sitemap.ts`/`robots.ts` force-static；`layout.tsx` 去掉手写 icons；
+- 新增 `scripts/build-static-data.mjs`、`scripts/build-pages.mjs`、`public/.nojekyll`、`.github/workflows/deploy-pages.yml`；
+- `package.json`：`predev`、`prebuild`、`build:pages`；`.gitignore` 忽略 `public/search-dataset.json`；
+- `scripts/smoke-ui.mjs`：兼容 trailingSlash、等待 `data-hydrated`、首页联想等待 1500ms；
+- 文档：README（在线地址 / 命令 / 结构）、DEPLOYMENT（方式四 GitHub Pages）、API（仅 Node 部署）、DEVELOPMENT、PROJECT_STRUCTURE。
+
+### 验证情况
+- `npm test` 83（67 pass / 16 skipped / 0 fail）、lint、tsc 通过；
+- 静态导出：`npm run build:pages` 成功，out/ 含 index.html、search/、products/*、shops/*、status/、404.html、search-dataset.json、sitemap.xml、robots.txt、.nojekyll，无 out/api；
+- 本地静态服务器（/CardHunter/ 子路径）smoke 20/20；
+- Node 模式：`npm run build` 含 `/api/search`（ƒ），smoke 20/20，`/api/search` `/api/suggest` 200；
+- GitHub Pages：Pages 以 GitHub Actions 为源开启；workflow 两次成功（push 触发），线上 https://shrinkshi.github.io/CardHunter/ 全部页面 200，线上浏览器 smoke **20/20**。
+
+### 风险
+- 首次打开搜索页需下载约 600KB（gzip 后更小）数据集并在本地建索引（约几十毫秒）；
+- 静态部署无 `/api/*`；需要 API 时使用 Node 部署；
+- 自定义域名或仓库改名需要改 `PAGES_BASE_PATH` / `PAGES_SITE_URL`。
